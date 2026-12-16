@@ -6,7 +6,7 @@
 <title>Pão de Liquidificador</title>
 <meta name="claude:search" content="Página de vendas de um livro de receitas digital em PDF com 30 pães sem açúcar feitos no liquidificador, em quatro bases: aveia, tapioca, ovos e grão-de-bico. Tem ilustrações de cozinha, mockup do PDF no celular, bônus, preço, garantia de 7 dias e perguntas frequentes. Landing page de infoproduto low ticket.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Caveat:wght@600;700&family=Nunito:wght@400;600;800&display=swap">
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#fff8ec,#21130a);--ink:light-dark(#3a1f0f,#fbecd6);--mute:light-dark(#6e4c34,#d9c0a4);
@@ -101,8 +101,13 @@ footer{padding:28px max(5vw,16px) 110px;text-align:center;font-size:14px;color:v
 .bar .p{font:800 22px/1 "Baloo 2",sans-serif;color:var(--tom);white-space:nowrap}
 @media(max-width:760px){.bar{display:flex}}
 /* topbar, anchor, mockup, para quem */
-.topbar{background:#3a1f0f;color:#fff8ec;text-align:center;font-weight:800;font-size:15px;padding:10px 16px}
-.topbar b{color:#f6c15a}
+.topbar{position:sticky;top:0;z-index:6;background:#e0452b;color:#fff;text-align:center;font-weight:800;font-size:clamp(15px,2.6vw,19px);line-height:1.3;padding:12px 14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 12px;box-shadow:0 3px 0 #b9321c}
+.topbar .off{background:#ffe066;color:#3a1f0f;border-radius:8px;padding:3px 10px;font-size:.95em;animation:pulse 1.6s ease-in-out infinite}
+.topbar s{opacity:.8;font-weight:600}
+.topbar b{color:#ffe066;font-size:1.15em}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+@media(prefers-reduced-motion:reduce){.topbar .off{animation:none}}
+.urg{font-weight:800;color:var(--tomd);margin:6px 0 0}
 .anchor{margin:0 0 12px;font-weight:800;font-size:18px}
 .anchor s,.was s{opacity:.7;font-weight:600}
 .anchor b{color:var(--tomd);font-size:22px}
@@ -121,12 +126,20 @@ footer{padding:28px max(5vw,16px) 110px;text-align:center;font-size:14px;color:v
 .bon img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;display:block}
 @media(max-width:860px){.bon img{height:100%;aspect-ratio:auto;min-height:150px}}
 @media(max-width:460px){.bon img{aspect-ratio:16/9;min-height:0}}
+/* toque caseiro */
+.hand{font-family:Caveat,"Comic Sans MS",cursive;font-weight:700;color:var(--tomd);font-size:clamp(22px,3.4vw,28px);line-height:1.1;margin:0 0 6px;display:inline-block;transform:rotate(-2deg)}
+.hero .photo{border:8px solid #fff;transform:rotate(-1.5deg);box-shadow:0 12px 26px rgba(58,31,15,.25)}
+.hero .art{position:relative}
+.hero .art .hand{position:absolute;right:6%;bottom:-10px;background:#fff8ec;padding:4px 12px;border-radius:10px;box-shadow:0 3px 8px rgba(0,0,0,.12)}
+.base img{border-radius:10px}
+.base:nth-child(odd){transform:rotate(-.6deg)}.base:nth-child(even){transform:rotate(.6deg)}
+@media(prefers-reduced-motion:reduce){.base{transform:none!important}}
 .toast{position:fixed;left:50%;top:16px;transform:translateX(-50%);z-index:9;background:#3a1f0f;color:#fff;padding:12px 18px;border-radius:12px;font-weight:700;max-width:calc(100% - 32px);display:none}
 </style>
 </head>
 <body>
 
-<div class="topbar">Oferta de lançamento: <b>R$ 9,90</b> só nesta página</div>
+<div class="topbar"><span class="off">79% OFF</span><span>PREÇO DE LANÇAMENTO: de <s>R$ 47</s> por <b>R$ 9,90</b></span><span>Só nesta página</span></div>
 
 <!-- ============================================================
   LINK DE CHECKOUT: cole o seu link (Kiwify, Hotmart etc.) entre as aspas
@@ -138,15 +151,25 @@ footer{padding:28px max(5vw,16px) 110px;text-align:center;font-size:14px;color:v
  <div class="wrap">
   <div>
    <ul class="chips"><li>30 receitas</li><li>15 minutos</li><li>sem açúcar</li></ul>
-   <h1>Pão quentinho no café da manhã, feito no liquidificador em 15 minutos</h1>
-   <p class="lead">30 receitas de pão sem açúcar e sem farinha de trigo, com ingredientes que você acha em qualquer mercado. Bate, assa na frigideira, no forno ou na airfryer, e o café está na mesa.</p>
+   <p class="hand">sem sovar e sem esperar crescer</p>
+   <h1>Chega de correr pra padaria: pão quentinho em 15 minutos, feito no liquidificador</h1>
+   <p class="lead">É só jogar tudo no copo do liquidificador, bater um minutinho e levar pra frigideira, pro forno ou pra airfryer. São 30 receitas sem açúcar e sem farinha de trigo, com coisa que tem em qualquer mercado.</p>
    <p class="anchor">De <s>R$ 47</s> por apenas <b>R$ 9,90</b></p>
-   <a class="btn buy" href="#oferta">Quero as 30 receitas por R$ 9,90</a>
-   <p class="small" style="margin-top:12px">Livro digital em PDF. Você recebe no e-mail e abre no celular.</p>
+   <a class="btn buy" href="#oferta">Quero minhas 30 receitas por R$ 9,90</a>
+   <p class="small" style="margin-top:12px">Acesso na hora, no seu e-mail · Garantia de 7 dias · Pix ou cartão</p>
   </div>
   <div class="art">
    <img class="photo" src="pao-ovos.webp" width="720" height="899" fetchpriority="high" alt="Pão de ovos fatiado com manteiga derretendo, ao lado de uma xícara de café">
+   <span class="hand">esse é o de ovos ♥</span>
   </div>
+ </div>
+</section>
+
+<section class="band bases">
+ <div class="wrap">
+  <h2>4 bases, 30 pães diferentes: dá pra variar o mês inteiro</h2>
+  <p class="lead">Começa pela base que já tem aí no armário. Com aveia sai pão de forma, com tapioca sai pão de queijo de frigideira, com banana sai pãozinho doce. E por aí vai.</p>
+  <div class="grid4" id="bases"></div>
  </div>
 </section>
 
@@ -194,17 +217,18 @@ footer{padding:28px max(5vw,16px) 110px;text-align:center;font-size:14px;color:v
    </svg>
   </div>
   <div>
-   <h2>O que chega no seu e-mail</h2>
-   <p class="lead">Um livro digital em PDF com 30 receitas de pão, separadas pelas 4 bases, mais os 3 bônus. Abre no celular, no computador ou impresso.</p>
-   <a class="btn buy" href="#oferta">Quero o livro por R$ 9,90</a>
+   <p class="hand">chega no seu e-mail</p>
+   <h2>Tudo isso chega no seu e-mail em minutos</h2>
+   <p class="lead">Um livro digital em PDF com 30 receitas de pão separadas pelas 4 bases, mais os 3 bônus. Abre no celular, no computador ou impresso. É pagar e começar a usar no mesmo dia.</p>
+   <a class="btn buy" href="#oferta">Quero o livro agora por R$ 9,90</a>
   </div>
  </div>
 </section>
 
 <section class="band">
  <div class="wrap">
-  <h2>Três passos, uma louça só</h2>
-  <p class="lead">Você não precisa sovar massa, esperar crescer nem ter batedeira. O liquidificador faz o trabalho pesado.</p>
+  <h2>Três passos e uma louça só pra lavar</h2>
+  <p class="lead">Se você sabe ligar um liquidificador, você sabe fazer esses pães. Ele faz o trabalho pesado, e você lava uma louça só.</p>
   <div class="steps" id="steps"></div>
  </div>
 </section>
@@ -244,7 +268,7 @@ footer{padding:28px max(5vw,16px) 110px;text-align:center;font-size:14px;color:v
    <p class="small" style="text-align:center;margin-top:10px">Exemplo de página do PDF</p>
   </div>
   <div>
-   <h2>Cada receita cabe numa tela do celular</h2>
+   <h2>Receita que cabe numa tela do celular, até pra quem nunca fez pão</h2>
    <p class="lead">Nada de texto comprido. Você abre no celular, apoia na bancada e vai seguindo.</p>
    <ul class="ticks">
     <li><b>Foto do passo a passo</b> para você ver o ponto da massa.</li>
@@ -253,16 +277,8 @@ footer{padding:28px max(5vw,16px) 110px;text-align:center;font-size:14px;color:v
     <li><b>Três jeitos de assar:</b> frigideira, forno ou airfryer.</li>
     <li><b>Ingredientes de mercado comum.</b> Nada de loja especial nem produto importado.</li>
    </ul>
-   <a class="btn buy" href="#oferta">Quero o PDF agora</a>
+   <a class="btn buy" href="#oferta">Quero o PDF agora por R$ 9,90</a>
   </div>
- </div>
-</section>
-
-<section class="band bases">
- <div class="wrap">
-  <h2>4 bases, 30 pães diferentes</h2>
-  <p class="lead">Escolha a base que você já tem em casa. Cada uma vira pão de forma, pão de queijo de frigideira, pãozinho doce de fruta e mais.</p>
-  <div class="grid4" id="bases"></div>
  </div>
 </section>
 
@@ -276,25 +292,25 @@ footer{padding:28px max(5vw,16px) 110px;text-align:center;font-size:14px;color:v
    <li>Você tem frigideira ou airfryer e quer receitas rápidas para usar todo dia.</li>
    <li>Você nunca fez pão e quer começar sem sovar massa.</li>
   </ul>
-  <a class="btn buy" href="#oferta">Quero as 30 receitas</a>
+  <a class="btn buy" href="#oferta">Sou eu, quero as 30 receitas</a>
  </div>
 </section>
 
 <section class="band why">
  <div class="wrap">
-  <h2>Por que vale a pena fazer o seu</h2>
-  <p class="lead">Pão feito na hora, do jeito que a sua família gosta, sem sair de casa cedo.</p>
+  <h2>Faça as contas</h2>
+  <p class="lead">Pão feito na hora, do jeito que a sua família gosta, sem sair de casa cedo e sem pagar caro todo dia na padaria.</p>
   <div class="trio">
-   <div><strong>15 min</strong>do liquidificador até a mesa, na maioria das receitas.</div>
+   <div><strong>15 min</strong>do liquidificador até a mesa, na maioria das receitas. Dá tempo antes de sair de casa.</div>
    <div><strong>0 açúcar</strong>nas massas. O doce vem de fruta, como banana e maçã.</div>
-   <div><strong>R$ 9,90</strong>uma vez só, para usar todo dia por quanto tempo quiser.</div>
+   <div><strong>R$ 9,90</strong>uma vez só. O livro fica com você e dá pra usar todo dia.</div>
   </div>
  </div>
 </section>
 
 <section class="band">
  <div class="wrap">
-  <h2>Você também leva 3 bônus</h2>
+  <h2>E ainda leva 3 bônus de presente</h2>
   <p class="lead">Para o pão não ficar só na vontade, vêm junto o guia de substituições, os recheios e o guia para o dia corrido.</p>
   <div class="bonus" id="bonus"></div>
  </div>
@@ -302,18 +318,19 @@ footer{padding:28px max(5vw,16px) 110px;text-align:center;font-size:14px;color:v
 
 <section class="band offer" id="oferta">
  <div class="box">
-  <h2>Tudo o que você recebe</h2>
+  <h2>Tudo o que você recebe hoje</h2>
   <ul id="items"></ul>
   <p class="small" style="margin:0">Pagamento único, sem mensalidade</p>
   <p class="was">De <s>R$ 47</s> por apenas</p>
   <div class="price"><small>R$</small>9,90</div>
-  <p class="small">Menos do que um café com pão na padaria.</p>
-  <a class="btn buy" href="#oferta">Quero meu Pão de Liquidificador</a>
+  <p class="hand">menos que um café com pão na padaria</p>
+  <a class="btn buy" href="#oferta">Sim, quero meu Pão de Liquidificador</a>
+  <p class="urg">Preço de lançamento. Esse valor pode subir quando o lançamento acabar.</p>
   <p class="small">Pix ou cartão. O acesso chega no seu e-mail assim que o pagamento é aprovado.</p>
  </div>
  <div class="guar">
   <svg viewBox="0 0 90 90" aria-hidden="true"><circle cx="45" cy="45" r="42" fill="#e0452b"/><circle cx="45" cy="45" r="34" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="4 4"/><text x="45" y="47" text-anchor="middle" font-family="Baloo 2,sans-serif" font-weight="800" font-size="30" fill="#fff">7</text><text x="45" y="62" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="10" fill="#fff">DIAS</text></svg>
-  <div><h3>Garantia de 7 dias</h3><p style="margin:0">Se não gostar das receitas, peça o reembolso em até 7 dias pela própria plataforma de pagamento. Você recebe o valor de volta, sem burocracia.</p></div>
+  <div><h3>Risco zero: garantia de 7 dias</h3><p style="margin:0">Se não gostar das receitas, peça o reembolso em até 7 dias pela própria plataforma de pagamento. Você recebe o valor de volta, sem burocracia.</p></div>
  </div>
 </section>
 
@@ -326,15 +343,14 @@ footer{padding:28px max(5vw,16px) 110px;text-align:center;font-size:14px;color:v
 
 <section class="band final">
  <div class="wrap">
-  <h2>Amanhã o café da manhã pode ter pão quentinho</h2>
-  <p class="lead" style="margin:0 auto;color:#fff1da">30 receitas, 3 bônus e 7 dias de garantia, por R$ 9,90.</p>
-  <a class="btn buy" href="#oferta">Quero as receitas agora</a>
+  <h2>Amanhã cedo, o pão pode sair do seu liquidificador</h2>
+  <p class="lead" style="margin:0 auto;color:#fff1da">30 receitas, 3 bônus e 7 dias de garantia, de <s>R$ 47</s> por R$ 9,90. Menos do que um pão na chapa.</p>
+  <a class="btn buy" href="#oferta">Quero começar amanhã cedo</a>
  </div>
 </section>
 
 <footer>
  <p>Pão de Liquidificador é um livro de receitas digital em PDF.</p>
- <p>As fotos desta página são ilustrativas.</p>
 </footer>
 
 <div class="bar"><span class="p">R$ 9,90</span><a class="btn buy" href="#oferta">Quero as receitas</a></div>
@@ -372,8 +388,8 @@ document.getElementById('items').innerHTML=items.map(([a,b])=>`<li><span>${a}</s
 
 const faq=[
  ["Como eu recebo?","Assim que o pagamento é aprovado, o acesso ao PDF chega no seu e-mail. Você pode abrir no celular, no tablet ou no computador, e imprimir se quiser."],
- ["Preciso de um liquidificador potente?","Não. Todas as receitas foram pensadas para liquidificador comum de casa."],
- ["Não tenho airfryer. Consigo fazer?","Consegue. Cada receita traz a versão de frigideira e de forno, além da airfryer."],
+ ["Preciso de um liquidificador potente?","Não. É liquidificador comum de casa mesmo, esse que você já tem."],
+ ["Não tenho airfryer. Consigo fazer?","Consegue. Toda receita mostra como fazer na frigideira e no forno também."],
  ["As receitas levam açúcar ou farinha de trigo?","Não. As massas usam aveia, tapioca, ovos ou grão-de-bico. As versões doces levam fruta, como banana e maçã."],
  ["Os ingredientes são caros ou difíceis de achar?","Não. Tudo se encontra em qualquer supermercado, e cada receita mostra o custo estimado."],
  ["Criança gosta?","As receitas incluem versões doces de fruta e pãezinhos de queijo que costumam agradar a família toda, e o bônus 3 ensina a montar a lancheira."],
