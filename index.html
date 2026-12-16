@@ -100,10 +100,25 @@ footer{padding:28px max(5vw,16px) 110px;text-align:center;font-size:14px;color:v
 .bar .btn{min-height:50px;font-size:17px;max-width:none;flex:1}
 .bar .p{font:800 22px/1 "Baloo 2",sans-serif;color:var(--tom);white-space:nowrap}
 @media(max-width:760px){.bar{display:flex}}
+/* topbar, anchor, mockup, para quem */
+.topbar{background:#3a1f0f;color:#fff8ec;text-align:center;font-weight:800;font-size:15px;padding:10px 16px}
+.topbar b{color:#f6c15a}
+.anchor{margin:0 0 12px;font-weight:800;font-size:18px}
+.anchor s,.was s{opacity:.7;font-weight:600}
+.anchor b{color:var(--tomd);font-size:22px}
+.was{margin:6px 0 0;font-weight:800;color:var(--mute)}
+.mock .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,5vw,56px);align-items:center}
+@media(max-width:760px){.mock .wrap{grid-template-columns:minmax(0,1fr)}.mock .art{max-width:440px;margin:0 auto}}
+.forwho{background:var(--band2)}
+.forwho .wrap{max-width:760px}
+.forwho .ticks li{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:14px 16px 14px 52px}
+.forwho .ticks li::before{left:16px;top:16px}
 .toast{position:fixed;left:50%;top:16px;transform:translateX(-50%);z-index:9;background:#3a1f0f;color:#fff;padding:12px 18px;border-radius:12px;font-weight:700;max-width:calc(100% - 32px);display:none}
 </style>
 </head>
 <body>
+
+<div class="topbar">Oferta de lançamento: <b>R$ 9,90</b> só nesta página</div>
 
 <!-- ============================================================
   LINK DE CHECKOUT: cole o seu link (Kiwify, Hotmart etc.) entre as aspas
@@ -117,6 +132,7 @@ footer{padding:28px max(5vw,16px) 110px;text-align:center;font-size:14px;color:v
    <ul class="chips"><li>30 receitas</li><li>15 minutos</li><li>sem açúcar</li></ul>
    <h1>Pão quentinho no café da manhã, feito no liquidificador em 15 minutos</h1>
    <p class="lead">30 receitas de pão sem açúcar e sem farinha de trigo, com ingredientes que você acha em qualquer mercado. Bate, assa na frigideira, no forno ou na airfryer, e o café está na mesa.</p>
+   <p class="anchor">De <s>R$ 47</s> por apenas <b>R$ 9,90</b></p>
    <a class="btn buy" href="#oferta">Quero as 30 receitas por R$ 9,90</a>
    <p class="small" style="margin-top:12px">Livro digital em PDF. Você recebe no e-mail e abre no celular.</p>
   </div>
@@ -179,19 +195,62 @@ footer{padding:28px max(5vw,16px) 110px;text-align:center;font-size:14px;color:v
  </div>
 </section>
 
+<section class="band mock">
+ <div class="wrap">
+  <div class="art" aria-hidden="true">
+   <svg viewBox="0 0 520 380">
+    <defs>
+     <linearGradient id="cv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8cd6a"/><stop offset="1" stop-color="#eaa83f"/></linearGradient>
+     <linearGradient id="sp" x1="0" x2="1"><stop offset="0" stop-color="#7c3f17"/><stop offset="1" stop-color="#b5652a"/></linearGradient>
+     <linearGradient id="cr3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d98a3d"/><stop offset="1" stop-color="#9c5220"/></linearGradient>
+     <linearGradient id="ph3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fde3b0"/></linearGradient>
+    </defs>
+    <ellipse cx="250" cy="356" rx="230" ry="16" fill="#000" opacity=".14"/>
+    <polygon points="74,46 104,34 104,328 74,340" fill="url(#sp)"/>
+    <polygon points="304,54 318,62 318,350 304,344" fill="#fff6e4"/>
+    <path d="M307 80v258M311 84v258M315 88v256" stroke="#e8d2ac" stroke-width="1"/>
+    <g transform="matrix(1 .1 0 1 104 34)">
+     <rect width="200" height="294" rx="4" fill="url(#cv)"/>
+     <rect width="200" height="62" fill="#e0452b"/>
+     <text x="100" y="40" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="15" fill="#fff" letter-spacing="1">30 RECEITAS</text>
+     <text x="100" y="98" text-anchor="middle" font-family="Baloo 2,sans-serif" font-weight="800" font-size="30" fill="#3a1f0f">Pão de</text>
+     <text x="100" y="128" text-anchor="middle" font-family="Baloo 2,sans-serif" font-weight="800" font-size="27" fill="#3a1f0f">Liquidificador</text>
+     <text x="100" y="150" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="12" fill="#7c3f17">sem açúcar · pronto em 15 minutos</text>
+     <ellipse cx="100" cy="238" rx="74" ry="9" fill="#a8622c" opacity=".6"/>
+     <path d="M36 236c0-44 30-66 64-66s64 22 64 66z" fill="url(#cr3)"/>
+     <path d="M50 218c8-22 28-34 50-34s42 12 50 34" fill="none" stroke="#f0b06a" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+     <path d="M70 196l8 12M98 188l4 14M126 196l-4 12" stroke="#7c3f17" stroke-width="5" stroke-linecap="round"/>
+     <rect x="40" y="258" width="120" height="24" rx="12" fill="#3a1f0f"/>
+     <text x="100" y="275" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="11" fill="#fff8ec">4 bases · 3 bônus</text>
+     <path d="M0 0h200v294" fill="none" stroke="#fff" stroke-width="2" opacity=".25"/>
+    </g>
+    <g transform="translate(352 96) rotate(-6)">
+     <rect width="136" height="250" rx="22" fill="#2b1608"/>
+     <rect x="8" y="10" width="120" height="230" rx="16" fill="url(#ph3)"/>
+     <rect x="50" y="16" width="36" height="6" rx="3" fill="#2b1608"/>
+     <text x="68" y="48" text-anchor="middle" font-family="Baloo 2,sans-serif" font-weight="800" font-size="15" fill="#3a1f0f">Receitas</text>
+     <g font-family="Nunito,sans-serif" font-weight="800" font-size="11" fill="#3a1f0f">
+      <rect x="18" y="62" width="100" height="34" rx="10" fill="#fff" stroke="#efd9b8"/><circle cx="34" cy="79" r="9" fill="#e8c98e"/><text x="48" y="83">Aveia · 8</text>
+      <rect x="18" y="102" width="100" height="34" rx="10" fill="#fff" stroke="#efd9b8"/><circle cx="34" cy="119" r="9" fill="#fff6e6" stroke="#e8d2ac"/><text x="48" y="123">Tapioca · 8</text>
+      <rect x="18" y="142" width="100" height="34" rx="10" fill="#fff" stroke="#efd9b8"/><circle cx="34" cy="159" r="9" fill="#f7ead5" stroke="#e6d2b2"/><text x="48" y="163">Ovos · 7</text>
+      <rect x="18" y="182" width="100" height="34" rx="10" fill="#fff" stroke="#efd9b8"/><circle cx="34" cy="199" r="9" fill="#e9c27a"/><text x="48" y="203">Grão-de-bico · 7</text>
+     </g>
+    </g>
+   </svg>
+  </div>
+  <div>
+   <h2>O que chega no seu e-mail</h2>
+   <p class="lead">Um livro digital em PDF com 30 receitas de pão, separadas pelas 4 bases, mais os 3 bônus. Abre no celular, no computador ou impresso.</p>
+   <a class="btn buy" href="#oferta">Quero o livro por R$ 9,90</a>
+  </div>
+ </div>
+</section>
+
 <section class="band">
  <div class="wrap">
   <h2>Três passos, uma louça só</h2>
   <p class="lead">Você não precisa sovar massa, esperar crescer nem ter batedeira. O liquidificador faz o trabalho pesado.</p>
   <div class="steps" id="steps"></div>
- </div>
-</section>
-
-<section class="band bases">
- <div class="wrap">
-  <h2>4 bases, 30 pães diferentes</h2>
-  <p class="lead">Escolha a base que você já tem em casa. Cada uma vira pão de forma, pão de queijo de frigideira, pãozinho doce de fruta e mais.</p>
-  <div class="grid4" id="bases"></div>
  </div>
 </section>
 
@@ -244,6 +303,28 @@ footer{padding:28px max(5vw,16px) 110px;text-align:center;font-size:14px;color:v
  </div>
 </section>
 
+<section class="band bases">
+ <div class="wrap">
+  <h2>4 bases, 30 pães diferentes</h2>
+  <p class="lead">Escolha a base que você já tem em casa. Cada uma vira pão de forma, pão de queijo de frigideira, pãozinho doce de fruta e mais.</p>
+  <div class="grid4" id="bases"></div>
+ </div>
+</section>
+
+<section class="band forwho">
+ <div class="wrap">
+  <h2>Este livro é para você se…</h2>
+  <ul class="ticks">
+   <li>Você sai cedo e quer pão quentinho em casa sem passar na padaria.</li>
+   <li>Você quer variar o café da manhã gastando pouco.</li>
+   <li>Seus filhos levam lanche para a escola e você prefere algo feito em casa.</li>
+   <li>Você tem frigideira ou airfryer e quer receitas rápidas para usar todo dia.</li>
+   <li>Você nunca fez pão e quer começar sem sovar massa.</li>
+  </ul>
+  <a class="btn buy" href="#oferta">Quero as 30 receitas</a>
+ </div>
+</section>
+
 <section class="band why">
  <div class="wrap">
   <h2>Por que vale a pena fazer o seu</h2>
@@ -269,6 +350,7 @@ footer{padding:28px max(5vw,16px) 110px;text-align:center;font-size:14px;color:v
   <h2>Tudo o que você recebe</h2>
   <ul id="items"></ul>
   <p class="small" style="margin:0">Pagamento único, sem mensalidade</p>
+  <p class="was">De <s>R$ 47</s> por apenas</p>
   <div class="price"><small>R$</small>9,90</div>
   <p class="small">Menos do que um café com pão na padaria.</p>
   <a class="btn buy" href="#oferta">Quero meu Pão de Liquidificador</a>
