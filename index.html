@@ -42,6 +42,10 @@ ul{list-style:none;margin:0;padding:0}
 .promo s{opacity:.8;font-weight:700}
 .promo b{color:var(--y);font-size:1.25em;white-space:nowrap}
 .promo .off{background:var(--y);color:var(--ink);border-radius:8px;padding:2px 8px;margin-right:6px;white-space:nowrap}
+/* faixa do topo: fixa ao rolar, compacta e em vermelho */
+.promo{position:sticky;top:0;z-index:20;background:#d7263d;border-bottom:3px solid var(--y);padding:6px 10px;font-size:clamp(13px,3.4vw,16px);line-height:1.25;box-shadow:0 3px 10px rgba(0,0,0,.22)}
+.promo .off{padding:1px 7px;border-radius:6px}
+.promo b{font-size:1.3em}
 
 /* topo */
 .hero{background:linear-gradient(var(--sun),var(--bg));padding-top:26px}
