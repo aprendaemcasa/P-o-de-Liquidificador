@@ -3,272 +3,318 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Pão de Liquidificador</title>
-<meta name="claude:search" content="Página de vendas de um livro de receitas digital em PDF com 30 pães feitos no liquidificador, em quatro bases: aveia, tapioca, ovos e grão-de-bico. Tem ilustrações de cozinha, mockup do PDF no celular, bônus, preço, garantia de 7 dias e perguntas frequentes. Landing page de infoproduto low ticket.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="image" href="img/hero-paes.webp" fetchpriority="high">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;600;800&display=swap">
+<title>Pão de Liquidificador: 30 pães sem sovar</title>
+<meta name="description" content="Livro digital com 30 receitas de pão feitas no liquidificador, sem sovar. Frigideira, forno ou airfryer. 3 bônus e garantia de 7 dias.">
+<meta name="claude:search" content="Página de vendas de um livro de receitas digital em PDF com 30 pães feitos no liquidificador, sem sovar, em quatro bases: aveia, tapioca, ovos e grão-de-bico. Mostra fotos dos pães, cardápio com o tempo real de cada receita, páginas de dentro do livro, 3 bônus, preço de R$ 9,90, garantia de 7 dias e perguntas frequentes.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="img/hero-paes.webp" fetchpriority="high">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;700;800&display=swap">
 <style>
-:root{color-scheme:light dark;
---bg:light-dark(#fff8ec,#21130a);--ink:light-dark(#3a1f0f,#fbecd6);--mute:light-dark(#6e4c34,#d9c0a4);
---hero:light-dark(#f6c15a,#3a220f);--card:light-dark(#ffffff,#2e1b0f);--line:light-dark(#efd9b8,#4a2f1a);
---tom:#e0452b;--tomd:#b9321c;--crust:#b5652a;--crumb:#f3d29a;--batter:#ead2a6;--band2:light-dark(#fde9c2,#2a180c)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#fff8ec;--ink:#3a1f0f;--mute:#6e4c34;--card:#fff;--line:#efd9b8;--sun:#f6c15a;--cream:#fde9c2;--tom:#e0452b;--tomd:#b9321c;--ok:#1f9d55;--y:#ffe066}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.steam path{animation:none!important}}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Baloo 2",Nunito,system-ui,sans-serif;line-height:1.05;margin:0 0 .4em}
-h1{font-size:clamp(34px,7vw,52px);font-weight:800}
-h2{font-size:clamp(28px,5vw,42px);font-weight:800}
-h3{font-size:22px;font-weight:700;line-height:1.15}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Nunito,system-ui,sans-serif;text-align:center;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",Nunito,system-ui,sans-serif;line-height:1.08;margin:0 0 .35em}
+h1{font-size:clamp(31px,7.4vw,50px);font-weight:800}
+h2{font-size:clamp(27px,5.6vw,40px);font-weight:800}
+h3{font-size:20px;font-weight:700}
 p{margin:0 0 1em}
-img,svg{max-width:100%;display:block}
-.band{padding-block:clamp(36px,6vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
-.wrap{max-width:1120px;margin:0 auto}
-.lead{font-size:clamp(17px,2.4vw,20px);color:var(--mute);max-width:36em}
-.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:14px 26px;border-radius:16px;background:var(--tom);color:#fff;font:800 19px/1.2 Nunito,sans-serif;text-decoration:none;box-shadow:0 5px 0 var(--tomd);border:0;cursor:pointer;width:100%;max-width:440px;text-align:center}
+img{max-width:100%;height:auto;display:block}
+ul{list-style:none;margin:0;padding:0}
+.band{padding:clamp(34px,6vw,64px) max(5vw,16px)}
+.wrap{max-width:720px;margin:0 auto}
+.sub{color:var(--mute);font-size:clamp(17px,2.4vw,19px);max-width:34em;margin:0 auto 1.2em}
+.kick{display:inline-block;background:var(--ink);color:#fff;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;border-radius:99px;padding:5px 12px;margin-bottom:10px}
+.alt{background:var(--cream)}
+
+/* botão */
+.btn{display:flex;align-items:center;justify-content:center;flex-direction:column;min-height:62px;width:100%;max-width:440px;margin:0 auto;padding:13px 22px;border-radius:16px;background:var(--tom);color:#fff;text-decoration:none;font:800 20px/1.15 Nunito,sans-serif;box-shadow:0 5px 0 var(--tomd);animation:pulse 1.8s ease-in-out infinite}
+.btn small{font-weight:700;font-size:14px;opacity:.92;margin-top:3px}
 .btn:active{transform:translateY(3px);box-shadow:0 2px 0 var(--tomd)}
-.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-.small{font-size:14px;color:var(--mute)}
-/* hero */
-.hero{background:var(--hero)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
-.hero .lead{color:var(--ink);opacity:.85}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;padding:0;list-style:none}
-.chips li{background:light-dark(#fff3d6,#4a2c14);border-radius:999px;padding:6px 14px;font-weight:800;font-size:15px}
-@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .art{order:-1;max-width:440px;margin:0 auto -8px}}
-.steam path{animation:rise 3.2s ease-in-out infinite}
-.steam path:nth-child(2){animation-delay:1s}.steam path:nth-child(3){animation-delay:2s}
-@keyframes rise{0%{opacity:0;transform:translateY(8px)}40%{opacity:.8}100%{opacity:0;transform:translateY(-14px)}}
-/* steps */
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
-.step{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:18px}
-.step svg{height:110px;width:auto;margin:0 auto 10px}
-.step b{display:block;font:800 20px/1.2 "Baloo 2",sans-serif}
-@media(max-width:700px){.steps{grid-template-columns:minmax(0,1fr)}.step{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:center}.step svg{height:84px;margin:0}}
-/* bases */
-.bases{background:var(--band2)}
-.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:24px}
-.base{background:var(--card);border-radius:22px;padding:16px 16px 20px;border:2px solid var(--line)}
-.base svg{width:100%;height:auto;aspect-ratio:4/3;margin-bottom:10px;border-radius:14px}
-.base .n{font-weight:800;color:var(--tom)}
-@media(max-width:900px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:420px){.grid4{gap:10px}.base{padding:10px 10px 14px}.base h3{font-size:19px}.base p{font-size:15px}}
-/* inside */
-.inside .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,5vw,56px);align-items:center}
-.ticks{list-style:none;padding:0;margin:0 0 20px}
-.ticks li{position:relative;padding-left:36px;margin-bottom:12px}
-.ticks li::before{content:"";position:absolute;left:0;top:3px;width:24px;height:24px;border-radius:50%;background:var(--tom) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat}
-@media(max-width:760px){.inside .wrap{grid-template-columns:minmax(0,1fr)}.inside .art{max-width:360px;margin:0 auto}}
-/* why */
-.why{background:var(--crust);color:#fff8ec}
-.why .lead{color:#fff1da}
-.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
-.trio div{background:rgba(255,255,255,.12);border-radius:20px;padding:18px}
-.trio strong{display:block;font:800 clamp(30px,5vw,42px)/1 "Baloo 2",sans-serif;margin-bottom:6px;color:#ffe3a8}
-@media(max-width:700px){.trio{grid-template-columns:minmax(0,1fr)}}
-/* bonus */
-.bonus{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:24px}
-.bon{background:var(--card);border:2px solid var(--line);border-radius:22px;overflow:hidden}
-.bon svg{width:100%;height:auto;aspect-ratio:16/10}
-.bon div{padding:16px 18px 20px}
-.tag{display:inline-block;background:var(--tom);color:#fff;font-weight:800;font-size:13px;border-radius:8px;padding:3px 10px;margin-bottom:8px}
-@media(max-width:860px){.bonus{grid-template-columns:minmax(0,1fr)}.bon{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:center}.bon svg{height:100%;aspect-ratio:auto;min-height:150px;object-fit:cover}}
-@media(max-width:460px){.bon{grid-template-columns:minmax(0,1fr)}.bon svg{aspect-ratio:16/9;min-height:0}}
-/* offer */
-.offer{background:var(--hero)}
-.box{max-width:620px;margin:0 auto;background:var(--card);border-radius:28px;padding:clamp(22px,4vw,38px);border:3px dashed var(--crust);text-align:center}
-.box ul{text-align:left;list-style:none;padding:0;margin:18px 0 22px}
-.box li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dashed var(--line)}
-.box li span:last-child{font-weight:800;color:var(--crust);white-space:nowrap}
-.price{font:800 clamp(56px,12vw,80px)/1 "Baloo 2",sans-serif;color:var(--tom);margin:4px 0}
-.price small{font-size:.4em;vertical-align:.9em;margin-right:4px}
-.box .btn{margin:18px auto 10px}
-.guar{display:grid;grid-template-columns:90px minmax(0,1fr);gap:18px;align-items:center;max-width:620px;margin:26px auto 0;text-align:left}
+.btn:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
+.trust{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;margin:14px 0 0;font-size:14px;font-weight:700;color:var(--mute)}
+.trust li::before{content:"✓ ";color:var(--ok);font-weight:800}
+.cta{margin-top:26px}
+
+/* faixa de preço */
+.promo{background:var(--tom);color:#fff;padding:10px 14px;font-weight:800;font-size:clamp(15px,3.8vw,18px);line-height:1.3;border-bottom:4px solid var(--tomd)}
+.promo s{opacity:.8;font-weight:700}
+.promo b{color:var(--y);font-size:1.25em}
+.promo .off{background:var(--y);color:var(--ink);border-radius:8px;padding:2px 8px;margin-right:6px;white-space:nowrap}
+
+/* topo */
+.hero{background:linear-gradient(var(--sun),var(--bg));padding-top:26px}
+.pic{position:relative;width:min(440px,94%);margin:0 auto 22px}
+.pic .main{width:100%;border-radius:20px;border:4px solid #fff;box-shadow:0 14px 30px rgba(58,31,15,.22)}
+.pic .book{position:absolute;right:-3%;bottom:-9%;width:30%;transform:rotate(5deg);border-radius:6px;box-shadow:0 10px 20px rgba(58,31,15,.35);border:2px solid #fff}
+.pic .tag{position:absolute;left:50%;top:-13px;transform:translateX(-50%);background:var(--tom);color:#fff;font-weight:800;font-size:14px;border-radius:99px;padding:5px 14px;white-space:nowrap;box-shadow:0 3px 0 var(--tomd)}
+
+/* você recebe (lista rápida) */
+.get{display:grid;gap:10px;max-width:460px;margin:0 auto 4px;text-align:left}
+.get li{display:flex;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:10px 14px;font-weight:700}
+.get li b{display:block}
+.get li span{font-weight:400;color:var(--mute);font-size:15px}
+.get .n{flex:0 0 40px;height:40px;border-radius:12px;background:var(--cream);display:grid;place-items:center;font:800 20px "Baloo 2",sans-serif;color:var(--tom)}
+
+/* cardápio */
+.bases{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px}
+.base{background:var(--card);border:2px solid var(--line);border-radius:18px;overflow:hidden;text-align:left}
+.base img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.base .in{padding:10px 12px 12px}
+.base h3{margin:0;font-size:21px}
+.base .q{font-size:13px;font-weight:800;color:var(--tom);text-transform:uppercase;letter-spacing:.04em}
+.base ul{margin-top:6px;font-size:14px}
+.base li{display:flex;justify-content:space-between;gap:6px;padding:4px 0;border-top:1px dashed var(--line)}
+.t{flex:0 0 auto;font-weight:800;background:var(--cream);border-radius:6px;padding:0 6px;font-size:13px;align-self:center}
+details.all{margin:16px auto 0;max-width:560px;background:var(--card);border:2px solid var(--line);border-radius:14px;text-align:left}
+details.all summary{cursor:pointer;list-style:none;padding:14px 16px;font-weight:800;text-align:center;color:var(--tom)}
+details.all summary::-webkit-details-marker{display:none}
+details.all ol{margin:0;padding:0 16px 14px;list-style:none;columns:1;font-size:15px}
+details.all li{display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-top:1px dashed var(--line)}
+@media(min-width:640px){.bases{grid-template-columns:repeat(4,1fr)}details.all ol{columns:2;column-gap:24px}details.all li{break-inside:avoid}}
+
+/* por dentro */
+.pages{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+.pages img{border-radius:12px;border:2px solid var(--line);box-shadow:0 8px 18px rgba(58,31,15,.12);background:#fff}
+.note{font-size:15px;color:var(--mute);margin-top:12px}
+
+/* passos */
+.steps{display:grid;gap:10px;max-width:460px;margin:0 auto}
+.steps li{display:flex;gap:12px;align-items:center;text-align:left;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:12px 14px}
+.steps .n{flex:0 0 38px;height:38px;border-radius:50%;background:var(--tom);color:#fff;display:grid;place-items:center;font:800 19px "Baloo 2",sans-serif}
+
+/* bônus */
+.bon{display:grid;gap:12px;max-width:520px;margin:0 auto}
+.bon li{display:flex;gap:14px;align-items:center;text-align:left;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:10px}
+.bon img{flex:0 0 78px;width:78px;border-radius:6px;box-shadow:0 4px 10px rgba(58,31,15,.2)}
+.bon .free{display:inline-block;background:#ddf2e4;color:#156b3a;font-weight:800;font-size:12px;border-radius:6px;padding:1px 7px;margin-bottom:3px}
+.bon h3{margin:0 0 2px;font-size:19px}
+.bon p{margin:0;font-size:15px;color:var(--mute)}
+
+/* pra quem */
+.who{display:grid;gap:8px;max-width:500px;margin:0 auto;text-align:left}
+.who li{background:var(--card);border:2px solid var(--line);border-radius:12px;padding:11px 14px 11px 44px;position:relative;font-weight:700}
+.who li::before{content:"✓";position:absolute;left:14px;top:10px;width:22px;height:22px;border-radius:50%;background:var(--ok);color:#fff;font-size:14px;display:grid;place-items:center}
+
+/* oferta */
+.offer{background:var(--ink);color:#fff}
+.box{max-width:480px;margin:0 auto;background:#fff;color:var(--ink);border-radius:22px;padding:22px 18px 24px;border:4px solid var(--sun)}
+.stack{position:relative;height:150px;margin:4px auto 14px;width:260px}
+.stack img{position:absolute;bottom:0;border-radius:5px;box-shadow:0 6px 14px rgba(58,31,15,.3);border:2px solid #fff}
+.stack .b1{left:0;width:74px;transform:rotate(-8deg)}
+.stack .b2{left:46px;width:74px;transform:rotate(-3deg)}
+.stack .b3{right:46px;width:74px;transform:rotate(3deg)}
+.stack .bk{left:50%;margin-left:-58px;width:116px;z-index:2}
+.items{text-align:left;margin:0 0 16px}
+.items li{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line);font-weight:700}
+.items li span:last-child{color:var(--ok);font-weight:800;white-space:nowrap}
+.price{margin:6px 0 16px;line-height:1.1}
+.price s{color:var(--mute);font-weight:700;font-size:18px}
+.price b{display:block;font:800 clamp(56px,15vw,72px)/1 "Baloo 2",sans-serif;color:var(--tom);margin-top:4px}
+.price span{display:block;font-size:14px;color:var(--mute);margin-top:4px;font-weight:700}
+
+/* garantia */
+.guar{display:flex;gap:14px;align-items:center;max-width:520px;margin:0 auto;text-align:left;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:16px}
+.seal{flex:0 0 76px;height:76px;border-radius:50%;background:var(--ok);color:#fff;display:grid;place-items:center;text-align:center;font:800 13px/1.05 Nunito,sans-serif;border:4px dashed #fff;outline:3px solid var(--ok)}
+.seal b{display:block;font:800 26px/1 "Baloo 2",sans-serif}
+
 /* faq */
-details{background:var(--card);border:2px solid var(--line);border-radius:16px;margin-bottom:10px}
-summary{cursor:pointer;padding:16px 18px;font-weight:800;list-style:none;display:flex;justify-content:space-between;gap:12px;min-height:44px}
-summary::after{content:"+";font-size:24px;line-height:1;color:var(--tom)}
-details[open] summary::after{content:"–"}
-details p{padding:0 18px 16px;margin:0;color:var(--mute)}
-.faq .wrap{max-width:760px}
-.final{background:var(--crust);color:#fff8ec;text-align:center}
-.final .btn{margin:22px auto 0;background:#fff8ec;color:var(--tomd);box-shadow:0 5px 0 #7a3c14}
-footer{padding:28px max(5vw,16px) 110px;text-align:center;font-size:14px;color:var(--mute)}
-/* sticky mobile bar */
-.bar{position:fixed;left:0;right:0;bottom:0;z-index:5;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:light-dark(rgba(255,248,236,.96),rgba(33,19,10,.96));border-top:2px solid var(--line);display:none;align-items:center;gap:12px}
-.bar .btn{min-height:50px;font-size:17px;max-width:none;flex:1}
-.bar .p{font:800 22px/1 "Baloo 2",sans-serif;color:var(--tom);white-space:nowrap}
-@media(max-width:760px){.bar{display:flex}}
-/* topbar, anchor, mockup, para quem */
-.topbar{position:sticky;top:0;z-index:6;background:#e0452b;color:#fff;text-align:center;font-weight:800;font-size:clamp(15px,2.6vw,19px);line-height:1.3;padding:12px 14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 12px;box-shadow:0 3px 0 #b9321c}
-.topbar .off{background:#ffe066;color:#3a1f0f;border-radius:8px;padding:3px 10px;font-size:.95em;animation:pulse 1.6s ease-in-out infinite}
-.topbar s{opacity:.8;font-weight:600}
-.topbar b{color:#ffe066;font-size:1.15em}
-@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
-@media(prefers-reduced-motion:reduce){.topbar .off{animation:none}}
-.urg{font-weight:800;color:var(--tomd);margin:6px 0 0}
-.anchor{margin:0 0 12px;font-weight:800;font-size:18px}
-.anchor s,.was s{opacity:.7;font-weight:600}
-.anchor b{color:var(--tomd);font-size:22px}
-.was{margin:6px 0 0;font-weight:800;color:var(--mute)}
-.mock .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,5vw,56px);align-items:center}
-@media(max-width:760px){.mock .wrap{grid-template-columns:minmax(0,1fr)}.mock .art{max-width:440px;margin:0 auto}}
-.forwho{background:var(--band2)}
-.forwho .wrap{max-width:760px}
-.forwho .ticks li{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:14px 16px 14px 52px}
-.forwho .ticks li::before{left:16px;top:16px}
-/* fotos */
-.photo{width:100%;height:auto;object-fit:cover;border-radius:24px;box-shadow:0 14px 30px rgba(58,31,15,.22)}
-.hero .photo{aspect-ratio:4/5}
-@media(max-width:760px){.hero .photo{aspect-ratio:4/3;border-radius:20px}}
-.base img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:14px;margin-bottom:10px}
-.bon img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;display:block}
-@media(max-width:860px){.bon img{height:100%;aspect-ratio:auto;min-height:150px}}
-@media(max-width:460px){.bon img{aspect-ratio:16/9;min-height:0}}
-/* toque caseiro */
-.hand{font-family:Caveat,"Comic Sans MS",cursive;font-weight:700;color:var(--tomd);font-size:clamp(22px,3.4vw,28px);line-height:1.1;margin:0 0 6px;display:inline-block;transform:rotate(-2deg)}
-.hero .photo{border:8px solid #fff;transform:rotate(-1.5deg);box-shadow:0 12px 26px rgba(58,31,15,.25)}
-.hero .art{position:relative}
-.hero .art .hand{position:absolute;right:6%;bottom:-10px;background:#fff8ec;padding:4px 12px;border-radius:10px;box-shadow:0 3px 8px rgba(0,0,0,.12)}
-.base img{border-radius:10px}
-.base:nth-child(odd){transform:rotate(-.6deg)}.base:nth-child(even){transform:rotate(.6deg)}
-@media(prefers-reduced-motion:reduce){.base{transform:none!important}}
+.faq{max-width:600px;margin:0 auto;text-align:left}
+.faq details{background:var(--card);border:2px solid var(--line);border-radius:14px;margin-bottom:10px}
+.faq summary{cursor:pointer;list-style:none;padding:14px 16px;font-weight:800;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--tom);font-size:22px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{padding:0 16px 14px;margin:0;color:var(--mute)}
 
-/* versão enxuta e centralizada */
-.promo{background:#e0452b;color:#fff;text-align:center;padding:18px 14px 20px;border-bottom:6px solid #b9321c}
-.promo p{margin:0}
-.promo-k{font-weight:800;font-size:clamp(15px,3.6vw,20px);letter-spacing:.04em;display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}
-.promo .off{background:#ffe066;color:#3a1f0f;border-radius:10px;padding:6px 14px;font:800 clamp(20px,5vw,28px)/1.1 "Baloo 2",Nunito,sans-serif;animation:pulse 1.6s ease-in-out infinite}
-.promo-p{font-weight:800;font-size:clamp(22px,5.4vw,32px);margin-top:8px;line-height:1.1}
-.promo-p s{opacity:.75;font-weight:600}
-.promo-p b{color:#ffe066;font:800 clamp(46px,12vw,72px)/1 "Baloo 2",Nunito,sans-serif;display:inline-block;vertical-align:middle;margin-left:6px}
-@media(prefers-reduced-motion:reduce){.promo .off{animation:none}}
-.band{text-align:center}
-.lead{margin-left:auto;margin-right:auto}
-.btn{margin-left:auto;margin-right:auto}
-.chips{justify-content:center}
-.hero .wrap{grid-template-columns:minmax(0,1fr)!important;max-width:760px}
-.hero .mock{order:-1}.pic{position:relative;width:min(460px,96%);margin:0 auto 26px}.pic-main{display:block;width:100%;height:auto;border-radius:20px;box-shadow:0 18px 30px rgba(58,31,15,.28);border:4px solid #fff}.pic-book{position:absolute;right:-2%;bottom:-8%;width:31%;height:auto;border-radius:5px;transform:rotate(5deg);box-shadow:0 14px 24px rgba(0,0,0,.35);z-index:3}.pic-t1{left:50%;top:-14px;transform:translateX(-50%)}.hero .pic{order:-1}
-.hero .lead{max-width:30em}
-.get{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:4px 0 18px;padding:0;list-style:none}
-.get li{background:var(--card);border-radius:16px;padding:12px;display:grid;grid-template-columns:44px minmax(0,1fr);gap:10px;align-items:center;line-height:1.2;text-align:left;box-shadow:0 3px 0 rgba(58,31,15,.12)}
-.get svg{width:44px;height:44px}
-.get b{display:block;font:800 20px/1.05 "Baloo 2",Nunito,sans-serif}
-.get span{font-size:14px;color:var(--mute)}
-.step{text-align:center}
-@media(max-width:700px){.steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.step{display:block;padding:12px 8px;font-size:14px}.step svg{height:64px;margin:0 auto 6px}.step b{font-size:17px}}
-.base{text-align:center}
-.bon div{text-align:center}
-.guar{justify-items:center;grid-template-columns:minmax(0,1fr);text-align:center}
-.guar svg{width:90px}
-details,summary{text-align:left}
-.faq .wrap{max-width:640px}
-.pra h2{text-align:center}
-.pra-list{list-style:none;margin:18px auto 0;padding:0;max-width:520px;display:grid;gap:10px}
-.pra-list li{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;text-align:left;font-weight:600;line-height:1.35}
-.pra-list svg{width:26px;height:26px;flex:none}
-
-/* conversão: mockup, selos de confiança, botão */
-.mock{position:relative;width:min(420px,94%);aspect-ratio:1/0.92;margin:0 auto 22px}
-.m-main{position:absolute;left:50%;top:0;width:52%;height:auto;transform:translateX(-50%) rotate(-2deg);border-radius:6px;box-shadow:0 22px 34px rgba(0,0,0,.30);z-index:3}
-.m-b{position:absolute;width:30%;height:auto;border-radius:4px;box-shadow:0 10px 20px rgba(0,0,0,.24)}
-.m-b1{left:1%;top:14%;transform:rotate(-11deg);z-index:1}
-.m-b3{right:1%;top:14%;transform:rotate(10deg);z-index:1}
-.m-b2{left:50%;bottom:0;transform:translateX(-50%) rotate(2deg);width:26%;z-index:4}
-.m-tag{position:absolute;z-index:5;background:var(--tagbg);color:var(--tagfg);font-weight:800;font-size:clamp(13px,3.4vw,15px);padding:6px 12px;border-radius:999px;box-shadow:0 4px 10px rgba(0,0,0,.2);white-space:nowrap}
-.m-t1{left:0;bottom:22%}.m-t2{right:0;bottom:22%}.m-t3{left:50%;top:-12px;transform:translateX(-50%)}
-.trust{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;list-style:none;padding:0;margin:14px auto 0;font-size:14px;font-weight:700}
-.trust li{display:flex;align-items:center;gap:6px}
-.trust svg{width:18px;height:18px;color:var(--trust)}
-.btn.buy::after{content:"→";font-size:1.15em;margin-left:10px;transition:transform .2s}
-.btn.buy:hover::after{transform:translateX(4px)}
-.btn.pulse{animation:cta 2.2s ease-in-out infinite}
-@keyframes cta{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}
-.btn{max-width:520px;width:100%;font-size:clamp(18px,4.6vw,21px);min-height:62px}
-.launch{display:inline-block;background:var(--tagbg);color:var(--tagfg);font-weight:800;font-size:13px;letter-spacing:.06em;padding:5px 12px;border-radius:999px;margin-bottom:6px}
-.box-cover{width:120px;height:auto;border-radius:5px;box-shadow:0 12px 22px rgba(0,0,0,.25);transform:rotate(-3deg);margin:0 auto 14px;display:block}
-.mid-cta{margin-top:26px}
-@media(prefers-reduced-motion:reduce){.btn.pulse{animation:none}}
-:root{--tagbg:#3a1f0f;--tagfg:#ffd166;--trust:#e0452b}
+footer{padding:24px 16px 110px;font-size:14px;color:var(--mute)}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:9;display:flex;align-items:center;justify-content:center;gap:12px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:2px solid var(--line);box-shadow:0 -6px 18px rgba(58,31,15,.12);transform:translateY(110%);transition:transform .25s}
+.bar.on{transform:none}
+.bar .p{font:800 26px/1 "Baloo 2",sans-serif;color:var(--tom);white-space:nowrap}
+.bar .p s{display:block;font:700 12px Nunito,sans-serif;color:var(--mute)}
+.bar a{flex:0 1 260px;min-height:52px;display:grid;place-items:center;background:var(--tom);color:#fff;border-radius:14px;font-weight:800;font-size:17px;text-decoration:none;box-shadow:0 4px 0 var(--tomd)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{animation:none}.bar{transition:none}}
 </style>
 </head>
 <body>
 
-<div class="promo">
- <p class="promo-k"><span class="off">79% OFF</span> PREÇO DE LANÇAMENTO</p>
- <p class="promo-p">De <s>R$ 47</s> por <b>R$ 9,90</b></p>
-</div>
+<div class="promo"><span class="off">79% OFF</span> Preço de lançamento: <s>R$ 47</s> por <b>R$ 9,90</b></div>
 
-<section class="band hero">
+<header class="band hero">
  <div class="wrap">
-  <div class="pic"><img class="pic-main" src="img/hero-paes.webp" alt="Quatro pães caseiros: pão de ovos com manteiga, pão de queijo de tapioca, pão de aveia e pão de grão-de-bico recheado" width="606" height="486" fetchpriority="high"><img class="pic-book" src="img/capa-livro.webp" alt="Capa do livro Pão de Liquidificador" width="420" height="509" loading="eager" decoding="async"><span class="m-tag pic-t1">30 receitas + 3 bônus</span></div>
-  <div>
-      <h1>Pão caseiro quentinho, feito no liquidificador e sem sovar massa</h1>
-   <p class="lead">Você bate tudo, despeja e assa na frigideira, no forno ou na airfryer. São 30 receitas com aveia, tapioca, ovos e grão-de-bico, e mais da metade fica pronta em até 15 minutos.</p>
-   <ul class="get">
-    <li><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#f6c15a"/><rect x="10" y="8" width="24" height="28" rx="3" fill="#fff" stroke="#3a1f0f" stroke-width="2"/><path d="M14 26c0-6 4-9 8-9s8 3 8 9z" fill="#c4783a"/><path d="M14 13h16" stroke="#e0452b" stroke-width="3" stroke-linecap="round"/></svg><div><b>Livro com 30 receitas</b><span>em 4 bases</span></div></li>
-    <li><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#fde2e3"/><rect x="9" y="18" width="26" height="18" rx="2" fill="#e0452b"/><rect x="7" y="13" width="30" height="7" rx="2" fill="#b9321c"/><path d="M22 13v23" stroke="#ffe066" stroke-width="3"/></svg><div><b>3 bônus</b><span>substituições, recheios e lancheira</span></div></li>
-    <li><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#e4ecfc"/><rect x="14" y="6" width="16" height="32" rx="4" fill="#3a1f0f"/><rect x="16" y="10" width="12" height="22" rx="2" fill="#fff"/><path d="M22 14v10m-4-4 4 4 4-4" stroke="#1d4ed8" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg><div><b>PDF na hora</b><span>abre no celular</span></div></li>
-    <li><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#ddf2e4"/><path d="M22 7l13 5v9c0 9-6 14-13 16-7-2-13-7-13-16v-9z" fill="#1f9d55"/><path d="M16 22l4 4 8-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg><div><b>Garantia</b><span>de 7 dias</span></div></li>
-   </ul>
-   <a class="btn buy pulse" href="https://pay.wiapy.com/jvKuRu4wVj8" target="_blank" rel="noopener">Quero minhas 30 receitas</a>
-   <ul class="trust"><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2" fill="currentColor"/><path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="2.2" fill="none"/></svg>Compra segura</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z" fill="currentColor"/></svg>Acesso na hora</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z" fill="currentColor"/><path d="M8.5 12l2.5 2.5 4.5-5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>Garantia de 7 dias</li></ul>
+  <div class="pic">
+   <img class="main" src="img/hero-paes.webp" alt="Pães caseiros de aveia, tapioca, ovos e grão-de-bico, prontos para comer" width="606" height="486" fetchpriority="high">
+   <img class="book" src="img/capa-livro.webp" alt="Capa do livro Pão de Liquidificador" width="420" height="509">
+   <span class="tag">30 receitas + 3 bônus</span>
   </div>
+  <h1>30 pães caseiros que você faz no liquidificador, sem sovar</h1>
+  <p class="sub">Bate por 1 minuto, despeja e assa na frigideira, no forno ou na airfryer. Mais da metade das receitas fica pronta em até 15 minutos.</p>
+  <a class="btn buy" href="https://pay.wiapy.com/jvKuRu4wVj8" target="_blank" rel="noopener">Quero as 30 receitas<small>por R$ 9,90, acesso na hora</small></a>
+  <ul class="trust"><li>Pagamento seguro</li><li>PDF no celular</li><li>Garantia de 7 dias</li></ul>
+ </div>
+</header>
+
+<section class="band">
+ <div class="wrap">
+  <span class="kick">O que você recebe</span>
+  <h2>1 livro de receitas e 3 bônus, em PDF</h2>
+  <ul class="get">
+   <li><span class="n">30</span><div><b>Livro Pão de Liquidificador</b><span>30 receitas em 4 bases, 39 páginas</span></div></li>
+   <li><span class="n">1</span><div><b>Bônus: Guia de substituições</b><span>o que usar quando faltar um ingrediente</span></div></li>
+   <li><span class="n">2</span><div><b>Bônus: 10 recheios e pastinhas</b><span>para variar o pão todo dia</span></div></li>
+   <li><span class="n">3</span><div><b>Bônus: Congelar e lancheira</b><span>pão pronto para a semana toda</span></div></li>
+  </ul>
  </div>
 </section>
 
-<section class="band bases">
+<section class="band alt" id="cardapio">
  <div class="wrap">
-  <h2>4 bases, 30 pães diferentes</h2>
-  <div class="grid4" id="bases"><div class="base"><img src="img/pao-aveia-480.webp" alt="Pão de aveia fatiado sobre tábua de madeira, com flocos de aveia por cima" width="480" height="599" loading="lazy" decoding="async"><h3>Aveia</h3><div class="n">8 receitas</div><p style="margin:4px 0 0">Pão de forma, pão de frigideira e pãozinho de banana.</p></div><div class="base"><img src="img/pao-tapioca-480.webp" alt="Pães de queijo de tapioca abertos com queijo derretido, e uma airfryer ao fundo" width="480" height="599" loading="lazy" decoding="async"><h3>Tapioca</h3><div class="n">8 receitas</div><p style="margin:4px 0 0">Pão de queijo de frigideira, crepioca e pão de forma.</p></div><div class="base"><img src="img/pao-ovos-480.webp" alt="Pão de ovos fatiado com manteiga e uma xícara de café" width="480" height="599" loading="lazy" decoding="async"><h3>Ovos</h3><div class="n">7 receitas</div><p style="margin:4px 0 0">Pão nuvem, pão de micro-ondas e pão de queijo de airfryer.</p></div><div class="base"><img src="img/pao-grao-de-bico-480.webp" alt="Pão de grão-de-bico recheado com tomate, queijo e rúcula, com grãos-de-bico na tábua" width="480" height="599" loading="lazy" decoding="async"><h3>Grão-de-bico</h3><div class="n">7 receitas</div><p style="margin:4px 0 0">Pão salgado, pão de ervas e torradinha para a lancheira.</p></div></div>
+  <span class="kick">O cardápio</span>
+  <h2>Veja o que você vai preparar</h2>
+  <p class="sub">4 bases e 30 pães diferentes. O tempo ao lado é o tempo total da receita, como está no livro.</p>
+  <div class="bases">
+   <div class="base"><img src="img/pao-tapioca-480.webp" alt="Pães de queijo de tapioca abertos, com queijo derretido" width="480" height="599" loading="lazy" decoding="async"><div class="in"><span class="q">8 receitas</span><h3>Tapioca</h3><ul><li>Crepioca<span class="t">5 min</span></li><li>Pão de queijo de frigideira<span class="t">10 min</span></li><li>Pão de tapioca de pizza<span class="t">12 min</span></li></ul></div></div>
+   <div class="base"><img src="img/pao-ovos-480.webp" alt="Pão de ovos fatiado com manteiga e café" width="480" height="599" loading="lazy" decoding="async"><div class="in"><span class="q">7 receitas</span><h3>Ovos</h3><ul><li>Pão de caneca<span class="t">3 min</span></li><li>Panquequinha de banana<span class="t">8 min</span></li><li>Pão de queijo de airfryer<span class="t">15 min</span></li></ul></div></div>
+   <div class="base"><img src="img/pao-aveia-480.webp" alt="Pão de aveia fatiado sobre tábua de madeira" width="480" height="599" loading="lazy" decoding="async"><div class="in"><span class="q">8 receitas</span><h3>Aveia</h3><ul><li>Wrap de aveia<span class="t">8 min</span></li><li>Pão de aveia de frigideira<span class="t">10 min</span></li><li>Pão de aveia com queijo<span class="t">12 min</span></li></ul></div></div>
+   <div class="base"><img src="img/pao-grao-de-bico-480.webp" alt="Pão de grão-de-bico recheado com tomate, queijo e rúcula" width="480" height="599" loading="lazy" decoding="async"><div class="in"><span class="q">7 receitas</span><h3>Grão-de-bico</h3><ul><li>Pão sírio de grão-de-bico<span class="t">10 min</span></li><li>Pão de grão-de-bico e cenoura<span class="t">15 min</span></li><li>Pãozinho com queijo<span class="t">25 min</span></li></ul></div></div>
+  </div>
+  <details class="all">
+   <summary>Ver as 30 receitas com o tempo de cada uma</summary>
+   <ol>
+    <li>Pão de aveia de frigideira<span class="t">10 min</span></li>
+    <li>Pão de forma de aveia<span class="t">40 min</span></li>
+    <li>Pãozinho de banana e aveia<span class="t">20 min</span></li>
+    <li>Pão de aveia com queijo<span class="t">12 min</span></li>
+    <li>Pãozinho de aveia e cenoura<span class="t">25 min</span></li>
+    <li>Pão de aveia com maçã e canela<span class="t">15 min</span></li>
+    <li>Pãozinho de aveia com iogurte<span class="t">25 min</span></li>
+    <li>Wrap de aveia<span class="t">8 min</span></li>
+    <li>Pão de queijo de frigideira<span class="t">10 min</span></li>
+    <li>Crepioca<span class="t">5 min</span></li>
+    <li>Pão de forma de tapioca<span class="t">40 min</span></li>
+    <li>Pão de queijo de liquidificador<span class="t">30 min</span></li>
+    <li>Pãozinho de tapioca, banana e coco<span class="t">10 min</span></li>
+    <li>Pão de tapioca de pizza<span class="t">12 min</span></li>
+    <li>Pão de tapioca com chia<span class="t">10 min</span></li>
+    <li>Pão de hambúrguer de tapioca<span class="t">25 min</span></li>
+    <li>Pão nuvem<span class="t">30 min</span></li>
+    <li>Pão de caneca<span class="t">3 min</span></li>
+    <li>Pão de queijo de airfryer<span class="t">15 min</span></li>
+    <li>Pão de ovos com espinafre<span class="t">12 min</span></li>
+    <li>Pão de forma de ovos e requeijão<span class="t">35 min</span></li>
+    <li>Panquequinha de banana e ovo<span class="t">8 min</span></li>
+    <li>Pão de ovos com ervas e alho<span class="t">12 min</span></li>
+    <li>Pão salgado de grão-de-bico<span class="t">30 min</span></li>
+    <li>Pão de ervas de grão-de-bico<span class="t">45 min</span></li>
+    <li>Torradinha para a lancheira<span class="t">45 min</span></li>
+    <li>Pão sírio de grão-de-bico<span class="t">10 min</span></li>
+    <li>Pão de grão-de-bico e cenoura<span class="t">15 min</span></li>
+    <li>Pãozinho de grão-de-bico com queijo<span class="t">25 min</span></li>
+    <li>Pãozinho de grão-de-bico, banana e cacau<span class="t">25 min</span></li>
+   </ol>
+  </details>
+  <div class="cta"><a class="btn buy" href="https://pay.wiapy.com/jvKuRu4wVj8" target="_blank" rel="noopener">Quero fazer esses pães<small>30 receitas + 3 bônus por R$ 9,90</small></a></div>
  </div>
- <a class="btn buy mid-cta" href="https://pay.wiapy.com/jvKuRu4wVj8" target="_blank" rel="noopener">Quero as 30 receitas por R$ 9,90</a>
 </section>
 
 <section class="band">
  <div class="wrap">
+  <span class="kick">Por dentro do livro</span>
+  <h2>Cada receita cabe em uma página</h2>
+  <p class="sub">Ingredientes, o passo a passo e como assar em cada aparelho.</p>
+  <div class="pages">
+   <img src="img/pg-pao-queijo.webp" alt="Página do livro com a receita de pão de queijo de frigideira: ingredientes, modo de preparo e como assar" width="520" height="563" loading="lazy" decoding="async">
+   <img src="img/pg-pao-caneca.webp" alt="Página do livro com a receita de pão de caneca: ingredientes, modo de preparo e como assar no micro-ondas, frigideira, forno e airfryer" width="520" height="648" loading="lazy" decoding="async">
+  </div>
+  <p class="note">Páginas reais do livro, do jeito que você recebe.</p>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="wrap">
+  <span class="kick">Como funciona</span>
   <h2>Pronto em 3 passos</h2>
-  <div class="steps" id="steps"><div class="step"><svg viewBox="0 0 120 120"><rect x="34" y="92" width="52" height="20" rx="7" fill="#e0452b"/><path d="M34 20h52l-6 72H40z" fill="#dcecef" stroke="#9cbcc2" stroke-width="3"/><path d="M38 56h44l-4 36H42z" fill="#ead2a6"/><rect x="32" y="12" width="56" height="12" rx="5" fill="#3a1f0f"/><path d="M48 62c4 6 10 6 14 0s10-6 14 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg><div><b>Bata tudo</b>1 minuto no liquidificador.</div></div><div class="step"><svg viewBox="0 0 120 120"><rect x="18" y="26" width="84" height="80" rx="18" fill="#3a1f0f"/><rect x="28" y="38" width="64" height="54" rx="12" fill="#5c3418"/><circle cx="60" cy="65" r="20" fill="#f6c15a" opacity=".5"/><path d="M42 80c0-14 8-22 18-22s18 8 18 22z" fill="#c4783a"/><rect x="40" y="16" width="40" height="12" rx="5" fill="#e0452b"/><circle cx="88" cy="100" r="4" fill="#f6c15a"/></svg><div><b>Asse do seu jeito</b>Frigideira, forno ou airfryer.</div></div><div class="step"><svg viewBox="0 0 120 120"><ellipse cx="60" cy="96" rx="48" ry="10" fill="#c98144"/><path d="M22 92c0-34 18-52 38-52s38 18 38 52z" fill="#c4783a"/><path d="M34 90c0-24 12-38 26-38s26 14 26 38z" fill="#f3d29a"/><g fill="none" stroke="#e0452b" stroke-width="4" stroke-linecap="round"><path d="M48 30c-5-6 5-10 0-18"/><path d="M60 28c-5-6 5-10 0-18"/><path d="M72 30c-5-6 5-10 0-18"/></g></svg><div><b>Sirva quentinho</b>As mais rápidas ficam prontas em até 10 minutos.</div></div></div>
+  <ul class="steps">
+   <li><span class="n">1</span><div><b>Bata tudo</b><br>Cerca de 1 minuto no liquidificador comum.</div></li>
+   <li><span class="n">2</span><div><b>Despeje</b><br>Na frigideira, na forminha ou no cesto da airfryer.</div></li>
+   <li><span class="n">3</span><div><b>Asse e sirva</b><br>As mais rápidas ficam prontas em até 10 minutos.</div></li>
+  </ul>
  </div>
 </section>
 
 <section class="band">
  <div class="wrap">
-  <h2>+ 3 bônus de presente</h2>
-  <div class="bonus" id="bonus"><div class="bon"><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="200" fill="#fde3b0"/><rect x="40" y="26" width="240" height="160" rx="16" fill="#fff"/><rect x="40" y="26" width="240" height="34" rx="16" fill="#e0452b"/><rect x="40" y="44" width="240" height="16" fill="#e0452b"/><text x="160" y="50" text-anchor="middle" font-family="Baloo 2,sans-serif" font-weight="800" font-size="16" fill="#fff">Troque sem erro</text><rect x="54" y="72" width="86" height="28" rx="14" fill="#f7ead5" stroke="#e8d2ac" stroke-width="2"/><text x="97" y="91" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="13" fill="#3a1f0f">ovo</text><path d="M150 86h22m-8-7l8 7-8 7" fill="none" stroke="#e0452b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="182" y="72" width="86" height="28" rx="14" fill="#c4783a" stroke="#e8d2ac" stroke-width="2"/><text x="225" y="91" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="13" fill="#fff">linhaça</text><rect x="54" y="108" width="86" height="28" rx="14" fill="#fdf0d6" stroke="#e8d2ac" stroke-width="2"/><text x="97" y="127" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="13" fill="#3a1f0f">leite</text><path d="M150 122h22m-8-7l8 7-8 7" fill="none" stroke="#e0452b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="182" y="108" width="86" height="28" rx="14" fill="#dcecef" stroke="#e8d2ac" stroke-width="2"/><text x="225" y="127" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="13" fill="#3a1f0f">água</text><rect x="54" y="144" width="86" height="28" rx="14" fill="#e8c98e" stroke="#e8d2ac" stroke-width="2"/><text x="97" y="163" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="13" fill="#3a1f0f">aveia</text><path d="M150 158h22m-8-7l8 7-8 7" fill="none" stroke="#e0452b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="182" y="144" width="86" height="28" rx="14" fill="#fff6e6" stroke="#e8d2ac" stroke-width="2"/><text x="225" y="163" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="13" fill="#3a1f0f">tapioca</text></svg><div><span class="tag">Bônus 1</span><h3>Guia de substituições</h3><p style="margin:0">Acabou um ingrediente? Veja o que usar no lugar.</p></div></div><div class="bon"><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="200" fill="#ffeccc"/><ellipse cx="160" cy="176" rx="130" ry="10" fill="#000" opacity=".1"/><g><rect x="36" y="66" width="68" height="20" rx="6" fill="#a8622c"/><path d="M32 86h76v76a12 12 0 0 1-12 12H44a12 12 0 0 1-12-12z" fill="#e6f1f3" stroke="#9cbcc2" stroke-width="3"/><path d="M36 108h68v52a10 10 0 0 1-10 10H46a10 10 0 0 1-10-10z" fill="#f2a65a"/><path d="M44 112c8 6 16-4 24 2s16-4 24 2" fill="none" stroke="#fff" stroke-width="3" opacity=".6"/></g><g><rect x="126" y="66" width="68" height="20" rx="6" fill="#a8622c"/><path d="M122 86h76v76a12 12 0 0 1-12 12H134a12 12 0 0 1-12-12z" fill="#e6f1f3" stroke="#9cbcc2" stroke-width="3"/><path d="M126 108h68v52a10 10 0 0 1-10 10H136a10 10 0 0 1-10-10z" fill="#f7ead5"/><path d="M134 112c8 6 16-4 24 2s16-4 24 2" fill="none" stroke="#fff" stroke-width="3" opacity=".6"/></g><g><rect x="216" y="66" width="68" height="20" rx="6" fill="#a8622c"/><path d="M212 86h76v76a12 12 0 0 1-12 12H224a12 12 0 0 1-12-12z" fill="#e6f1f3" stroke="#9cbcc2" stroke-width="3"/><path d="M216 108h68v52a10 10 0 0 1-10 10H226a10 10 0 0 1-10-10z" fill="#e0452b"/><path d="M224 112c8 6 16-4 24 2s16-4 24 2" fill="none" stroke="#fff" stroke-width="3" opacity=".6"/></g></svg><div><span class="tag">Bônus 2</span><h3>10 recheios e pastinhas caseiras</h3><p style="margin:0">Para variar o pão todo dia.</p></div></div><div class="bon"><img src="img/lancheira-480.webp" alt="Lancheira azul com sanduíche de pão caseiro, uvas, cenoura e suco" width="480" height="599" loading="lazy" decoding="async"><div><span class="tag">Bônus 3</span><h3>Congelar e mandar na lancheira</h3><p style="margin:0">Como guardar e montar a lancheira.</p></div></div></div>
+  <span class="kick">De presente</span>
+  <h2>+ 3 bônus grátis hoje</h2>
+  <ul class="bon">
+   <li><img src="img/capa-bonus-1.webp" alt="Capa do bônus Guia de substituições" width="260" height="369" loading="lazy" decoding="async"><div><span class="free">Grátis</span><h3>Guia de substituições</h3><p>Acabou um ingrediente? Veja o que usar no lugar.</p></div></li>
+   <li><img src="img/capa-bonus-2.webp" alt="Capa do bônus 10 recheios e pastinhas caseiras" width="260" height="369" loading="lazy" decoding="async"><div><span class="free">Grátis</span><h3>10 recheios e pastinhas</h3><p>Salgados e doces, quase todos feitos no liquidificador.</p></div></li>
+   <li><img src="img/capa-bonus-3.webp" alt="Capa do bônus Guia para congelar e mandar na lancheira" width="260" height="369" loading="lazy" decoding="async"><div><span class="free">Grátis</span><h3>Congelar e lancheira</h3><p>Como deixar pão pronto para a semana e montar a lancheira.</p></div></li>
+  </ul>
+  <div class="cta"><a class="btn buy" href="https://pay.wiapy.com/jvKuRu4wVj8" target="_blank" rel="noopener">Quero o livro e os bônus<small>tudo por R$ 9,90</small></a></div>
  </div>
 </section>
 
-<section class="band pra">
+<section class="band alt">
  <div class="wrap">
-  <h2>Pra quem é</h2>
-  <ul class="pra-list"><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#e0452b"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pra quem quer pão caseiro sem sovar massa</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#e0452b"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pra quem quer variar o café da manhã e o lanche</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#e0452b"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pra quem monta a lancheira das crianças</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#e0452b"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pra quem tem frigideira, forno ou airfryer e pouco tempo</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#e0452b"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pra quem gosta de receitas com aveia, tapioca, ovos ou grão-de-bico</span></li></ul>
+  <span class="kick">Pra quem é</span>
+  <h2>Esse livro é pra você que</h2>
+  <ul class="who">
+   <li>Quer pão caseiro sem sovar massa nem esperar crescer</li>
+   <li>Tem pouco tempo de manhã e quer variar o café</li>
+   <li>Monta lancheira para os filhos ou para o trabalho</li>
+   <li>Usa frigideira, forno ou airfryer, qualquer um serve</li>
+   <li>Nunca fez pão e quer começar por receitas simples</li>
+  </ul>
  </div>
 </section>
 
 <section class="band offer" id="oferta">
- <div class="box">
-  <img class="box-cover" src="img/capa-livro.webp" alt="" width="420" height="509" loading="lazy">
-  <span class="launch">PREÇO DE LANÇAMENTO</span>
+ <div class="wrap">
   <h2>Tudo o que você recebe hoje</h2>
-  <ul id="items"><li><span>Livro com 30 receitas em 4 bases</span><span>✓</span></li><li><span>3 bônus: substituições, recheios e lancheira</span><span>✓</span></li><li><span>Acesso na hora, em PDF</span><span>✓</span></li><li><span>Garantia de 7 dias</span><span>✓</span></li></ul>
-  <p class="was">De <s>R$ 47</s> por apenas</p>
-  <div class="price"><small>R$</small>9,90</div>
-  <a class="btn buy pulse" href="https://pay.wiapy.com/jvKuRu4wVj8" target="_blank" rel="noopener">Sim, quero meu Pão de Liquidificador</a>
-  <p class="small">Pagamento único, no Pix ou no cartão. Depois do pagamento você vai direto para a página de download.</p>
-  <ul class="trust"><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2" fill="currentColor"/><path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="2.2" fill="none"/></svg>Compra segura</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z" fill="currentColor"/></svg>Acesso na hora</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z" fill="currentColor"/><path d="M8.5 12l2.5 2.5 4.5-5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>Garantia de 7 dias</li></ul>
- </div>
- <div class="guar">
-  <svg viewBox="0 0 90 90" aria-hidden="true"><circle cx="45" cy="45" r="42" fill="#e0452b"/><circle cx="45" cy="45" r="34" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="4 4"/><text x="45" y="47" text-anchor="middle" font-family="Baloo 2,sans-serif" font-weight="800" font-size="30" fill="#fff">7</text><text x="45" y="62" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="10" fill="#fff">DIAS</text></svg>
-  <div><h3>Garantia de 7 dias</h3><p style="margin:0">Não gostou? Peça o reembolso pela plataforma e receba o valor de volta.</p></div>
+  <div class="box">
+   <div class="stack" aria-hidden="true">
+    <img class="b1" src="img/capa-bonus-1.webp" alt="" width="260" height="369" loading="lazy">
+    <img class="b2" src="img/capa-bonus-2.webp" alt="" width="260" height="369" loading="lazy">
+    <img class="b3" src="img/capa-bonus-3.webp" alt="" width="260" height="369" loading="lazy">
+    <img class="bk" src="img/capa-livro.webp" alt="" width="420" height="509" loading="lazy">
+   </div>
+   <ul class="items">
+    <li><span>Livro com 30 receitas de pão</span><span>✓</span></li>
+    <li><span>Bônus 1: Guia de substituições</span><span>grátis</span></li>
+    <li><span>Bônus 2: 10 recheios e pastinhas</span><span>grátis</span></li>
+    <li><span>Bônus 3: Congelar e lancheira</span><span>grátis</span></li>
+    <li><span>Acesso na hora, em PDF</span><span>✓</span></li>
+    <li><span>Garantia de 7 dias</span><span>✓</span></li>
+   </ul>
+   <div class="price"><s>De R$ 47</s><b>R$ 9,90</b><span>pagamento único</span></div>
+   <a class="btn buy" href="https://pay.wiapy.com/jvKuRu4wVj8" target="_blank" rel="noopener">Quero as 30 receitas<small>acesso na hora</small></a>
+   <ul class="trust"><li>Pagamento seguro</li><li>PDF no celular</li><li>Garantia de 7 dias</li></ul>
+  </div>
  </div>
 </section>
 
-<section class="band faq">
+<section class="band">
+ <div class="wrap">
+  <div class="guar">
+   <div class="seal"><div><b>7</b>dias</div></div>
+   <div><h3>Garantia de 7 dias</h3><p style="margin:0">Não gostou? Peça o reembolso pela plataforma e receba o valor de volta.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt">
  <div class="wrap">
   <h2>Dúvidas</h2>
-  <div id="faq"><details><summary>Como recebo?</summary><p>Depois do pagamento você vai direto para a página de download do livro e dos 3 bônus.</p></details><details><summary>Preciso de liquidificador potente?</summary><p>Não. O comum de casa serve.</p></details><details><summary>Não tenho airfryer. Consigo?</summary><p>Consegue. As receitas mostram frigideira e forno também.</p></details><details><summary>Quais ingredientes as receitas usam?</summary><p>Cada receita parte de uma das 4 bases: aveia, tapioca, ovos ou grão-de-bico.</p></details></div>
+  <div class="faq">
+   <details><summary>Como recebo?</summary><p>Depois do pagamento você vai direto para a página de download do livro e dos 3 bônus.</p></details>
+   <details><summary>É livro físico?</summary><p>Não. É um livro digital em PDF. Você abre no celular, no computador ou imprime.</p></details>
+   <details><summary>Preciso de liquidificador potente?</summary><p>Não. O comum de casa serve.</p></details>
+   <details><summary>Não tenho airfryer. Consigo?</summary><p>Consegue. Cada receita mostra como assar na frigideira, no forno e na airfryer.</p></details>
+   <details><summary>Quais ingredientes as receitas usam?</summary><p>Cada receita parte de uma das 4 bases: aveia, tapioca, ovos ou grão-de-bico.</p></details>
+  </div>
+  <div class="cta"><a class="btn buy" href="https://pay.wiapy.com/jvKuRu4wVj8" target="_blank" rel="noopener">Quero as 30 receitas<small>por R$ 9,90</small></a></div>
  </div>
 </section>
 
@@ -276,49 +322,12 @@ details,summary{text-align:left}
  <p>Pão de Liquidificador é um livro de receitas digital em PDF.</p>
 </footer>
 
-<div class="bar"><span class="p">R$ 9,90</span><a class="btn buy" href="https://pay.wiapy.com/jvKuRu4wVj8" target="_blank" rel="noopener">Quero as receitas</a></div>
+<div class="bar" id="bar" aria-hidden="true"><div class="p"><s>De R$ 47</s>R$ 9,90</div><a class="buy" href="https://pay.wiapy.com/jvKuRu4wVj8" target="_blank" rel="noopener" tabindex="-1">Quero as receitas</a></div>
 
 <script>
-{
-const CHECKOUT = "https://pay.wiapy.com/jvKuRu4wVj8";
-
-const steps=[
- {t:"Bata tudo",d:"1 minuto no liquidificador.",s:`<svg viewBox="0 0 120 120"><rect x="34" y="92" width="52" height="20" rx="7" fill="#e0452b"/><path d="M34 20h52l-6 72H40z" fill="#dcecef" stroke="#9cbcc2" stroke-width="3"/><path d="M38 56h44l-4 36H42z" fill="#ead2a6"/><rect x="32" y="12" width="56" height="12" rx="5" fill="#3a1f0f"/><path d="M48 62c4 6 10 6 14 0s10-6 14 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>`},
- {t:"Asse do seu jeito",d:"Frigideira, forno ou airfryer.",s:`<svg viewBox="0 0 120 120"><rect x="18" y="26" width="84" height="80" rx="18" fill="#3a1f0f"/><rect x="28" y="38" width="64" height="54" rx="12" fill="#5c3418"/><circle cx="60" cy="65" r="20" fill="#f6c15a" opacity=".5"/><path d="M42 80c0-14 8-22 18-22s18 8 18 22z" fill="#c4783a"/><rect x="40" y="16" width="40" height="12" rx="5" fill="#e0452b"/><circle cx="88" cy="100" r="4" fill="#f6c15a"/></svg>`},
- {t:"Sirva quentinho",d:"As mais rápidas ficam prontas em até 10 minutos.",s:`<svg viewBox="0 0 120 120"><ellipse cx="60" cy="96" rx="48" ry="10" fill="#c98144"/><path d="M22 92c0-34 18-52 38-52s38 18 38 52z" fill="#c4783a"/><path d="M34 90c0-24 12-38 26-38s26 14 26 38z" fill="#f3d29a"/><g fill="none" stroke="#e0452b" stroke-width="4" stroke-linecap="round"><path d="M48 30c-5-6 5-10 0-18"/><path d="M60 28c-5-6 5-10 0-18"/><path d="M72 30c-5-6 5-10 0-18"/></g></svg>`}
-];
-document.getElementById('steps').innerHTML=steps.map(s=>`<div class="step">${s.s}<div><b>${s.t}</b>${s.d}</div></div>`).join('');
-
-const bases=[
- {t:"Aveia",img:"img/pao-aveia-480.webp",alt:"Pão de aveia fatiado sobre tábua de madeira, com flocos de aveia por cima",n:"8 receitas",d:"Pão de forma, pão de frigideira e pãozinho de banana.",bg:"#fde3b0",s:`<g transform="translate(0 6)"><ellipse cx="80" cy="96" rx="58" ry="10" fill="#000" opacity=".1"/><path d="M26 58h108c0 26-24 40-54 40S26 84 26 58z" fill="#e0452b"/><path d="M26 58h108" stroke="#b9321c" stroke-width="4"/><ellipse cx="80" cy="58" rx="54" ry="10" fill="#e8c98e"/>${[[56,52],[70,55],[86,50],[100,56],[64,60],[94,62],[78,60],[110,58],[48,58]].map(([x,y],i)=>`<ellipse cx="${x}" cy="${y}" rx="7" ry="4" transform="rotate(${i*23} ${x} ${y})" fill="#f6dfb0" stroke="#c9a463" stroke-width="1.5"/>`).join('')}<path d="M112 14l-16 40" stroke="#a8622c" stroke-width="6" stroke-linecap="round"/><ellipse cx="94" cy="56" rx="10" ry="6" fill="#a8622c"/></g>`},
- {t:"Tapioca",img:"img/pao-tapioca-480.webp",alt:"Pães de queijo de tapioca abertos com queijo derretido, e uma airfryer ao fundo",n:"8 receitas",d:"Pão de queijo de frigideira, crepioca e pão de forma.",bg:"#ffeccc",s:`<ellipse cx="80" cy="104" rx="50" ry="8" fill="#000" opacity=".1"/><path d="M44 30h72l6 72H38z" fill="#fff" stroke="#e8d2ac" stroke-width="3"/><path d="M44 30l8-14h56l8 14z" fill="#f2e3c6"/><rect x="50" y="52" width="60" height="30" rx="8" fill="#e0452b"/><text x="80" y="72" text-anchor="middle" font-family="Baloo 2,sans-serif" font-weight="800" font-size="15" fill="#fff">tapioca</text>${[[30,98],[124,96],[132,102],[24,104],[118,104]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="3" fill="#fff" stroke="#e8d2ac"/>`).join('')}`},
- {t:"Ovos",img:"img/pao-ovos-480.webp",alt:"Pão de ovos fatiado com manteiga e uma xícara de café",n:"7 receitas",d:"Pão nuvem, pão de micro-ondas e pão de queijo de airfryer.",bg:"#fdf0d6",s:`<ellipse cx="80" cy="104" rx="60" ry="8" fill="#000" opacity=".1"/><path d="M20 76h120l-10 26H30z" fill="#c9a777"/><path d="M20 76h120" stroke="#a8875a" stroke-width="4"/>${[44,80,116].map(x=>`<g><ellipse cx="${x}" cy="62" rx="16" ry="21" fill="#f7ead5"/><path d="M${x-12} 56c2-10 8-16 12-16" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M${x-16} 66c4 12 12 17 16 17s12-5 16-17" fill="#e6d2b2" opacity=".6"/></g>`).join('')}`},
- {t:"Grão-de-bico",img:"img/pao-grao-de-bico-480.webp",alt:"Pão de grão-de-bico recheado com tomate, queijo e rúcula, com grãos-de-bico na tábua",n:"7 receitas",d:"Pão salgado, pão de ervas e torradinha para a lancheira.",bg:"#fbe6bd",s:`<ellipse cx="80" cy="106" rx="46" ry="8" fill="#000" opacity=".1"/><rect x="48" y="26" width="64" height="16" rx="5" fill="#a8622c"/><path d="M46 42h68v56a8 8 0 0 1-8 8H54a8 8 0 0 1-8-8z" fill="#e6f1f3" stroke="#9cbcc2" stroke-width="3"/>${[[60,60],[74,56],[90,60],[102,56],[66,74],[82,72],[98,76],[58,88],[74,90],[90,88],[104,92]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="7" fill="#e9c27a" stroke="#c89a4d" stroke-width="1.5"/><circle cx="${x+2}" cy="${y-2}" r="2" fill="#f7dfa8"/>`).join('')}`}
-];
-document.getElementById('bases').innerHTML=bases.map(b=>`<div class="base"><img src="${b.img}" alt="${b.alt}" width="480" height="599" loading="lazy" decoding="async"><h3>${b.t}</h3><div class="n">${b.n}</div><p style="margin:4px 0 0">${b.d}</p></div>`).join('');
-
-const bonus=[
- {t:"Guia de substituições",d:"Acabou um ingrediente? Veja o que usar no lugar.",s:`<rect width="320" height="200" fill="#fde3b0"/><rect x="40" y="26" width="240" height="160" rx="16" fill="#fff"/><rect x="40" y="26" width="240" height="34" rx="16" fill="#e0452b"/><rect x="40" y="44" width="240" height="16" fill="#e0452b"/><text x="160" y="50" text-anchor="middle" font-family="Baloo 2,sans-serif" font-weight="800" font-size="16" fill="#fff">Troque sem erro</text>${[["ovo","#f7ead5","linhaça","#c4783a"],["leite","#fdf0d6","água","#dcecef"],["aveia","#e8c98e","tapioca","#fff6e6"]].map(([a,ca,b,cb],i)=>{const y=72+i*36;return `<rect x="54" y="${y}" width="86" height="28" rx="14" fill="${ca}" stroke="#e8d2ac" stroke-width="2"/><text x="97" y="${y+19}" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="13" fill="#3a1f0f">${a}</text><path d="M150 ${y+14}h22m-8-7l8 7-8 7" fill="none" stroke="#e0452b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="182" y="${y}" width="86" height="28" rx="14" fill="${cb}" stroke="#e8d2ac" stroke-width="2"/><text x="225" y="${y+19}" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="13" fill="${i==0?'#fff':'#3a1f0f'}">${b}</text>`}).join('')}`},
- {t:"10 recheios e pastinhas caseiras",d:"Para variar o pão todo dia.",s:`<rect width="320" height="200" fill="#ffeccc"/><ellipse cx="160" cy="176" rx="130" ry="10" fill="#000" opacity=".1"/>${[[70,"#f2a65a"],[160,"#f7ead5"],[250,"#e0452b"]].map(([x,c])=>`<g><rect x="${x-34}" y="66" width="68" height="20" rx="6" fill="#a8622c"/><path d="M${x-38} 86h76v76a12 12 0 0 1-12 12H${x-26}a12 12 0 0 1-12-12z" fill="#e6f1f3" stroke="#9cbcc2" stroke-width="3"/><path d="M${x-34} 108h68v52a10 10 0 0 1-10 10H${x-24}a10 10 0 0 1-10-10z" fill="${c}"/><path d="M${x-26} 112c8 6 16-4 24 2s16-4 24 2" fill="none" stroke="#fff" stroke-width="3" opacity=".6"/></g>`).join('')}`},
- {t:"Congelar e mandar na lancheira",img:"img/lancheira-480.webp",alt:"Lancheira azul com sanduíche de pão caseiro, uvas, cenoura e suco",d:"Como guardar e montar a lancheira.",s:`<rect width="320" height="200" fill="#fbe6bd"/><ellipse cx="150" cy="178" rx="110" ry="10" fill="#000" opacity=".1"/><path d="M110 64c0-20 80-20 80 0" fill="none" stroke="#b9321c" stroke-width="10" stroke-linecap="round"/><rect x="56" y="62" width="188" height="110" rx="18" fill="#e0452b"/><rect x="70" y="76" width="160" height="82" rx="12" fill="#fff6e6"/><rect x="80" y="86" width="70" height="62" rx="8" fill="#f6c15a"/><path d="M86 140c0-24 12-36 29-36s29 12 29 36z" fill="#c4783a"/><rect x="158" y="86" width="62" height="28" rx="8" fill="#f2a65a"/><rect x="158" y="120" width="62" height="28" rx="8" fill="#fde3b0"/><g transform="translate(262 52)" stroke="#7fb8c6" stroke-width="5" stroke-linecap="round"><path d="M0-24v48M-21-12l42 24M-21 12l42-24"/></g>`}
-];
-document.getElementById('bonus').innerHTML=bonus.map((b,i)=>`<div class="bon">${b.img?`<img src="${b.img}" alt="${b.alt}" width="480" height="599" loading="lazy" decoding="async">`:`<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${b.s}</svg>`}<div><span class="tag">Bônus ${i+1}</span><h3>${b.t}</h3><p style="margin:0">${b.d}</p></div></div>`).join('');
-
-const items=[["Livro com 30 receitas em 4 bases","✓"],["3 bônus: substituições, recheios e lancheira","✓"],["Acesso na hora, em PDF","✓"],["Garantia de 7 dias","✓"]];
-document.getElementById('items').innerHTML=items.map(([a,b])=>`<li><span>${a}</span><span>${b}</span></li>`).join('');
-
-const faq=[
- ["Como recebo?","Depois do pagamento você vai direto para a página de download do livro e dos 3 bônus."],
- ["Preciso de liquidificador potente?","Não. O comum de casa serve."],
- ["Não tenho airfryer. Consigo?","Consegue. As receitas mostram frigideira e forno também."],
- ["Quais ingredientes as receitas usam?","Cada receita parte de uma das 4 bases: aveia, tapioca, ovos ou grão-de-bico."]
-];
-document.getElementById('faq').innerHTML=faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
-
-document.querySelectorAll('.buy').forEach(b=>{
- if(CHECKOUT){b.href=CHECKOUT;b.target="_blank";b.rel="noopener"}
-});
-}
+(function(){var b=document.getElementById('bar'),h=document.querySelector('.hero'),o=document.getElementById('oferta');
+function f(){var y=h.getBoundingClientRect().bottom<0,r=o.getBoundingClientRect(),v=r.top<innerHeight&&r.bottom>0;var on=y&&!v;b.classList.toggle('on',on);b.setAttribute('aria-hidden',on?'false':'true');b.querySelector('a').tabIndex=on?0:-1}
+addEventListener('scroll',f,{passive:true});f()})();
 </script>
 </body>
 </html>
