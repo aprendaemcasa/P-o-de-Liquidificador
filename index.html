@@ -155,6 +155,13 @@ footer{padding:24px 16px 110px;font-size:14px;color:var(--mute)}
 .bar a{flex:0 1 260px;min-height:52px;display:grid;place-items:center;background:var(--tom);color:#fff;border-radius:14px;font-weight:800;font-size:17px;text-decoration:none;box-shadow:0 4px 0 var(--tomd)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{animation:none}.bar{transition:none}}
 </style>
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1573290757137188');fbq('track','PageView');
+</script>
+<!-- UTMify: repassa as UTMs do anúncio para o checkout -->
+<script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-xcod-sck data-utmify-prevent-subids async defer></script>
 </head>
 <body>
 
@@ -385,6 +392,15 @@ footer{padding:24px 16px 110px;font-size:14px;color:var(--mute)}
 (function(){var b=document.getElementById('bar'),h=document.querySelector('.hero'),o=document.getElementById('oferta');
 function f(){var y=h.getBoundingClientRect().bottom<0,r=o.getBoundingClientRect(),v=r.top<innerHeight&&r.bottom>0;var on=y&&!v;b.classList.toggle('on',on);b.setAttribute('aria-hidden',on?'false':'true');b.querySelector('a').tabIndex=on?0:-1}
 addEventListener('scroll',f,{passive:true});f()})();
+</script>
+<script>
+// Repassa UTMs / fbclid da página para o checkout (rastreio na UTMify) e marca o início do checkout no pixel
+(function(){var q=new URLSearchParams(location.search);
+document.querySelectorAll('a.buy[href*="pay.wiapy.com"]').forEach(function(b){
+ var u=new URL(b.href);['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','src','sck'].forEach(function(k){if(q.get(k))u.searchParams.set(k,q.get(k))});
+ b.href=u.toString();
+ b.addEventListener('click',function(){if(window.fbq)fbq('track','InitiateCheckout',{value:9.90,currency:'BRL'})});
+});})();
 </script>
 </body>
 </html>
