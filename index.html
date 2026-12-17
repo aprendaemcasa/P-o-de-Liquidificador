@@ -149,7 +149,7 @@ footer{padding:28px max(5vw,16px) 110px;text-align:center;font-size:14px;color:v
 .btn{margin-left:auto;margin-right:auto}
 .chips{justify-content:center}
 .hero .wrap{grid-template-columns:minmax(0,1fr)!important;max-width:760px}
-.hero .art{max-width:520px;margin:0 auto 6px;order:-1}
+.hero .mock{order:-1}
 .hero .lead{max-width:30em}
 .get{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:4px 0 18px;padding:0;list-style:none}
 .get li{background:var(--card);border-radius:16px;padding:12px;display:grid;grid-template-columns:44px minmax(0,1fr);gap:10px;align-items:center;line-height:1.2;text-align:left;box-shadow:0 3px 0 rgba(58,31,15,.12)}
@@ -168,6 +168,29 @@ details,summary{text-align:left}
 .pra-list{list-style:none;margin:18px auto 0;padding:0;max-width:520px;display:grid;gap:10px}
 .pra-list li{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;text-align:left;font-weight:600;line-height:1.35}
 .pra-list svg{width:26px;height:26px;flex:none}
+
+/* conversão: mockup, selos de confiança, botão */
+.mock{position:relative;width:min(420px,94%);aspect-ratio:1/0.92;margin:0 auto 22px}
+.m-main{position:absolute;left:50%;top:0;width:52%;height:auto;transform:translateX(-50%) rotate(-2deg);border-radius:6px;box-shadow:0 22px 34px rgba(0,0,0,.30);z-index:3}
+.m-b{position:absolute;width:30%;height:auto;border-radius:4px;box-shadow:0 10px 20px rgba(0,0,0,.24)}
+.m-b1{left:1%;top:14%;transform:rotate(-11deg);z-index:1}
+.m-b3{right:1%;top:14%;transform:rotate(10deg);z-index:1}
+.m-b2{left:50%;bottom:0;transform:translateX(-50%) rotate(2deg);width:26%;z-index:4}
+.m-tag{position:absolute;z-index:5;background:var(--tagbg);color:var(--tagfg);font-weight:800;font-size:clamp(13px,3.4vw,15px);padding:6px 12px;border-radius:999px;box-shadow:0 4px 10px rgba(0,0,0,.2);white-space:nowrap}
+.m-t1{left:0;bottom:22%}.m-t2{right:0;bottom:22%}.m-t3{left:50%;top:-12px;transform:translateX(-50%)}
+.trust{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;list-style:none;padding:0;margin:14px auto 0;font-size:14px;font-weight:700}
+.trust li{display:flex;align-items:center;gap:6px}
+.trust svg{width:18px;height:18px;color:var(--trust)}
+.btn.buy::after{content:"→";font-size:1.15em;margin-left:10px;transition:transform .2s}
+.btn.buy:hover::after{transform:translateX(4px)}
+.btn.pulse{animation:cta 2.2s ease-in-out infinite}
+@keyframes cta{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}
+.btn{max-width:520px;width:100%;font-size:clamp(18px,4.6vw,21px);min-height:62px}
+.launch{display:inline-block;background:var(--tagbg);color:var(--tagfg);font-weight:800;font-size:13px;letter-spacing:.06em;padding:5px 12px;border-radius:999px;margin-bottom:6px}
+.box-cover{width:120px;height:auto;border-radius:5px;box-shadow:0 12px 22px rgba(0,0,0,.25);transform:rotate(-3deg);margin:0 auto 14px;display:block}
+.mid-cta{margin-top:26px}
+@media(prefers-reduced-motion:reduce){.btn.pulse{animation:none}}
+:root{--tagbg:#3a1f0f;--tagfg:#ffd166;--trust:#e0452b}
 </style>
 </head>
 <body>
@@ -179,22 +202,19 @@ details,summary{text-align:left}
 
 <section class="band hero">
  <div class="wrap">
-  <div class="art">
-   <img class="photo" src="pao-ovos.webp" width="720" height="899" fetchpriority="high" alt="Pão de ovos fatiado com manteiga derretendo, ao lado de uma xícara de café">
-   <span class="hand">esse é o de ovos ♥</span>
-  </div>
+  <div class="mock"><img class="m-b m-b1" src="img/capa-bonus-1.webp" alt="" width="260" height="369" loading="eager" decoding="async"><img class="m-b m-b2" src="img/capa-bonus-2.webp" alt="" width="260" height="369" loading="eager" decoding="async"><img class="m-b m-b3" src="img/capa-bonus-3.webp" alt="" width="260" height="369" loading="eager" decoding="async"><img class="m-main" src="img/capa-livro.webp" alt="Capa do livro Pão de Liquidificador" width="420" height="509" fetchpriority="high"><span class="m-tag m-t1">30 receitas</span><span class="m-tag m-t2">+ 3 bônus</span><span class="m-tag m-t3">PDF no celular</span></div>
   <div>
    <ul class="chips"><li>30 receitas</li><li>15 minutos</li><li>airfryer ou frigideira</li></ul>
-   <h1>Pão quentinho em 15 minutos, feito no liquidificador</h1>
-   <p class="lead">Bate tudo e leva pra frigideira, forno ou airfryer. Receitas com aveia, tapioca, ovos e grão-de-bico.</p>
+   <h1>Pão caseiro quentinho em 15 minutos, feito no liquidificador</h1>
+   <p class="lead">Sem sovar massa: bate tudo, leva pra frigideira, forno ou airfryer e serve. São 30 receitas com aveia, tapioca, ovos e grão-de-bico.</p>
    <ul class="get">
     <li><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#f6c15a"/><rect x="10" y="8" width="24" height="28" rx="3" fill="#fff" stroke="#3a1f0f" stroke-width="2"/><path d="M14 26c0-6 4-9 8-9s8 3 8 9z" fill="#c4783a"/><path d="M14 13h16" stroke="#e0452b" stroke-width="3" stroke-linecap="round"/></svg><div><b>Livro com 30 receitas</b><span>em 4 bases</span></div></li>
     <li><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#fde2e3"/><rect x="9" y="18" width="26" height="18" rx="2" fill="#e0452b"/><rect x="7" y="13" width="30" height="7" rx="2" fill="#b9321c"/><path d="M22 13v23" stroke="#ffe066" stroke-width="3"/></svg><div><b>3 bônus</b><span>substituições, recheios e lancheira</span></div></li>
     <li><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#e4ecfc"/><rect x="14" y="6" width="16" height="32" rx="4" fill="#3a1f0f"/><rect x="16" y="10" width="12" height="22" rx="2" fill="#fff"/><path d="M22 14v10m-4-4 4 4 4-4" stroke="#1d4ed8" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg><div><b>PDF na hora</b><span>abre no celular</span></div></li>
     <li><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#ddf2e4"/><path d="M22 7l13 5v9c0 9-6 14-13 16-7-2-13-7-13-16v-9z" fill="#1f9d55"/><path d="M16 22l4 4 8-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg><div><b>Garantia</b><span>de 7 dias</span></div></li>
    </ul>
-   <a class="btn buy" href="https://pay.wiapy.com/jvKuRu4wVj8" target="_blank" rel="noopener">Quero minhas 30 receitas</a>
-   <p class="small" style="margin-top:12px">Acesso na hora · Pix ou cartão</p>
+   <a class="btn buy pulse" href="https://pay.wiapy.com/jvKuRu4wVj8" target="_blank" rel="noopener">Quero minhas 30 receitas</a>
+   <ul class="trust"><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2" fill="currentColor"/><path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="2.2" fill="none"/></svg>Compra segura</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z" fill="currentColor"/></svg>Acesso na hora</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z" fill="currentColor"/><path d="M8.5 12l2.5 2.5 4.5-5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>Garantia de 7 dias</li></ul>
   </div>
  </div>
 </section>
@@ -204,11 +224,12 @@ details,summary{text-align:left}
   <h2>4 bases, 30 pães diferentes</h2>
   <div class="grid4" id="bases"><div class="base"><img src="pao-aveia.webp" alt="Pão de aveia fatiado sobre tábua de madeira, com flocos de aveia por cima" width="720" height="899" loading="lazy" decoding="async"><h3>Aveia</h3><div class="n">8 receitas</div><p style="margin:4px 0 0">Pão de forma, pão de frigideira e pãozinho de banana.</p></div><div class="base"><img src="pao-tapioca.webp" alt="Pães de queijo de tapioca abertos com queijo derretido, e uma airfryer ao fundo" width="720" height="899" loading="lazy" decoding="async"><h3>Tapioca</h3><div class="n">8 receitas</div><p style="margin:4px 0 0">Pão de queijo de frigideira, crepioca e pão de forma.</p></div><div class="base"><img src="pao-ovos.webp" alt="Pão de ovos fatiado com manteiga e uma xícara de café" width="720" height="899" loading="lazy" decoding="async"><h3>Ovos</h3><div class="n">7 receitas</div><p style="margin:4px 0 0">Pão nuvem, pão de micro-ondas e pão de queijo de airfryer.</p></div><div class="base"><img src="pao-grao-de-bico.webp" alt="Pão de grão-de-bico recheado com tomate, queijo e rúcula, com grãos-de-bico na tábua" width="720" height="899" loading="lazy" decoding="async"><h3>Grão-de-bico</h3><div class="n">7 receitas</div><p style="margin:4px 0 0">Pão salgado, pão de ervas e torradinha para a lancheira.</p></div></div>
  </div>
+ <a class="btn buy mid-cta" href="https://pay.wiapy.com/jvKuRu4wVj8" target="_blank" rel="noopener">Quero as 30 receitas por R$ 9,90</a>
 </section>
 
 <section class="band">
  <div class="wrap">
-  <h2>Em 3 passos</h2>
+  <h2>Pronto em 3 passos</h2>
   <div class="steps" id="steps"><div class="step"><svg viewBox="0 0 120 120"><rect x="34" y="92" width="52" height="20" rx="7" fill="#e0452b"/><path d="M34 20h52l-6 72H40z" fill="#dcecef" stroke="#9cbcc2" stroke-width="3"/><path d="M38 56h44l-4 36H42z" fill="#ead2a6"/><rect x="32" y="12" width="56" height="12" rx="5" fill="#3a1f0f"/><path d="M48 62c4 6 10 6 14 0s10-6 14 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg><div><b>Bata tudo</b>1 minuto no liquidificador.</div></div><div class="step"><svg viewBox="0 0 120 120"><rect x="18" y="26" width="84" height="80" rx="18" fill="#3a1f0f"/><rect x="28" y="38" width="64" height="54" rx="12" fill="#5c3418"/><circle cx="60" cy="65" r="20" fill="#f6c15a" opacity=".5"/><path d="M42 80c0-14 8-22 18-22s18 8 18 22z" fill="#c4783a"/><rect x="40" y="16" width="40" height="12" rx="5" fill="#e0452b"/><circle cx="88" cy="100" r="4" fill="#f6c15a"/></svg><div><b>Asse do seu jeito</b>Frigideira, forno ou airfryer.</div></div><div class="step"><svg viewBox="0 0 120 120"><ellipse cx="60" cy="96" rx="48" ry="10" fill="#c98144"/><path d="M22 92c0-34 18-52 38-52s38 18 38 52z" fill="#c4783a"/><path d="M34 90c0-24 12-38 26-38s26 14 26 38z" fill="#f3d29a"/><g fill="none" stroke="#e0452b" stroke-width="4" stroke-linecap="round"><path d="M48 30c-5-6 5-10 0-18"/><path d="M60 28c-5-6 5-10 0-18"/><path d="M72 30c-5-6 5-10 0-18"/></g></svg><div><b>Sirva quentinho</b>Café na mesa em cerca de 15 minutos.</div></div></div>
  </div>
 </section>
@@ -229,12 +250,15 @@ details,summary{text-align:left}
 
 <section class="band offer" id="oferta">
  <div class="box">
-  <h2>Você recebe hoje</h2>
+  <img class="box-cover" src="img/capa-livro.webp" alt="" width="420" height="509" loading="lazy">
+  <span class="launch">PREÇO DE LANÇAMENTO</span>
+  <h2>Tudo o que você recebe hoje</h2>
   <ul id="items"><li><span>Livro com 30 receitas em 4 bases</span><span>✓</span></li><li><span>3 bônus: substituições, recheios e lancheira</span><span>✓</span></li><li><span>Acesso na hora, em PDF</span><span>✓</span></li><li><span>Garantia de 7 dias</span><span>✓</span></li></ul>
   <p class="was">De <s>R$ 47</s> por apenas</p>
   <div class="price"><small>R$</small>9,90</div>
-  <a class="btn buy" href="https://pay.wiapy.com/jvKuRu4wVj8" target="_blank" rel="noopener">Sim, quero meu Pão de Liquidificador</a>
-  <p class="small">Pagamento único. Depois do pagamento você vai direto para a página de download.</p>
+  <a class="btn buy pulse" href="https://pay.wiapy.com/jvKuRu4wVj8" target="_blank" rel="noopener">Sim, quero meu Pão de Liquidificador</a>
+  <p class="small">Pagamento único, no Pix ou no cartão. Depois do pagamento você vai direto para a página de download.</p>
+  <ul class="trust"><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2" fill="currentColor"/><path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="2.2" fill="none"/></svg>Compra segura</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z" fill="currentColor"/></svg>Acesso na hora</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z" fill="currentColor"/><path d="M8.5 12l2.5 2.5 4.5-5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>Garantia de 7 dias</li></ul>
  </div>
  <div class="guar">
   <svg viewBox="0 0 90 90" aria-hidden="true"><circle cx="45" cy="45" r="42" fill="#e0452b"/><circle cx="45" cy="45" r="34" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="4 4"/><text x="45" y="47" text-anchor="middle" font-family="Baloo 2,sans-serif" font-weight="800" font-size="30" fill="#fff">7</text><text x="45" y="62" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="10" fill="#fff">DIAS</text></svg>
