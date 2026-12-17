@@ -135,217 +135,107 @@ footer{padding:28px max(5vw,16px) 110px;text-align:center;font-size:14px;color:v
 .base:nth-child(odd){transform:rotate(-.6deg)}.base:nth-child(even){transform:rotate(.6deg)}
 @media(prefers-reduced-motion:reduce){.base{transform:none!important}}
 .toast{position:fixed;left:50%;top:16px;transform:translateX(-50%);z-index:9;background:#3a1f0f;color:#fff;padding:12px 18px;border-radius:12px;font-weight:700;max-width:calc(100% - 32px);display:none}
+
+/* versão enxuta e centralizada */
+.promo{background:#e0452b;color:#fff;text-align:center;padding:18px 14px 20px;border-bottom:6px solid #b9321c}
+.promo p{margin:0}
+.promo-k{font-weight:800;font-size:clamp(15px,3.6vw,20px);letter-spacing:.04em;display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}
+.promo .off{background:#ffe066;color:#3a1f0f;border-radius:10px;padding:6px 14px;font:800 clamp(20px,5vw,28px)/1.1 "Baloo 2",Nunito,sans-serif;animation:pulse 1.6s ease-in-out infinite}
+.promo-p{font-weight:800;font-size:clamp(22px,5.4vw,32px);margin-top:8px;line-height:1.1}
+.promo-p s{opacity:.75;font-weight:600}
+.promo-p b{color:#ffe066;font:800 clamp(46px,12vw,72px)/1 "Baloo 2",Nunito,sans-serif;display:inline-block;vertical-align:middle;margin-left:6px}
+@media(prefers-reduced-motion:reduce){.promo .off{animation:none}}
+.band{text-align:center}
+.lead{margin-left:auto;margin-right:auto}
+.btn{margin-left:auto;margin-right:auto}
+.chips{justify-content:center}
+.hero .wrap{grid-template-columns:minmax(0,1fr)!important;max-width:760px}
+.hero .art{max-width:520px;margin:0 auto 6px;order:-1}
+.hero .lead{max-width:30em}
+.get{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:4px 0 18px;padding:0;list-style:none}
+.get li{background:var(--card);border-radius:16px;padding:12px;display:grid;grid-template-columns:44px minmax(0,1fr);gap:10px;align-items:center;line-height:1.2;text-align:left;box-shadow:0 3px 0 rgba(58,31,15,.12)}
+.get svg{width:44px;height:44px}
+.get b{display:block;font:800 20px/1.05 "Baloo 2",Nunito,sans-serif}
+.get span{font-size:14px;color:var(--mute)}
+.step{text-align:center}
+@media(max-width:700px){.steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.step{display:block;padding:12px 8px;font-size:14px}.step svg{height:64px;margin:0 auto 6px}.step b{font-size:17px}}
+.base{text-align:center}
+.bon div{text-align:center}
+.guar{justify-items:center;grid-template-columns:minmax(0,1fr);text-align:center}
+.guar svg{width:90px}
+details,summary{text-align:left}
+.faq .wrap{max-width:640px}
 </style>
 </head>
 <body>
 
-<div class="topbar"><span class="off">79% OFF</span><span>PREÇO DE LANÇAMENTO: de <s>R$ 47</s> por <b>R$ 9,90</b></span><span>Só nesta página</span></div>
-
-<!-- ============================================================
-  LINK DE CHECKOUT: cole o seu link (Kiwify, Hotmart etc.) entre as aspas
-  na linha  const CHECKOUT = ""  no script no fim desta página.
-  Enquanto estiver vazio, os botões mostram um aviso e não levam a lugar nenhum.
-============================================================= -->
+<div class="promo">
+ <p class="promo-k"><span class="off">79% OFF</span> PREÇO DE LANÇAMENTO</p>
+ <p class="promo-p">De <s>R$ 47</s> por <b>R$ 9,90</b></p>
+</div>
 
 <section class="band hero">
  <div class="wrap">
-  <div>
-   <ul class="chips"><li>30 receitas</li><li>15 minutos</li><li>sem açúcar</li></ul>
-   <p class="hand">sem sovar e sem esperar crescer</p>
-   <h1>Chega de correr pra padaria: pão quentinho em 15 minutos, feito no liquidificador</h1>
-   <p class="lead">É só jogar tudo no copo do liquidificador, bater um minutinho e levar pra frigideira, pro forno ou pra airfryer. São 30 receitas sem açúcar e sem farinha de trigo, com coisa que tem em qualquer mercado.</p>
-   <p class="anchor">De <s>R$ 47</s> por apenas <b>R$ 9,90</b></p>
-   <a class="btn buy" href="#oferta">Quero minhas 30 receitas por R$ 9,90</a>
-   <p class="small" style="margin-top:12px">Acesso na hora, logo após o pagamento · Garantia de 7 dias · Pix ou cartão</p>
-  </div>
   <div class="art">
    <img class="photo" src="pao-ovos.webp" width="720" height="899" fetchpriority="high" alt="Pão de ovos fatiado com manteiga derretendo, ao lado de uma xícara de café">
    <span class="hand">esse é o de ovos ♥</span>
+  </div>
+  <div>
+   <ul class="chips"><li>30 receitas</li><li>15 minutos</li><li>sem açúcar</li></ul>
+   <h1>Pão quentinho em 15 minutos, feito no liquidificador</h1>
+   <p class="lead">Bate tudo, leva pra frigideira, forno ou airfryer. Sem açúcar e sem farinha de trigo.</p>
+   <ul class="get">
+    <li><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#f6c15a"/><rect x="10" y="8" width="24" height="28" rx="3" fill="#fff" stroke="#3a1f0f" stroke-width="2"/><path d="M14 26c0-6 4-9 8-9s8 3 8 9z" fill="#c4783a"/><path d="M14 13h16" stroke="#e0452b" stroke-width="3" stroke-linecap="round"/></svg><div><b>Livro com 30 receitas</b><span>em 4 bases</span></div></li>
+    <li><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#fde2e3"/><rect x="9" y="18" width="26" height="18" rx="2" fill="#e0452b"/><rect x="7" y="13" width="30" height="7" rx="2" fill="#b9321c"/><path d="M22 13v23" stroke="#ffe066" stroke-width="3"/></svg><div><b>3 bônus</b><span>substituições, recheios e lancheira</span></div></li>
+    <li><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#e4ecfc"/><rect x="14" y="6" width="16" height="32" rx="4" fill="#3a1f0f"/><rect x="16" y="10" width="12" height="22" rx="2" fill="#fff"/><path d="M22 14v10m-4-4 4 4 4-4" stroke="#1d4ed8" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg><div><b>PDF na hora</b><span>abre no celular</span></div></li>
+    <li><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#ddf2e4"/><path d="M22 7l13 5v9c0 9-6 14-13 16-7-2-13-7-13-16v-9z" fill="#1f9d55"/><path d="M16 22l4 4 8-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg><div><b>Garantia</b><span>de 7 dias</span></div></li>
+   </ul>
+   <a class="btn buy" href="#oferta">Quero minhas 30 receitas</a>
+   <p class="small" style="margin-top:12px">Acesso na hora · Pix ou cartão</p>
   </div>
  </div>
 </section>
 
 <section class="band bases">
  <div class="wrap">
-  <h2>4 bases, 30 pães diferentes: dá pra variar o mês inteiro</h2>
-  <p class="lead">Começa pela base que já tem aí no armário. Com aveia sai pão de forma, com tapioca sai pão de queijo de frigideira, com banana sai pãozinho doce. E por aí vai.</p>
+  <h2>4 bases, 30 pães diferentes</h2>
   <div class="grid4" id="bases"></div>
  </div>
 </section>
 
-<section class="band mock">
- <div class="wrap">
-  <div class="art" aria-hidden="true">
-   <svg viewBox="0 0 520 380">
-    <defs>
-     <linearGradient id="cv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8cd6a"/><stop offset="1" stop-color="#eaa83f"/></linearGradient>
-     <linearGradient id="sp" x1="0" x2="1"><stop offset="0" stop-color="#7c3f17"/><stop offset="1" stop-color="#b5652a"/></linearGradient>
-     <linearGradient id="cr3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d98a3d"/><stop offset="1" stop-color="#9c5220"/></linearGradient>
-     <linearGradient id="ph3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fde3b0"/></linearGradient>
-    </defs>
-    <ellipse cx="250" cy="356" rx="230" ry="16" fill="#000" opacity=".14"/>
-    <polygon points="74,46 104,34 104,328 74,340" fill="url(#sp)"/>
-    <polygon points="304,54 318,62 318,350 304,344" fill="#fff6e4"/>
-    <path d="M307 80v258M311 84v258M315 88v256" stroke="#e8d2ac" stroke-width="1"/>
-    <g transform="matrix(1 .1 0 1 104 34)">
-     <rect width="200" height="294" rx="4" fill="url(#cv)"/>
-     <rect width="200" height="62" fill="#e0452b"/>
-     <text x="100" y="40" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="15" fill="#fff" letter-spacing="1">30 RECEITAS</text>
-     <text x="100" y="98" text-anchor="middle" font-family="Baloo 2,sans-serif" font-weight="800" font-size="30" fill="#3a1f0f">Pão de</text>
-     <text x="100" y="128" text-anchor="middle" font-family="Baloo 2,sans-serif" font-weight="800" font-size="27" fill="#3a1f0f">Liquidificador</text>
-     <text x="100" y="150" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="12" fill="#7c3f17">sem açúcar · pronto em 15 minutos</text>
-     <ellipse cx="100" cy="238" rx="74" ry="9" fill="#a8622c" opacity=".6"/>
-     <path d="M36 236c0-44 30-66 64-66s64 22 64 66z" fill="url(#cr3)"/>
-     <path d="M50 218c8-22 28-34 50-34s42 12 50 34" fill="none" stroke="#f0b06a" stroke-width="5" stroke-linecap="round" opacity=".7"/>
-     <path d="M70 196l8 12M98 188l4 14M126 196l-4 12" stroke="#7c3f17" stroke-width="5" stroke-linecap="round"/>
-     <rect x="40" y="258" width="120" height="24" rx="12" fill="#3a1f0f"/>
-     <text x="100" y="275" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="11" fill="#fff8ec">4 bases · 3 bônus</text>
-     <path d="M0 0h200v294" fill="none" stroke="#fff" stroke-width="2" opacity=".25"/>
-    </g>
-    <g transform="translate(352 96) rotate(-6)">
-     <rect width="136" height="250" rx="22" fill="#2b1608"/>
-     <rect x="8" y="10" width="120" height="230" rx="16" fill="url(#ph3)"/>
-     <rect x="50" y="16" width="36" height="6" rx="3" fill="#2b1608"/>
-     <text x="68" y="48" text-anchor="middle" font-family="Baloo 2,sans-serif" font-weight="800" font-size="15" fill="#3a1f0f">Receitas</text>
-     <g font-family="Nunito,sans-serif" font-weight="800" font-size="11" fill="#3a1f0f">
-      <rect x="18" y="62" width="100" height="34" rx="10" fill="#fff" stroke="#efd9b8"/><circle cx="34" cy="79" r="9" fill="#e8c98e"/><text x="48" y="83">Aveia · 8</text>
-      <rect x="18" y="102" width="100" height="34" rx="10" fill="#fff" stroke="#efd9b8"/><circle cx="34" cy="119" r="9" fill="#fff6e6" stroke="#e8d2ac"/><text x="48" y="123">Tapioca · 8</text>
-      <rect x="18" y="142" width="100" height="34" rx="10" fill="#fff" stroke="#efd9b8"/><circle cx="34" cy="159" r="9" fill="#f7ead5" stroke="#e6d2b2"/><text x="48" y="163">Ovos · 7</text>
-      <rect x="18" y="182" width="100" height="34" rx="10" fill="#fff" stroke="#efd9b8"/><circle cx="34" cy="199" r="9" fill="#e9c27a"/><text x="48" y="203">Grão-de-bico · 7</text>
-     </g>
-    </g>
-   </svg>
-  </div>
-  <div>
-   <p class="hand">acesso na hora</p>
-   <h2>Tudo isso liberado logo após o pagamento</h2>
-   <p class="lead">Um livro digital em PDF com 30 receitas de pão separadas pelas 4 bases, mais os 3 bônus. Abre no celular, no computador ou impresso. É pagar e começar a usar no mesmo dia.</p>
-   <a class="btn buy" href="#oferta">Quero o livro agora por R$ 9,90</a>
-  </div>
- </div>
-</section>
-
 <section class="band">
  <div class="wrap">
-  <h2>Três passos e uma louça só pra lavar</h2>
-  <p class="lead">Se você sabe ligar um liquidificador, você sabe fazer esses pães. Ele faz o trabalho pesado, e você lava uma louça só.</p>
+  <h2>Em 3 passos</h2>
   <div class="steps" id="steps"></div>
  </div>
 </section>
 
-<section class="band inside">
- <div class="wrap">
-  <div class="art" aria-hidden="true">
-   <svg viewBox="0 0 320 520">
-    <defs><linearGradient id="ph2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fff1d6"/></linearGradient></defs>
-    <ellipse cx="160" cy="506" rx="120" ry="10" fill="#000" opacity=".12"/>
-    <rect x="20" y="0" width="280" height="500" rx="38" fill="#2b1608"/>
-    <rect x="32" y="14" width="256" height="472" rx="28" fill="url(#ph2)"/>
-    <rect x="128" y="22" width="64" height="10" rx="5" fill="#2b1608"/>
-    <rect x="48" y="48" width="224" height="150" rx="18" fill="#f6c15a"/>
-    <ellipse cx="160" cy="172" rx="90" ry="12" fill="#c98144"/>
-    <path d="M86 170c0-42 32-64 74-64s74 22 74 64z" fill="#c4783a"/>
-    <path d="M100 170c0-30 26-48 60-48" fill="none" stroke="#e9a560" stroke-width="6" stroke-linecap="round"/>
-    <path d="M220 96l20-16M232 112l26-6" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".8"/>
-    <text x="48" y="232" font-family="Baloo 2,sans-serif" font-weight="800" font-size="21" fill="#3a1f0f">Pão de aveia</text>
-    <text x="48" y="256" font-family="Baloo 2,sans-serif" font-weight="800" font-size="21" fill="#3a1f0f">de frigideira</text>
-    <g font-family="Nunito,sans-serif" font-weight="800" font-size="12">
-     <rect x="48" y="272" width="66" height="26" rx="13" fill="#fde3b0"/><text x="81" y="289" text-anchor="middle" fill="#3a1f0f">10 min</text>
-     <rect x="120" y="272" width="80" height="26" rx="13" fill="#fde3b0"/><text x="160" y="289" text-anchor="middle" fill="#3a1f0f">custo baixo</text>
-     <rect x="206" y="272" width="66" height="26" rx="13" fill="#fde3b0"/><text x="239" y="289" text-anchor="middle" fill="#3a1f0f">1 porção</text>
-    </g>
-    <g font-family="Nunito,sans-serif" font-size="13" fill="#5a3a24">
-     <text x="48" y="326" font-weight="800" fill="#e0452b">Ingredientes</text>
-     <text x="48" y="348">• 2 ovos</text><text x="48" y="368">• 4 colheres de sopa de aveia</text>
-     <text x="48" y="388">• 1 pitada de sal</text><text x="48" y="408">• 1 colher de chá de fermento</text>
-    </g>
-    <g font-family="Nunito,sans-serif" font-weight="800" font-size="11">
-     <rect x="48" y="430" width="70" height="38" rx="12" fill="#e0452b"/><text x="83" y="454" text-anchor="middle" fill="#fff">Frigideira</text>
-     <rect x="125" y="430" width="70" height="38" rx="12" fill="#fff" stroke="#efd9b8" stroke-width="2"/><text x="160" y="454" text-anchor="middle" fill="#3a1f0f">Forno</text>
-     <rect x="202" y="430" width="70" height="38" rx="12" fill="#fff" stroke="#efd9b8" stroke-width="2"/><text x="237" y="454" text-anchor="middle" fill="#3a1f0f">Airfryer</text>
-    </g>
-   </svg>
-   <p class="small" style="text-align:center;margin-top:10px">Exemplo de página do PDF</p>
-  </div>
-  <div>
-   <h2>Receita que cabe numa tela do celular, até pra quem nunca fez pão</h2>
-   <p class="lead">Nada de texto comprido. Você abre no celular, apoia na bancada e vai seguindo.</p>
-   <ul class="ticks">
-    <li><b>Foto do passo a passo</b> para você ver o ponto da massa.</li>
-    <li><b>Tempo e rendimento</b> de cada pão, para planejar a manhã.</li>
-    <li><b>Custo estimado</b> da receita, para comparar com o que você gasta na padaria.</li>
-    <li><b>Três jeitos de assar:</b> frigideira, forno ou airfryer.</li>
-    <li><b>Ingredientes de mercado comum.</b> Nada de loja especial nem produto importado.</li>
-   </ul>
-   <a class="btn buy" href="#oferta">Quero o PDF agora por R$ 9,90</a>
-  </div>
- </div>
-</section>
-
-<section class="band forwho">
- <div class="wrap">
-  <h2>Este livro é para você se…</h2>
-  <ul class="ticks">
-   <li>Você sai cedo e quer pão quentinho em casa sem passar na padaria.</li>
-   <li>Você quer variar o café da manhã gastando pouco.</li>
-   <li>Seus filhos levam lanche para a escola e você prefere algo feito em casa.</li>
-   <li>Você tem frigideira ou airfryer e quer receitas rápidas para usar todo dia.</li>
-   <li>Você nunca fez pão e quer começar sem sovar massa.</li>
-  </ul>
-  <a class="btn buy" href="#oferta">Sou eu, quero as 30 receitas</a>
- </div>
-</section>
-
-<section class="band why">
- <div class="wrap">
-  <h2>Faça as contas</h2>
-  <p class="lead">Pão feito na hora, do jeito que a sua família gosta, sem sair de casa cedo e sem pagar caro todo dia na padaria.</p>
-  <div class="trio">
-   <div><strong>15 min</strong>do liquidificador até a mesa, na maioria das receitas. Dá tempo antes de sair de casa.</div>
-   <div><strong>0 açúcar</strong>nas massas. O doce vem de fruta, como banana e maçã.</div>
-   <div><strong>R$ 9,90</strong>uma vez só. O livro fica com você e dá pra usar todo dia.</div>
-  </div>
- </div>
-</section>
-
 <section class="band">
  <div class="wrap">
-  <h2>E ainda leva 3 bônus de presente</h2>
-  <p class="lead">Para o pão não ficar só na vontade, vêm junto o guia de substituições, os recheios e o guia para o dia corrido.</p>
+  <h2>+ 3 bônus de presente</h2>
   <div class="bonus" id="bonus"></div>
  </div>
 </section>
 
 <section class="band offer" id="oferta">
  <div class="box">
-  <h2>Tudo o que você recebe hoje</h2>
+  <h2>Você recebe hoje</h2>
   <ul id="items"></ul>
-  <p class="small" style="margin:0">Pagamento único, sem mensalidade</p>
   <p class="was">De <s>R$ 47</s> por apenas</p>
   <div class="price"><small>R$</small>9,90</div>
-  <p class="hand">menos que um café com pão na padaria</p>
   <a class="btn buy" href="#oferta">Sim, quero meu Pão de Liquidificador</a>
-  <p class="urg">Preço de lançamento. Esse valor pode subir quando o lançamento acabar.</p>
-  <p class="small">Pix ou cartão. Assim que o pagamento é aprovado, você vai direto para a página de download.</p>
+  <p class="small">Pagamento único. Depois do pagamento você vai direto para a página de download.</p>
  </div>
  <div class="guar">
   <svg viewBox="0 0 90 90" aria-hidden="true"><circle cx="45" cy="45" r="42" fill="#e0452b"/><circle cx="45" cy="45" r="34" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="4 4"/><text x="45" y="47" text-anchor="middle" font-family="Baloo 2,sans-serif" font-weight="800" font-size="30" fill="#fff">7</text><text x="45" y="62" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="10" fill="#fff">DIAS</text></svg>
-  <div><h3>Risco zero: garantia de 7 dias</h3><p style="margin:0">Se não gostar das receitas, peça o reembolso em até 7 dias pela própria plataforma de pagamento. Você recebe o valor de volta, sem burocracia.</p></div>
+  <div><h3>Garantia de 7 dias</h3><p style="margin:0">Não gostou? Peça o reembolso pela plataforma e receba o valor de volta.</p></div>
  </div>
 </section>
 
 <section class="band faq">
  <div class="wrap">
-  <h2>Perguntas frequentes</h2>
+  <h2>Dúvidas</h2>
   <div id="faq"></div>
- </div>
-</section>
-
-<section class="band final">
- <div class="wrap">
-  <h2>Amanhã cedo, o pão pode sair do seu liquidificador</h2>
-  <p class="lead" style="margin:0 auto;color:#fff1da">30 receitas, 3 bônus e 7 dias de garantia, de <s>R$ 47</s> por R$ 9,90. Menos do que um pão na chapa.</p>
-  <a class="btn buy" href="#oferta">Quero começar amanhã cedo</a>
  </div>
 </section>
 
@@ -358,13 +248,12 @@ footer{padding:28px max(5vw,16px) 110px;text-align:center;font-size:14px;color:v
 
 <script>
 {
-/* Cole aqui o link do checkout, por exemplo "https://pay.kiwify.com.br/xxxx" */
 const CHECKOUT = "https://pay.wiapy.com/jvKuRu4wVj8";
 
 const steps=[
- {t:"Bata tudo",d:"Coloque os ingredientes no liquidificador e bata por 1 minuto.",s:`<svg viewBox="0 0 120 120"><rect x="34" y="92" width="52" height="20" rx="7" fill="#e0452b"/><path d="M34 20h52l-6 72H40z" fill="#dcecef" stroke="#9cbcc2" stroke-width="3"/><path d="M38 56h44l-4 36H42z" fill="#ead2a6"/><rect x="32" y="12" width="56" height="12" rx="5" fill="#3a1f0f"/><path d="M48 62c4 6 10 6 14 0s10-6 14 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>`},
- {t:"Asse do seu jeito",d:"Frigideira, forno ou airfryer. Cada receita mostra o tempo certo.",s:`<svg viewBox="0 0 120 120"><rect x="18" y="26" width="84" height="80" rx="18" fill="#3a1f0f"/><rect x="28" y="38" width="64" height="54" rx="12" fill="#5c3418"/><circle cx="60" cy="65" r="20" fill="#f6c15a" opacity=".5"/><path d="M42 80c0-14 8-22 18-22s18 8 18 22z" fill="#c4783a"/><rect x="40" y="16" width="40" height="12" rx="5" fill="#e0452b"/><circle cx="88" cy="100" r="4" fill="#f6c15a"/></svg>`},
- {t:"Sirva quentinho",d:"Corte, recheie e pronto. O café está na mesa em cerca de 15 minutos.",s:`<svg viewBox="0 0 120 120"><ellipse cx="60" cy="96" rx="48" ry="10" fill="#c98144"/><path d="M22 92c0-34 18-52 38-52s38 18 38 52z" fill="#c4783a"/><path d="M34 90c0-24 12-38 26-38s26 14 26 38z" fill="#f3d29a"/><g fill="none" stroke="#e0452b" stroke-width="4" stroke-linecap="round"><path d="M48 30c-5-6 5-10 0-18"/><path d="M60 28c-5-6 5-10 0-18"/><path d="M72 30c-5-6 5-10 0-18"/></g></svg>`}
+ {t:"Bata tudo",d:"1 minuto no liquidificador.",s:`<svg viewBox="0 0 120 120"><rect x="34" y="92" width="52" height="20" rx="7" fill="#e0452b"/><path d="M34 20h52l-6 72H40z" fill="#dcecef" stroke="#9cbcc2" stroke-width="3"/><path d="M38 56h44l-4 36H42z" fill="#ead2a6"/><rect x="32" y="12" width="56" height="12" rx="5" fill="#3a1f0f"/><path d="M48 62c4 6 10 6 14 0s10-6 14 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>`},
+ {t:"Asse do seu jeito",d:"Frigideira, forno ou airfryer.",s:`<svg viewBox="0 0 120 120"><rect x="18" y="26" width="84" height="80" rx="18" fill="#3a1f0f"/><rect x="28" y="38" width="64" height="54" rx="12" fill="#5c3418"/><circle cx="60" cy="65" r="20" fill="#f6c15a" opacity=".5"/><path d="M42 80c0-14 8-22 18-22s18 8 18 22z" fill="#c4783a"/><rect x="40" y="16" width="40" height="12" rx="5" fill="#e0452b"/><circle cx="88" cy="100" r="4" fill="#f6c15a"/></svg>`},
+ {t:"Sirva quentinho",d:"Café na mesa em cerca de 15 minutos.",s:`<svg viewBox="0 0 120 120"><ellipse cx="60" cy="96" rx="48" ry="10" fill="#c98144"/><path d="M22 92c0-34 18-52 38-52s38 18 38 52z" fill="#c4783a"/><path d="M34 90c0-24 12-38 26-38s26 14 26 38z" fill="#f3d29a"/><g fill="none" stroke="#e0452b" stroke-width="4" stroke-linecap="round"><path d="M48 30c-5-6 5-10 0-18"/><path d="M60 28c-5-6 5-10 0-18"/><path d="M72 30c-5-6 5-10 0-18"/></g></svg>`}
 ];
 document.getElementById('steps').innerHTML=steps.map(s=>`<div class="step">${s.s}<div><b>${s.t}</b>${s.d}</div></div>`).join('');
 
@@ -377,24 +266,20 @@ const bases=[
 document.getElementById('bases').innerHTML=bases.map(b=>`<div class="base"><img src="${b.img}" alt="${b.alt}" width="720" height="899" loading="lazy" decoding="async"><h3>${b.t}</h3><div class="n">${b.n}</div><p style="margin:4px 0 0">${b.d}</p></div>`).join('');
 
 const bonus=[
- {t:"Guia de substituições: acabou um ingrediente, o pão sai igual",d:"Sem ovo, sem leite ou sem aveia em casa? Uma tabela mostra o que usar no lugar em cada receita, para você nunca deixar de fazer o pão.",s:`<rect width="320" height="200" fill="#fde3b0"/><rect x="40" y="26" width="240" height="160" rx="16" fill="#fff"/><rect x="40" y="26" width="240" height="34" rx="16" fill="#e0452b"/><rect x="40" y="44" width="240" height="16" fill="#e0452b"/><text x="160" y="50" text-anchor="middle" font-family="Baloo 2,sans-serif" font-weight="800" font-size="16" fill="#fff">Troque sem erro</text>${[["ovo","#f7ead5","linhaça","#c4783a"],["leite","#fdf0d6","água","#dcecef"],["aveia","#e8c98e","tapioca","#fff6e6"]].map(([a,ca,b,cb],i)=>{const y=72+i*36;return `<rect x="54" y="${y}" width="86" height="28" rx="14" fill="${ca}" stroke="#e8d2ac" stroke-width="2"/><text x="97" y="${y+19}" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="13" fill="#3a1f0f">${a}</text><path d="M150 ${y+14}h22m-8-7l8 7-8 7" fill="none" stroke="#e0452b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="182" y="${y}" width="86" height="28" rx="14" fill="${cb}" stroke="#e8d2ac" stroke-width="2"/><text x="225" y="${y+19}" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="13" fill="${i==0?'#fff':'#3a1f0f'}">${b}</text>`}).join('')}`},
- {t:"10 recheios e pastinhas caseiras",d:"Patês, cremes e pastinhas simples para variar o pão todo dia.",s:`<rect width="320" height="200" fill="#ffeccc"/><ellipse cx="160" cy="176" rx="130" ry="10" fill="#000" opacity=".1"/>${[[70,"#f2a65a"],[160,"#f7ead5"],[250,"#e0452b"]].map(([x,c])=>`<g><rect x="${x-34}" y="66" width="68" height="20" rx="6" fill="#a8622c"/><path d="M${x-38} 86h76v76a12 12 0 0 1-12 12H${x-26}a12 12 0 0 1-12-12z" fill="#e6f1f3" stroke="#9cbcc2" stroke-width="3"/><path d="M${x-34} 108h68v52a10 10 0 0 1-10 10H${x-24}a10 10 0 0 1-10-10z" fill="${c}"/><path d="M${x-26} 112c8 6 16-4 24 2s16-4 24 2" fill="none" stroke="#fff" stroke-width="3" opacity=".6"/></g>`).join('')}`},
- {t:"Guia para congelar e mandar na lancheira",img:"lancheira.webp",alt:"Lancheira azul com sanduíche de pão caseiro, uvas, cenoura e suco",d:"Como congelar, descongelar e montar uma lancheira que chega gostosa na escola ou no trabalho.",s:`<rect width="320" height="200" fill="#fbe6bd"/><ellipse cx="150" cy="178" rx="110" ry="10" fill="#000" opacity=".1"/><path d="M110 64c0-20 80-20 80 0" fill="none" stroke="#b9321c" stroke-width="10" stroke-linecap="round"/><rect x="56" y="62" width="188" height="110" rx="18" fill="#e0452b"/><rect x="70" y="76" width="160" height="82" rx="12" fill="#fff6e6"/><rect x="80" y="86" width="70" height="62" rx="8" fill="#f6c15a"/><path d="M86 140c0-24 12-36 29-36s29 12 29 36z" fill="#c4783a"/><rect x="158" y="86" width="62" height="28" rx="8" fill="#f2a65a"/><rect x="158" y="120" width="62" height="28" rx="8" fill="#fde3b0"/><g transform="translate(262 52)" stroke="#7fb8c6" stroke-width="5" stroke-linecap="round"><path d="M0-24v48M-21-12l42 24M-21 12l42-24"/></g>`}
+ {t:"Guia de substituições",d:"Acabou um ingrediente? Veja o que usar no lugar.",s:`<rect width="320" height="200" fill="#fde3b0"/><rect x="40" y="26" width="240" height="160" rx="16" fill="#fff"/><rect x="40" y="26" width="240" height="34" rx="16" fill="#e0452b"/><rect x="40" y="44" width="240" height="16" fill="#e0452b"/><text x="160" y="50" text-anchor="middle" font-family="Baloo 2,sans-serif" font-weight="800" font-size="16" fill="#fff">Troque sem erro</text>${[["ovo","#f7ead5","linhaça","#c4783a"],["leite","#fdf0d6","água","#dcecef"],["aveia","#e8c98e","tapioca","#fff6e6"]].map(([a,ca,b,cb],i)=>{const y=72+i*36;return `<rect x="54" y="${y}" width="86" height="28" rx="14" fill="${ca}" stroke="#e8d2ac" stroke-width="2"/><text x="97" y="${y+19}" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="13" fill="#3a1f0f">${a}</text><path d="M150 ${y+14}h22m-8-7l8 7-8 7" fill="none" stroke="#e0452b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="182" y="${y}" width="86" height="28" rx="14" fill="${cb}" stroke="#e8d2ac" stroke-width="2"/><text x="225" y="${y+19}" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="13" fill="${i==0?'#fff':'#3a1f0f'}">${b}</text>`}).join('')}`},
+ {t:"10 recheios e pastinhas caseiras",d:"Para variar o pão todo dia.",s:`<rect width="320" height="200" fill="#ffeccc"/><ellipse cx="160" cy="176" rx="130" ry="10" fill="#000" opacity=".1"/>${[[70,"#f2a65a"],[160,"#f7ead5"],[250,"#e0452b"]].map(([x,c])=>`<g><rect x="${x-34}" y="66" width="68" height="20" rx="6" fill="#a8622c"/><path d="M${x-38} 86h76v76a12 12 0 0 1-12 12H${x-26}a12 12 0 0 1-12-12z" fill="#e6f1f3" stroke="#9cbcc2" stroke-width="3"/><path d="M${x-34} 108h68v52a10 10 0 0 1-10 10H${x-24}a10 10 0 0 1-10-10z" fill="${c}"/><path d="M${x-26} 112c8 6 16-4 24 2s16-4 24 2" fill="none" stroke="#fff" stroke-width="3" opacity=".6"/></g>`).join('')}`},
+ {t:"Congelar e mandar na lancheira",img:"lancheira.webp",alt:"Lancheira azul com sanduíche de pão caseiro, uvas, cenoura e suco",d:"Como guardar e montar a lancheira.",s:`<rect width="320" height="200" fill="#fbe6bd"/><ellipse cx="150" cy="178" rx="110" ry="10" fill="#000" opacity=".1"/><path d="M110 64c0-20 80-20 80 0" fill="none" stroke="#b9321c" stroke-width="10" stroke-linecap="round"/><rect x="56" y="62" width="188" height="110" rx="18" fill="#e0452b"/><rect x="70" y="76" width="160" height="82" rx="12" fill="#fff6e6"/><rect x="80" y="86" width="70" height="62" rx="8" fill="#f6c15a"/><path d="M86 140c0-24 12-36 29-36s29 12 29 36z" fill="#c4783a"/><rect x="158" y="86" width="62" height="28" rx="8" fill="#f2a65a"/><rect x="158" y="120" width="62" height="28" rx="8" fill="#fde3b0"/><g transform="translate(262 52)" stroke="#7fb8c6" stroke-width="5" stroke-linecap="round"><path d="M0-24v48M-21-12l42 24M-21 12l42-24"/></g>`}
 ];
 document.getElementById('bonus').innerHTML=bonus.map((b,i)=>`<div class="bon">${b.img?`<img src="${b.img}" alt="${b.alt}" width="720" height="899" loading="lazy" decoding="async">`:`<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${b.s}</svg>`}<div><span class="tag">Bônus ${i+1}</span><h3>${b.t}</h3><p style="margin:0">${b.d}</p></div></div>`).join('');
 
-const items=[["Livro com 30 receitas de pão de liquidificador","incluído"],["Bônus 1: guia de substituições de ingredientes","incluído"],["Bônus 2: 10 recheios e pastinhas caseiras","incluído"],["Bônus 3: guia para congelar e lancheira","incluído"],["Garantia de 7 dias","incluída"]];
+const items=[["Livro com 30 receitas em 4 bases","✓"],["3 bônus: substituições, recheios e lancheira","✓"],["Acesso na hora, em PDF","✓"],["Garantia de 7 dias","✓"]];
 document.getElementById('items').innerHTML=items.map(([a,b])=>`<li><span>${a}</span><span>${b}</span></li>`).join('');
 
 const faq=[
- ["Como eu recebo?","Assim que o pagamento é aprovado, você é levado direto para a página de download, onde baixa o livro e os 3 bônus. Você pode abrir no celular, no tablet ou no computador, e imprimir se quiser."],
- ["Preciso de um liquidificador potente?","Não. É liquidificador comum de casa mesmo, esse que você já tem."],
- ["Não tenho airfryer. Consigo fazer?","Consegue. Toda receita mostra como fazer na frigideira e no forno também."],
- ["As receitas levam açúcar ou farinha de trigo?","Não. As massas usam aveia, tapioca, ovos ou grão-de-bico. As versões doces levam fruta, como banana e maçã."],
- ["Os ingredientes são caros ou difíceis de achar?","Não. Tudo se encontra em qualquer supermercado, e cada receita mostra o custo estimado."],
- ["Criança gosta?","As receitas incluem versões doces de fruta e pãezinhos de queijo que costumam agradar a família toda, e o bônus 3 ensina a montar a lancheira."],
- ["Como funciona a garantia?","Você tem 7 dias para testar. Se não gostar, pede o reembolso pela plataforma de pagamento e recebe o valor de volta."],
- ["Quais as formas de pagamento?","Pix ou cartão de crédito, em ambiente seguro da plataforma de pagamento."]
+ ["Como recebo?","Depois do pagamento você vai direto para a página de download do livro e dos 3 bônus."],
+ ["Preciso de liquidificador potente?","Não. O comum de casa serve."],
+ ["Não tenho airfryer. Consigo?","Consegue. As receitas mostram frigideira e forno também."],
+ ["Tem açúcar ou farinha de trigo?","Não. As versões doces levam fruta."]
 ];
 document.getElementById('faq').innerHTML=faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
 
