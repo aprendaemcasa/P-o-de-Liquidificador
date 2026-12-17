@@ -40,7 +40,7 @@ ul{list-style:none;margin:0;padding:0}
 /* faixa de preço */
 .promo{background:var(--tom);color:#fff;padding:10px 14px;font-weight:800;font-size:clamp(15px,3.8vw,18px);line-height:1.3;border-bottom:4px solid var(--tomd)}
 .promo s{opacity:.8;font-weight:700}
-.promo b{color:var(--y);font-size:1.25em}
+.promo b{color:var(--y);font-size:1.25em;white-space:nowrap}
 .promo .off{background:var(--y);color:var(--ink);border-radius:8px;padding:2px 8px;margin-right:6px;white-space:nowrap}
 
 /* topo */
@@ -75,7 +75,9 @@ details.all li{display:flex;justify-content:space-between;gap:8px;padding:5px 0;
 @media(min-width:640px){.bases{grid-template-columns:repeat(4,1fr)}details.all ol{columns:2;column-gap:24px}details.all li{break-inside:avoid}}
 
 /* por dentro */
-.pages{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+.pages{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;margin:0 -4px;align-items:flex-start}
+.pages img{flex:0 0 84%;scroll-snap-align:center}
+@media(min-width:640px){.pages{overflow:visible}.pages img{flex:1 1 0}}
 .pages img{border-radius:12px;border:2px solid var(--line);box-shadow:0 8px 18px rgba(58,31,15,.12);background:#fff}
 .note{font-size:15px;color:var(--mute);margin-top:12px}
 
@@ -227,7 +229,7 @@ footer{padding:24px 16px 110px;font-size:14px;color:var(--mute)}
    <img src="img/pg-pao-queijo.webp" alt="Página do livro com a receita de pão de queijo de frigideira: ingredientes, modo de preparo e como assar" width="520" height="563" loading="lazy" decoding="async">
    <img src="img/pg-pao-caneca.webp" alt="Página do livro com a receita de pão de caneca: ingredientes, modo de preparo e como assar no micro-ondas, frigideira, forno e airfryer" width="520" height="648" loading="lazy" decoding="async">
   </div>
-  <p class="note">Páginas reais do livro, do jeito que você recebe.</p>
+  <p class="note">Páginas reais do livro, do jeito que você recebe. Arraste para o lado para ver a outra.</p>
  </div>
 </section>
 
