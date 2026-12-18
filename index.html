@@ -145,6 +145,16 @@ footer{padding:24px 16px 110px;font-size:14px;color:var(--mute)}
 .bar .p s del{text-decoration:line-through;color:#d33}
 .bar a{flex:0 1 260px;min-height:52px;display:grid;place-items:center;background:var(--ok);color:#fff;border-radius:14px;font-weight:800;font-size:17px;text-decoration:none;box-shadow:0 4px 0 var(--okd)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{animation:none}.bar{transition:none}}
+
+/* Depoimentos */
+.testimonials{background:linear-gradient(180deg,#eaf1ff 0%,#fff 100%)}
+.testimonial-grid{display:grid;grid-template-columns:1fr;gap:18px;max-width:980px;margin:28px auto 0}
+.testimonial-card{overflow:hidden;background:#fff;border:2px solid #d9e2f7;border-radius:20px;box-shadow:0 10px 28px rgba(20,32,74,.08);text-align:left}
+.testimonial-card img{width:100%;height:auto;display:block;aspect-ratio:1/1;object-fit:cover}
+.testimonial-note{padding:15px 17px;color:var(--mute);font-size:14px;text-align:center}
+.testimonial-note strong{color:var(--ink)}
+@media(min-width:680px){.testimonial-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}}
+
 </style>
 <!-- Meta Pixel (o mesmo das páginas do portão e do pão) -->
 <script>
@@ -362,6 +372,34 @@ fbq('init','1573290757137188');fbq('track','PageView');
    <li><svg viewBox="0 0 120 170" role="img" aria-label="Capa do bônus Planner de 7 dias"><use href="#capa-b3"/></svg><div><span class="free">Grátis</span><h3>Planner de 7 dias para imprimir</h3><p>Marque cada dia estudado e veja o seu avanço até o fim da semana.</p></div></li>
   </ul>
   <div class="cta"><a class="btn buy" href="https://ggcheckout.app/checkout/v2/p72PxRMi3axU00KisfjXNn">Quero a apostila e os bônus<small>tudo por R$ 9,90</small></a></div>
+ </div>
+</section>
+
+
+<section class="band testimonials" id="depoimentos">
+ <div class="wrap" style="max-width:980px">
+  <span class="kick">Histórias de quem começou</span>
+  <h2>Aprender Libras pode fazer diferença no dia a dia</h2>
+  <p class="sub">Veja relatos de alunos e pessoas que encontraram uma forma prática de dar os primeiros passos.</p>
+  <div class="testimonial-grid">
+   <article class="testimonial-card">
+    <img src="assets/depoimentos/depoimento-aluno-atendimento.webp" alt="Depoimento ilustrado de aluno que aprendeu sinais básicos para atender melhor clientes surdos" loading="lazy">
+    <div class="testimonial-note"><strong>Depoimento de aluno</strong><br>Relato sobre atendimento e comunicação no comércio.</div>
+   </article>
+   <article class="testimonial-card">
+    <img src="assets/depoimentos/depoimento-vizinho.webp" alt="Depoimento ilustrado sobre aprender Libras pelo celular para conversar com um vizinho surdo" loading="lazy">
+    <div class="testimonial-note"><strong>Depoimento sobre convivência</strong><br>Relato sobre estudar pelo celular e iniciar uma conversa.</div>
+   </article>
+   <article class="testimonial-card">
+    <img src="assets/depoimentos/depoimento-professora.webp" alt="Depoimento ilustrado de professora que utiliza Libras no cotidiano da educação infantil" loading="lazy">
+    <div class="testimonial-note"><strong>Depoimento de professora</strong><br>Relato sobre materiais práticos para usar na escola.</div>
+   </article>
+   <article class="testimonial-card">
+    <img src="assets/depoimentos/depoimento-aluno-bonus.webp" alt="Depoimento ilustrado de aluno sobre o curso Libras do Dia a Dia e o cartão de bolso" loading="lazy">
+    <div class="testimonial-note"><strong>Depoimento de aluno</strong><br>Relato sobre o conteúdo organizado e o bônus de bolso.</div>
+   </article>
+  </div>
+  <p class="testimonial-note">Os relatos exibidos nesta seção devem corresponder a experiências reais e autorizadas de alunos.</p>
  </div>
 </section>
 
