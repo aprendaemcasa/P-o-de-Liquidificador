@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2453d6">
+<title>Área do Aluno | Libras do Dia a Dia</title>
+<meta name="claude:search" content="Área do aluno de um curso digital de Libras para iniciantes. O aluno baixa a apostila ilustrada em PDF, marca os dias de um plano de estudo de 7 dias e assiste a 44 videoaulas organizadas em módulos, com progresso salvo no aparelho. Visual azul e amarelo, feito para o celular, parecido com uma plataforma de cursos ou membros.">
+<meta name="description" content="Área do aluno da Libras do Dia a Dia: apostila ilustrada em PDF, plano de 7 dias e 44 videoaulas.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;700;800&display=swap">
+<style>
+:root{color-scheme:light;--bg:#f4f7ff;--ink:#14204a;--mute:#4b5678;--card:#fff;--line:#d9e2f7;--blue:#2453d6;--blued:#173a9e;--sky:#dce8ff;--y:#ffd23f;--red:#d7263d;--ok:#1f9d55;--okd:#157a40;--okl:#e6f6ec;--pink:#ff7aa2}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",Nunito,system-ui,sans-serif;line-height:1.1;margin:0 0 .3em}
+p{margin:0 0 1em}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:inherit}
+.wrap{width:min(1100px,calc(100% - 32px));margin:0 auto}
+/* topo */
+.top{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{height:62px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.mark{width:40px;height:40px;border-radius:12px;background:var(--blue);display:grid;place-items:center;flex:none}
+.brand b{font:800 18px "Baloo 2",sans-serif;line-height:1;display:block}
+.brand small{font-size:11px;color:var(--mute);font-weight:700}
+.ok-pill{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:800;color:var(--okd);background:var(--okl);padding:6px 11px;border-radius:99px;white-space:nowrap}
+.ok-pill:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ok)}
+/* herói */
+.hero{background:linear-gradient(160deg,#2453d6,#173a9e);color:#fff;padding:30px 0 34px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-80px;top:-80px;width:260px;height:260px;border-radius:50%;background:#3f6ae8;opacity:.55}
+.hero .wrap{position:relative;z-index:1;display:grid;gap:22px}
+.kick{display:inline-block;background:var(--y);color:var(--ink);font-weight:800;font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:4px 12px;border-radius:99px;margin-bottom:10px}
+.hero h1{font-size:clamp(30px,6.5vw,46px);font-weight:800}
+.hero h1 span{color:var(--y)}
+.hero p{color:#dbe6ff;max-width:620px;margin:0}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.steps li{display:flex;gap:12px;align-items:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:11px 13px;font-weight:700;font-size:15px}
+.steps .n{width:34px;height:34px;flex:none;border-radius:10px;background:var(--y);color:var(--ink);display:grid;place-items:center;font:800 18px "Baloo 2",sans-serif}
+.steps a{color:#fff}
+@media(min-width:860px){.hero .wrap{grid-template-columns:1.15fr .85fr;align-items:center}}
+/* progresso */
+.prog{margin:-18px auto 28px;position:relative;z-index:2;background:var(--card);border:2px solid var(--line);border-radius:20px;padding:16px;display:grid;gap:14px;box-shadow:0 14px 34px rgba(20,32,74,.1)}
+.prog-row{display:flex;align-items:center;gap:14px}
+.ring{--p:0%;width:72px;height:72px;flex:none;border-radius:50%;background:conic-gradient(var(--ok) var(--p),#e5ebf8 0);display:grid;place-items:center;position:relative}
+.ring:before{content:"";position:absolute;inset:7px;border-radius:50%;background:#fff}
+.ring b{position:relative;font:800 17px "Baloo 2",sans-serif}
+.prog h2{font-size:20px;margin:0}
+.prog .s{font-size:13px;color:var(--mute);margin:0}
+.bars{display:grid;gap:9px}
+.bar{font-size:13px;font-weight:700;color:var(--mute)}
+.bar div{height:9px;border-radius:9px;background:#e5ebf8;overflow:hidden;margin-top:4px}
+.bar span{display:block;height:100%;width:0;border-radius:9px;background:var(--ok);transition:width .3s}
+.bar.y span{background:var(--y)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:12px;padding:12px 16px;font-weight:800;font-size:15px;text-decoration:none;transition:transform .15s,filter .15s}
+.btn:hover{transform:translateY(-1px);filter:brightness(1.05)}
+.btn-ok{background:var(--ok);color:#fff;box-shadow:0 4px 0 var(--okd)}
+.btn-blue{background:var(--blue);color:#fff;box-shadow:0 4px 0 var(--blued)}
+.btn-soft{background:var(--sky);color:var(--blued)}
+.btn[disabled]{opacity:.5;cursor:not-allowed;transform:none}
+@media(min-width:760px){.prog{grid-template-columns:auto 1fr auto;align-items:center;padding:18px 22px}}
+/* seções */
+section.blk{margin:0 0 34px}
+.head{margin-bottom:14px}
+.label{color:var(--blue);font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.head h2{font-size:clamp(25px,5vw,34px);font-weight:800;margin:2px 0 4px}
+.head p{color:var(--mute);margin:0;font-size:15px}
+.head .cred{font-size:13px;margin-top:6px}
+/* apostila */
+.apo{background:var(--card);border:2px solid var(--y);border-radius:20px;padding:16px;display:grid;grid-template-columns:110px 1fr;gap:16px;align-items:center;box-shadow:0 10px 26px rgba(20,32,74,.08)}
+.apo svg{width:100%;height:auto;border-radius:8px;box-shadow:0 8px 18px rgba(20,32,74,.25);transform:rotate(-3deg)}
+.apo .tag{display:inline-block;background:var(--y);font-weight:800;font-size:11px;padding:3px 10px;border-radius:99px;letter-spacing:.05em}
+.apo h3{font-size:22px;margin:6px 0 4px}
+.apo ul{margin:0 0 12px;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.apo li{font-size:12px;font-weight:800;background:var(--sky);color:var(--blued);padding:4px 9px;border-radius:8px}
+.apo .btn{width:100%}
+.apo .tip{grid-column:1/-1;font-size:13px;color:var(--mute);background:#f4f7ff;border-radius:12px;padding:10px 12px;margin:0}
+@media(min-width:760px){.apo{grid-template-columns:170px 1fr;padding:22px 26px}.apo .btn{width:auto}}
+/* plano */
+.days{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.day{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:12px;display:flex;gap:12px;align-items:center;transition:border-color .2s,background .2s}
+.day .n{width:50px;height:50px;flex:none;border-radius:13px;background:var(--sky);color:var(--blued);display:grid;place-items:center;line-height:1;text-align:center;font-weight:800;font-size:11px}
+.day .n b{display:block;font:800 22px "Baloo 2",sans-serif}
+.day .txt{flex:1}
+.day .txt b{display:block;font-size:15px}
+.day .txt span{font-size:13px;color:var(--mute)}
+.day .dl{display:flex;flex-direction:column;align-items:flex-start;gap:4px;margin-top:6px}
+.dl-a{border:0;background:var(--sky);color:var(--blued);font-weight:800;font-size:12px;border-radius:8px;padding:5px 9px;text-align:left;line-height:1.3}
+.dl-a.v{background:var(--okl);color:var(--okd)}
+.chk{width:42px;height:42px;flex:none;border-radius:12px;border:2px solid var(--line);background:#fff;display:grid;place-items:center;font-size:20px;color:transparent}
+.day.done{border-color:#9fd9b6;background:#f3fbf6}
+.day.done .n{background:var(--ok);color:#fff}
+.day.done .chk{background:var(--ok);border-color:var(--ok);color:#fff}
+@media(min-width:760px){.days{grid-template-columns:1fr 1fr}}
+/* aulas */
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.tools input,.tools select{background:#fff;border:2px solid var(--line);border-radius:12px;padding:10px 12px;font-size:14px;outline:none}
+.tools input{flex:1 1 200px}
+.tools input:focus,.tools select:focus{border-color:var(--blue)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:0 0 6px;margin:0 0 14px;scrollbar-width:thin}
+.chip{flex:none;border:2px solid var(--line);background:#fff;border-radius:99px;padding:6px 12px;font-size:13px;font-weight:800;white-space:nowrap}
+.chip.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.mod{margin:0 0 24px}
+.mod-h{display:flex;align-items:center;gap:10px;margin:0 0 10px}
+.mod-h .ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-size:21px;flex:none}
+.mod-h h3{font-size:21px;margin:0}
+.mod-h small{display:block;font-size:12px;color:var(--mute);font-weight:700;font-family:Nunito,sans-serif}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+@media(min-width:760px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(4,1fr)}}
+.les{background:var(--card);border:2px solid var(--line);border-radius:15px;overflow:hidden;display:flex;flex-direction:column;text-align:left;padding:0}
+.les:not([disabled]):hover{border-color:var(--blue)}
+.les[disabled]{cursor:default}
+.th{aspect-ratio:16/9;position:relative;display:grid;place-items:center;background-size:cover;background-position:center}
+.th .emo{font-size:30px}
+.th .num{position:absolute;left:8px;top:8px;background:var(--ink);color:#fff;font-weight:800;font-size:11px;padding:2px 8px;border-radius:8px}
+.th .play{width:42px;height:42px;border-radius:50%;background:rgba(20,32,74,.82);display:grid;place-items:center}
+.th .soon{position:absolute;right:8px;bottom:8px;background:#fff;color:var(--mute);font-weight:800;font-size:11px;padding:2px 8px;border-radius:8px}
+.th .seen{position:absolute;right:8px;top:8px;background:var(--ok);color:#fff;font-weight:800;font-size:11px;padding:2px 8px;border-radius:8px}
+.les .lt{padding:9px 10px 11px;font-weight:800;font-size:13px;line-height:1.3}
+.les .lt small{display:block;color:var(--mute);font-weight:700;font-size:11px;margin-top:3px}
+.les.done{border-color:#9fd9b6}
+.empty{text-align:center;color:var(--mute);padding:20px;background:#fff;border-radius:14px;border:2px dashed var(--line)}
+/* player */
+.modal{position:fixed;inset:0;z-index:50;background:rgba(10,16,38,.86);display:none;align-items:center;justify-content:center;padding:14px}
+.modal.open{display:flex}
+.box{width:min(900px,100%);background:#fff;border-radius:18px;overflow:hidden}
+.vid{aspect-ratio:16/9;background:#000}
+.vid iframe{width:100%;height:100%;border:0;display:block}
+.box-b{padding:12px 14px 14px;display:grid;gap:10px}
+.box-b h3{font-size:19px;margin:0}
+.box-b small{color:var(--mute);font-weight:700}
+.box-act{display:flex;gap:8px;flex-wrap:wrap}
+.box-act .btn{flex:1 1 auto;font-size:14px;padding:10px 12px}
+.x{position:absolute;top:10px;right:12px;width:42px;height:42px;border-radius:50%;border:0;background:#fff;font-size:22px;font-weight:800}
+/* rodapé */
+.help{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:16px 18px;margin:0 0 30px}
+.help h3{font-size:20px}
+.help ul{margin:0;padding-left:18px;color:var(--mute);font-size:14px}
+.help li{margin:0 0 4px}
+footer{text-align:center;font-size:12px;color:var(--mute);padding:20px 0 34px;border-top:1px solid var(--line)}
+footer b{display:block;color:var(--ink);font-family:"Baloo 2",sans-serif;font-size:16px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="capa" viewBox="0 0 300 420">
+   <rect width="300" height="420" rx="10" fill="#2453d6"/>
+   <rect width="22" height="420" rx="6" fill="#173a9e"/>
+   <rect x="38" y="26" width="140" height="24" rx="12" fill="#ffd23f"/>
+   <text x="108" y="43" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="12" fill="#14204a">APOSTILA ILUSTRADA</text>
+   <text x="38" y="98" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="52" fill="#fff">Libras</text>
+   <text x="38" y="138" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="34" fill="#ffd23f">do Dia a Dia</text>
+   <text x="38" y="164" font-family="Nunito,sans-serif" font-weight="700" font-size="11" fill="#dbe6ff">Alfabeto · Números · 150 sinais · 40 frases</text>
+   <circle cx="161" cy="276" r="92" fill="#3f6ae8"/>
+   <!-- pessoa 1 -->
+   <rect x="80" y="282" width="74" height="96" rx="34" fill="#ff7aa2"/>
+   <circle cx="117" cy="250" r="27" fill="#f2c6a0"/>
+   <path d="M90 246c2-22 50-26 54 0-10-8-40-10-54 0z" fill="#3a2a1e"/>
+   <circle cx="108" cy="252" r="2.6" fill="#14204a"/><circle cx="126" cy="252" r="2.6" fill="#14204a"/>
+   <path d="M109 263q8 6 16 0" stroke="#14204a" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+   <!-- pessoa 2 -->
+   <rect x="170" y="290" width="74" height="88" rx="34" fill="#ffd23f"/>
+   <circle cx="207" cy="258" r="27" fill="#8d5a3b"/>
+   <path d="M180 252c0-30 54-30 54 0-6-12-48-12-54 0z" fill="#1b1410"/>
+   <circle cx="198" cy="260" r="2.6" fill="#fff"/><circle cx="216" cy="260" r="2.6" fill="#fff"/>
+   <path d="M199 271q8 6 16 0" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+   <!-- conversa -->
+   <path d="M150 198h48a12 12 0 0 1 12 12v18a12 12 0 0 1-12 12h-28l-12 10v-10h-8a12 12 0 0 1-12-12v-18a12 12 0 0 1 12-12z" fill="#fff"/>
+   <circle cx="160" cy="219" r="4" fill="#2453d6"/><circle cx="174" cy="219" r="4" fill="#2453d6"/><circle cx="188" cy="219" r="4" fill="#2453d6"/>
+   <rect x="22" y="384" width="278" height="36" fill="#173a9e"/>
+   <text x="161" y="408" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="14" fill="#fff">Do zero, para iniciantes</text>
+  </symbol>
+</defs></svg>
+
+<header class="top">
+ <div class="wrap">
+  <a class="brand" href="#inicio" aria-label="Libras do Dia a Dia, início">
+   <span class="mark" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M5 4h14a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3h-7l-5 4v-4H5a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3z" fill="#fff"/><circle cx="8" cy="10.5" r="1.6" fill="#2453d6"/><circle cx="12" cy="10.5" r="1.6" fill="#2453d6"/><circle cx="16" cy="10.5" r="1.6" fill="#2453d6"/></svg></span>
+   <span><b>Libras do Dia a Dia</b><small>Área do aluno</small></span>
+  </a>
+  <span class="ok-pill">Acesso liberado</span>
+ </div>
+</header>
+
+<div class="hero" id="inicio">
+ <div class="wrap">
+  <div>
+   <span class="kick">Bem-vindo(a)</span>
+   <h1>Seu acesso está liberado. <span>Bons estudos!</span></h1>
+   <p>Aqui está tudo o que você comprou: a apostila ilustrada em PDF, o plano de 7 dias e as 44 videoaulas. Salve esta página nos favoritos para voltar quando quiser.</p>
+  </div>
+  <ol class="steps">
+   <li><span class="n">1</span><a href="#apostila">Baixe a apostila ilustrada</a></li>
+   <li><span class="n">2</span><a href="#plano">Siga o plano de 7 dias</a></li>
+   <li><span class="n">3</span><a href="#aulas">Assista às 44 videoaulas</a></li>
+  </ol>
+ </div>
+</div>
+
+<main class="wrap">
+ <div class="prog" aria-label="Seu progresso">
+  <div class="prog-row">
+   <div class="ring" id="ring"><b id="ring-n">0%</b></div>
+   <div><h2>Seu progresso</h2><p class="s" id="prog-s">Comece pela apostila e pelo dia 1.</p></div>
+  </div>
+  <div class="bars">
+   <div class="bar"><span id="b1-t">Videoaulas: 0 de 44</span><div><span id="b1"></span></div></div>
+   <div class="bar y"><span id="b2-t">Plano: 0 de 7 dias</span><div><span id="b2"></span></div></div>
+  </div>
+  <button class="btn btn-blue" id="continuar" type="button">▶ Continuar de onde parei</button>
+ </div>
+
+ <section class="blk" id="apostila">
+  <div class="head"><span class="label">Material principal</span><h2>Sua apostila ilustrada</h2><p>Comece por aqui. A apostila é a base do curso, e as videoaulas acompanham cada parte dela.</p></div>
+  <article class="apo">
+   <svg viewBox="0 0 300 420" role="img" aria-label="Capa da apostila Libras do Dia a Dia"><use href="#capa"/></svg>
+   <div>
+    <span class="tag">COMECE POR AQUI</span>
+    <h3>Apostila Libras do Dia a Dia</h3>
+    <ul><li>Alfabeto A–Z</li><li>Números 0–20</li><li>150 sinais em 8 temas</li><li>40 frases prontas</li><li>Plano de 7 dias</li></ul>
+    <a class="btn btn-ok" href="pdfs/Libras-do-Dia-a-Dia-Apostila.pdf" download target="_blank" rel="noopener">⬇ Baixar a apostila em PDF</a>
+   </div>
+   <p class="tip">📱 No celular, se o PDF abrir na tela, toque em compartilhar ou nos três pontinhos e escolha salvar ou baixar. Assim ele fica com você mesmo sem internet.</p>
+  </article>
+ </section>
+
+ <section class="blk" id="plano">
+  <div class="head"><span class="label">Como estudar</span><h2>Seu plano de 7 dias</h2><p>15 minutos por dia. Leia a parte da apostila, assista às aulas sugeridas do dia e marque o dia como feito.</p></div>
+  <ol class="days" id="days"></ol>
+ </section>
+
+ <section class="blk" id="aulas">
+  <div class="head"><span class="label">Videoaulas</span><h2>As 44 videoaulas</h2><p>Toque numa aula para assistir aqui mesmo. Quando terminar, marque como assistida.</p><p class="cred">As videoaulas são do Prof. Luiz Albérico Falcão e passam pelo player do YouTube.</p></div>
+  <div class="tools">
+   <input id="busca" type="search" placeholder="Buscar aula pelo nome" aria-label="Buscar aula pelo nome">
+   <select id="filtro" aria-label="Mostrar aulas"><option value="todas">Todas as aulas</option><option value="faltam">Só as que faltam</option><option value="vistas">Só as assistidas</option></select>
+  </div>
+  <div class="chips" id="chips" role="tablist" aria-label="Módulos"></div>
+  <div id="catalogo"></div>
+ </section>
+
+ <section class="help" aria-label="Dicas">
+  <h3>Dicas para aproveitar</h3>
+  <ul>
+   <li>Pratique na frente do espelho: você vê o movimento como a outra pessoa vê.</li>
+   <li>Repita a aula do dia antes de dormir. Ajuda a lembrar no dia seguinte.</li>
+   <li>Seu progresso fica salvo neste aparelho. Se trocar de celular, é só marcar de novo.</li>
+   <li>Guarde o e-mail da compra: o link desta página está nele.</li>
+  </ul>
+ </section>
+</main>
+
+<footer><b>Libras do Dia a Dia</b>Material de estudo para iniciantes. Videoaulas do Prof. Luiz Albérico Falcão, exibidas pelo YouTube. Bons estudos!</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="m-t">
+ <button class="x" id="m-x" type="button" aria-label="Fechar">×</button>
+ <div class="box">
+  <div class="vid" id="m-v"></div>
+  <div class="box-b">
+   <div><small id="m-m"></small><h3 id="m-t"></h3></div>
+   <div class="box-act">
+    <button class="btn btn-soft" id="m-prev" type="button">← Anterior</button>
+    <button class="btn btn-ok" id="m-done" type="button">✓ Marcar como assistida</button>
+    <button class="btn btn-soft" id="m-next" type="button">Próxima →</button>
+   </div>
+  </div>
+ </div>
+</div>
+
+<script>
+// Para pôr os links: edite aulas.json na fonte (titulo + link do YouTube) e rode build_entrega.py
+const MODULOS = [{"modulo": "Comece por aqui", "icone": "👋", "cor": "#dce8ff", "aulas": [{"titulo": "Libras não é universal", "youtube": "https://www.youtube.com/watch?v=erQW8HpaKMA"}, {"titulo": "Libras para um Brasil bilíngue", "youtube": "https://www.youtube.com/watch?v=vtxszZV6SZc"}, {"titulo": "Destravando os dedos", "youtube": "https://www.youtube.com/watch?v=-nTzYvDAtnQ"}, {"titulo": "O sinal que identifica a surdez", "youtube": "https://www.youtube.com/watch?v=01BRKAOsjwg"}]}, {"modulo": "Alfabeto manual e números", "icone": "🔤", "cor": "#fff3c4", "aulas": [{"titulo": "Alfabeto manual e números", "youtube": "https://www.youtube.com/watch?v=23eSqEPtx9U"}, {"titulo": "Alfabeto a partir das configurações de mão", "youtube": "https://www.youtube.com/watch?v=4Xv3WA3CfIU"}, {"titulo": "Números e alfabeto com imagens", "youtube": "https://www.youtube.com/watch?v=JRderGT6dPk"}, {"titulo": "Alfabeto manual e datilologia", "youtube": "https://www.youtube.com/watch?v=4hNSZTA5Ifo"}, {"titulo": "Datilologia e o sinal de Libras", "youtube": "https://www.youtube.com/watch?v=dk-G6N6Xg0U"}, {"titulo": "Números, meses e dias da semana", "youtube": "https://www.youtube.com/watch?v=WuxEDL42MB0"}]}, {"modulo": "Como os sinais se formam", "icone": "✋", "cor": "#e6f6ec", "aulas": [{"titulo": "Expressão facial", "youtube": "https://www.youtube.com/watch?v=fWjrnnge9-g"}, {"titulo": "Gramática: os parâmetros dos sinais", "youtube": "https://www.youtube.com/watch?v=sDBA6DimJcE"}, {"titulo": "Mesma mão, outro lugar ou movimento: outro sinal", "youtube": "https://www.youtube.com/watch?v=-WpvlVdQJJ4"}, {"titulo": "Pares mínimos, parte 1", "youtube": "https://www.youtube.com/watch?v=k51DZcECklg"}, {"titulo": "Pares mínimos, parte 2", "youtube": "https://www.youtube.com/watch?v=Tfkap5lJxOU"}, {"titulo": "Configuração espalmada", "youtube": "https://www.youtube.com/watch?v=T0GJDiTjQAY"}, {"titulo": "Configuração do beijo: vida, esquecer, desprezo", "youtube": "https://www.youtube.com/watch?v=pzP33eDCdfA"}, {"titulo": "Configuração em Y: telefone e avião", "youtube": "https://www.youtube.com/watch?v=9rWcG_vnbUQ"}]}, {"modulo": "Vocabulário do dia a dia", "icone": "💬", "cor": "#dce8ff", "aulas": [{"titulo": "Família e pronomes pessoais", "youtube": "https://www.youtube.com/watch?v=NMsvW8yJIlw"}, {"titulo": "Pronomes possessivos e adjetivos", "youtube": "https://www.youtube.com/watch?v=DREM5u-52_M"}, {"titulo": "Adjetivos e advérbios", "youtube": "https://www.youtube.com/watch?v=VbfNUBZ79qo"}, {"titulo": "Expressões, pronomes e tipos de frases", "youtube": "https://www.youtube.com/watch?v=EFb-GCva4wI"}, {"titulo": "Feliz e felicidade: qual a diferença", "youtube": "https://www.youtube.com/watch?v=vescUNFiLf4"}, {"titulo": "Cores e vestuário", "youtube": "https://www.youtube.com/watch?v=y01v_oHDsYo"}, {"titulo": "Profissões", "youtube": "https://www.youtube.com/watch?v=T5RKevQ1-wA"}, {"titulo": "Alimentos", "youtube": "https://www.youtube.com/watch?v=gZ_CxrUbRKI"}, {"titulo": "A escola e regras de convivência", "youtube": "https://www.youtube.com/watch?v=w9kFuiFUX6E"}, {"titulo": "Lugares e animais", "youtube": "https://www.youtube.com/watch?v=c3iriCajTG4"}, {"titulo": "Natureza, parte 1", "youtube": "https://www.youtube.com/watch?v=qo3IBXQXlVE"}, {"titulo": "Natureza, parte 2", "youtube": "https://www.youtube.com/watch?v=MwQI2ZJFuXQ"}, {"titulo": "Meios de comunicação e transportes", "youtube": "https://www.youtube.com/watch?v=OFI5EZxpc1g"}]}, {"modulo": "Verbos", "icone": "🏃", "cor": "#ffe3ec", "aulas": [{"titulo": "Verbos e documentos", "youtube": "https://www.youtube.com/watch?v=tSfVbsNK_KY"}, {"titulo": "Verbos parecidos: olhar, ler, ver e observar", "youtube": "https://www.youtube.com/watch?v=4MmV9d-Q32U"}, {"titulo": "Ver, vigiar, ler e babá", "youtube": "https://www.youtube.com/watch?v=Qm4x3eyCfAY"}, {"titulo": "Classificador de pessoa e o verbo encontrar", "youtube": "https://www.youtube.com/watch?v=S_1Jv706btg"}]}, {"modulo": "Classificadores", "icone": "🧩", "cor": "#fff3c4", "aulas": [{"titulo": "Como usar os classificadores", "youtube": "https://www.youtube.com/watch?v=Eao9997xWF8"}, {"titulo": "Classificadores para ganhar fluência", "youtube": "https://www.youtube.com/watch?v=GMJoOS0Y3-g"}, {"titulo": "Classificadores: ambiente e natureza", "youtube": "https://www.youtube.com/watch?v=7c7un6Sp92c"}]}, {"modulo": "Convivência com a pessoa surda", "icone": "🤝", "cor": "#e6f6ec", "aulas": [{"titulo": "Apontar não é feio, é língua", "youtube": "https://www.youtube.com/watch?v=QBPq2Fsw384"}, {"titulo": "Apontar não é feio: o sinal que tentaram mudar", "youtube": "https://www.youtube.com/watch?v=d0ovTlAM_n0"}, {"titulo": "Acolhimento de crianças surdas", "youtube": "https://www.youtube.com/watch?v=Cvsw4sMKGSw"}, {"titulo": "Orientação aos pais e cuidadores", "youtube": "https://www.youtube.com/watch?v=HT0rfPzczls"}, {"titulo": "Máscara e comunicação em sinais", "youtube": "https://www.youtube.com/watch?v=RL61rSWq-yA"}, {"titulo": "Dicas de estudo e avaliação a distância", "youtube": "https://www.youtube.com/watch?v=2YJaZ1nsI9E"}]}];
+// aulas sugeridas por dia (id do vídeo no YouTube)
+const DIAS = [
+ ["Alfabeto e seu nome","Soletre o próprio nome com as mãos.",["23eSqEPtx9U","-nTzYvDAtnQ","4Xv3WA3CfIU"]],
+ ["Números e cumprimentos","Oi, bom dia, obrigado e de 0 a 20.",["WuxEDL42MB0","JRderGT6dPk"]],
+ ["Perguntas básicas","Quem, onde, quando e quanto.",["EFb-GCva4wI","fWjrnnge9-g"]],
+ ["Família e sentimentos","Fale de quem você ama e de como está.",["NMsvW8yJIlw","vescUNFiLf4"]],
+ ["Tempo, casa e rotina","Hoje, amanhã, comer, dormir, trabalhar.",["gZ_CxrUbRKI","tSfVbsNK_KY"]],
+ ["Lugares e emergência","Hospital, ônibus, ajuda e dor.",["c3iriCajTG4","OFI5EZxpc1g"]],
+ ["Revisão com as 40 frases","Junte tudo em frases do dia a dia.",["sDBA6DimJcE","QBPq2Fsw384"]]
+];
+const AULAS = [];
+MODULOS.forEach((m, mi) => m.aulas.forEach(a => AULAS.push({...a, mi, n: AULAS.length + 1})));
+const K1 = "libras-dd-aulas", K2 = "libras-dd-dias", K3 = "libras-dd-ultima";
+const ler = k => { try { return new Set(JSON.parse(localStorage.getItem(k) || "[]")); } catch (e) { return new Set(); } };
+const salvar = (k, s) => { try { localStorage.setItem(k, JSON.stringify([...s])); } catch (e) {} };
+const vistas = ler(K1), dias = ler(K2);
+let modAtivo = -1, atual = -1;
+const $ = id => document.getElementById(id);
+const ytId = u => { const m = String(u || "").match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([A-Za-z0-9_-]{11})/); return m ? m[1] : (/^[A-Za-z0-9_-]{11}$/.test(u || "") ? u : ""); };
+AULAS.forEach(a => a.id = ytId(a.youtube));
+const titulo = a => a.titulo || ("Aula " + a.n);
+
+function progresso() {
+  const total = AULAS.length, v = [...vistas].filter(n => n <= total).length, d = dias.size;
+  const p = Math.round((v / total * 0.7 + d / 7 * 0.3) * 100);
+  $("ring").style.setProperty("--p", p + "%"); $("ring-n").textContent = p + "%";
+  $("b1").style.width = (v / total * 100) + "%"; $("b1-t").textContent = "Videoaulas: " + v + " de " + total;
+  $("b2").style.width = (d / 7 * 100) + "%"; $("b2-t").textContent = "Plano: " + d + " de 7 dias";
+  $("prog-s").textContent = p === 100 ? "Parabéns, você concluiu tudo!" : (v + d === 0 ? "Comece pela apostila e pelo dia 1." : "Continue assim, um pouco por dia.");
+}
+
+function renderDias() {
+  $("days").innerHTML = "";
+  DIAS.forEach((d, i) => {
+    const li = document.createElement("li");
+    li.className = "day" + (dias.has(i + 1) ? " done" : "");
+    li.innerHTML = '<span class="n"><b>' + (i + 1) + '</b>dia</span><div class="txt"><b></b><span></span><div class="dl"></div></div><button class="chk" type="button">✓</button>';
+    li.querySelector(".txt b").textContent = d[0];
+    li.querySelector(".txt span").textContent = d[1];
+    d[2].forEach(id => {
+      const k = AULAS.findIndex(x => x.id === id); if (k < 0) return;
+      const b2 = document.createElement("button"); b2.type = "button";
+      b2.className = "dl-a" + (vistas.has(AULAS[k].n) ? " v" : "");
+      b2.textContent = "▶ Aula " + AULAS[k].n + ": " + titulo(AULAS[k]);
+      b2.addEventListener("click", () => abrir(k));
+      li.querySelector(".dl").appendChild(b2);
+    });
+    const b = li.querySelector(".chk");
+    b.setAttribute("aria-label", (dias.has(i + 1) ? "Desmarcar" : "Marcar") + " o dia " + (i + 1) + " como feito");
+    b.addEventListener("click", () => { dias.has(i + 1) ? dias.delete(i + 1) : dias.add(i + 1); salvar(K2, dias); renderDias(); progresso(); });
+    $("days").appendChild(li);
+  });
+}
+
+function renderChips() {
+  $("chips").innerHTML = "";
+  [["Todos", -1]].concat(MODULOS.map((m, i) => [m.icone + " " + m.modulo, i])).forEach(([t, i]) => {
+    const c = document.createElement("button");
+    c.type = "button"; c.className = "chip" + (modAtivo === i ? " on" : ""); c.textContent = t;
+    c.setAttribute("aria-pressed", modAtivo === i);
+    c.addEventListener("click", () => { modAtivo = i; renderCatalogo(); });
+    $("chips").appendChild(c);
+  });
+}
+
+function cartao(a) {
+  const m = MODULOS[a.mi], b = document.createElement("button");
+  b.type = "button"; b.className = "les" + (vistas.has(a.n) ? " done" : "");
+  if (!a.id) b.disabled = true;
+  const th = document.createElement("div"); th.className = "th";
+  if (a.id) { th.style.background = "url(https://i.ytimg.com/vi/" + a.id + "/hqdefault.jpg) center/cover, linear-gradient(135deg," + m.cor + ",#fff)"; th.innerHTML = '<span class="play"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="#fff"/></svg></span>'; }
+  else { th.style.background = "linear-gradient(135deg," + m.cor + ",#fff)"; th.innerHTML = '<span class="emo"></span><span class="soon">Em breve</span>'; th.querySelector(".emo").textContent = m.icone; }
+  th.insertAdjacentHTML("afterbegin", '<span class="num">AULA ' + a.n + '</span>');
+  if (vistas.has(a.n)) th.insertAdjacentHTML("beforeend", '<span class="seen">✓ Vista</span>');
+  const lt = document.createElement("div"); lt.className = "lt"; lt.textContent = titulo(a);
+  const sm = document.createElement("small"); sm.textContent = m.modulo; lt.appendChild(sm);
+  b.append(th, lt);
+  b.setAttribute("aria-label", titulo(a) + ", " + m.modulo + (a.id ? "" : ", em breve"));
+  b.addEventListener("click", () => abrir(a.n - 1));
+  return b;
+}
+
+function renderCatalogo() {
+  renderChips();
+  const q = $("busca").value.trim().toLowerCase(), f = $("filtro").value, cat = $("catalogo");
+  cat.innerHTML = ""; let achou = 0;
+  MODULOS.forEach((m, mi) => {
+    if (modAtivo !== -1 && modAtivo !== mi) return;
+    const lista = AULAS.filter(a => a.mi === mi && (!q || (titulo(a) + " " + m.modulo).toLowerCase().includes(q)) && (f === "todas" || (f === "vistas") === vistas.has(a.n)));
+    if (!lista.length) return;
+    achou += lista.length;
+    const feitas = AULAS.filter(a => a.mi === mi && vistas.has(a.n)).length, tot = m.aulas.length;
+    const s = document.createElement("div"); s.className = "mod";
+    s.innerHTML = '<div class="mod-h"><span class="ic"></span><h3><small></small></h3></div><div class="grid"></div>';
+    s.querySelector(".ic").textContent = m.icone; s.querySelector(".ic").style.background = m.cor;
+    s.querySelector("h3").prepend(document.createTextNode("Módulo " + (mi + 1) + ": " + m.modulo));
+    s.querySelector("small").textContent = feitas + " de " + tot + " aulas assistidas";
+    lista.forEach(a => s.querySelector(".grid").appendChild(cartao(a)));
+    cat.appendChild(s);
+  });
+  if (!achou) cat.innerHTML = '<p class="empty">Nenhuma aula encontrada.</p>';
+}
+
+function prox(de, passo) { for (let i = de + passo; i >= 0 && i < AULAS.length; i += passo) if (AULAS[i].id) return i; return -1; }
+function abrir(i) {
+  const a = AULAS[i]; if (!a || !a.id) return;
+  atual = i; try { localStorage.setItem(K3, String(i)); } catch (e) {}
+  $("m-v").innerHTML = '<iframe allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="Videoaula"></iframe>';
+  $("m-v").firstChild.src = "https://www.youtube-nocookie.com/embed/" + a.id + "?autoplay=1&rel=0&modestbranding=1&playsinline=1";
+  $("m-m").textContent = "Aula " + a.n + " · " + MODULOS[a.mi].modulo;
+  $("m-t").textContent = titulo(a);
+  botoes();
+  $("modal").classList.add("open"); document.body.style.overflow = "hidden";
+}
+function botoes() {
+  const a = AULAS[atual];
+  $("m-done").textContent = vistas.has(a.n) ? "✓ Assistida (desmarcar)" : "✓ Marcar como assistida";
+  $("m-prev").disabled = prox(atual, -1) < 0; $("m-next").disabled = prox(atual, 1) < 0;
+}
+function fechar() { $("modal").classList.remove("open"); $("m-v").innerHTML = ""; document.body.style.overflow = ""; renderCatalogo(); renderDias(); }
+$("m-x").addEventListener("click", fechar);
+$("modal").addEventListener("click", e => { if (e.target.id === "modal") fechar(); });
+document.addEventListener("keydown", e => { if (e.key === "Escape" && $("modal").classList.contains("open")) fechar(); });
+$("m-done").addEventListener("click", () => {
+  const n = AULAS[atual].n; vistas.has(n) ? vistas.delete(n) : vistas.add(n); salvar(K1, vistas); progresso(); botoes();
+  if (vistas.has(n)) { const p = prox(atual, 1); if (p >= 0) setTimeout(() => abrir(p), 500); }
+});
+$("m-prev").addEventListener("click", () => { const p = prox(atual, -1); if (p >= 0) abrir(p); });
+$("m-next").addEventListener("click", () => { const p = prox(atual, 1); if (p >= 0) abrir(p); });
+$("busca").addEventListener("input", renderCatalogo);
+$("filtro").addEventListener("change", renderCatalogo);
+$("continuar").addEventListener("click", () => {
+  let u = parseInt(localStorage.getItem(K3) || "-1", 10);
+  let alvo = AULAS.findIndex((a, i) => a.id && !vistas.has(a.n) && i >= Math.max(u, 0));
+  if (alvo < 0) alvo = AULAS.findIndex(a => a.id && !vistas.has(a.n));
+  if (alvo >= 0) abrir(alvo); else { document.getElementById(AULAS.some(a => a.id) ? "aulas" : "apostila").scrollIntoView(); }
+});
+renderDias(); renderCatalogo(); progresso();
+</script>
+</body>
+</html>
