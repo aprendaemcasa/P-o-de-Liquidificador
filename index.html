@@ -40,6 +40,7 @@ ul,ol{list-style:none;margin:0;padding:0}
 .promo{position:sticky;top:0;z-index:20;background:var(--red);color:#fff;border-bottom:3px solid var(--y);padding:6px 10px;font-weight:800;font-size:clamp(13px,3.4vw,16px);line-height:1.25;box-shadow:0 3px 10px rgba(0,0,0,.22)}
 .promo .off{background:var(--y);color:var(--ink);border-radius:6px;padding:1px 7px;margin-right:6px;white-space:nowrap}
 .promo b{color:var(--y);font-size:1.3em;white-space:nowrap}
+.promo del{opacity:.85;font-weight:700;white-space:nowrap;text-decoration-thickness:2px}
 
 /* topo */
 .hero{background:linear-gradient(#bcd2ff,var(--bg));padding-top:26px}
@@ -115,6 +116,10 @@ ul,ol{list-style:none;margin:0;padding:0}
 .gbox .seal{flex-basis:60px;height:60px}.gbox .seal b{font-size:20px}
 .price{margin:6px 0 16px;line-height:1.1}
 .price .cmp{color:var(--mute);font-weight:700;font-size:15px}
+.price .de{display:block;font:800 26px/1.1 "Baloo 2",sans-serif;color:#ff8a8a}
+.price .de del{text-decoration-thickness:3px;text-decoration-color:#ff5252}
+.price .pct{display:inline-block;background:var(--y);color:var(--ink);border-radius:8px;padding:2px 10px;font:800 15px Nunito,sans-serif;margin-top:6px}
+.price b small{font-size:.42em;vertical-align:middle;margin-right:4px}
 .price b{display:block;font:800 clamp(56px,15vw,72px)/1 "Baloo 2",sans-serif;color:var(--ok);margin-top:4px}
 .price span{display:block;font-size:14px;color:var(--mute);margin-top:4px;font-weight:700}
 
@@ -137,6 +142,7 @@ footer{padding:24px 16px 110px;font-size:14px;color:var(--mute)}
 .bar.on{transform:none}
 .bar .p{font:800 26px/1 "Baloo 2",sans-serif;color:var(--ok);white-space:nowrap}
 .bar .p s{display:block;font:700 12px Nunito,sans-serif;color:var(--mute);text-decoration:none}
+.bar .p s del{text-decoration:line-through;color:#d33}
 .bar a{flex:0 1 260px;min-height:52px;display:grid;place-items:center;background:var(--ok);color:#fff;border-radius:14px;font-weight:800;font-size:17px;text-decoration:none;box-shadow:0 4px 0 var(--okd)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{animation:none}.bar{transition:none}}
 </style>
@@ -258,7 +264,7 @@ fbq('init','1573290757137188');fbq('track','PageView');
  </defs>
 </svg>
 
-<div class="promo"><span class="off">LANÇAMENTO</span> Apostila + 44 aulas + 3 bônus por <b>R$ 9,90</b></div>
+<div class="promo"><span class="off">LANÇAMENTO</span> Apostila + 44 aulas + 3 bônus de <del>R$ 47,00</del> por <b>R$ 9,90</b></div>
 
 <header class="band hero">
  <div class="wrap">
@@ -270,7 +276,7 @@ fbq('init','1573290757137188');fbq('track','PageView');
   </div>
   <h1 id="h1">Aprenda Libras do zero com 150 sinais do dia a dia</h1>
   <p class="sub" id="sub">Apostila com alfabeto, números e frases prontas para cumprimentar, perguntar e ajudar uma pessoa surda, mais 44 videoaulas. Um plano de 7 dias, 15 minutos por dia.</p>
-  <!-- CHECKOUT: trocar href="#oferta" pelo link da Wiapy em todos os botões .buy -->
+  <!-- CHECKOUT: trocar href="#oferta" pelo link do checkout (GG Checkout) em todos os botões .buy -->
   <a class="btn buy" href="#oferta">Quero começar hoje<small>tudo por R$ 9,90, acesso na hora</small></a>
   <ul class="trust"><li>Pagamento seguro</li><li>PDF no celular</li><li>Garantia de 7 dias</li></ul>
  </div>
@@ -394,7 +400,7 @@ fbq('init','1573290757137188');fbq('track','PageView');
     <li><span>Cartão de bolso com as 40 frases</span><span class="free">grátis</span></li>
     <li><span>Planner de 7 dias para imprimir</span><span class="free">grátis</span></li>
    </ul>
-   <div class="price"><span class="cmp">Cursos de Libras na internet costumam custar R$ 47 ou mais</span><b>R$ 9,90</b><span>pagamento único, sem mensalidade</span><span class="day">Menos de R$ 1,50 por dia do plano</span></div>
+   <div class="price"><span class="de">De <del>R$ 47,00</del></span><b><small>por</small>R$ 9,90</b><span class="pct">79% de desconto</span><span>pagamento único, sem mensalidade</span><span class="day">Menos de R$ 1,50 por dia do plano</span></div>
    <a class="btn buy" href="#oferta">Quero começar hoje<small>tudo por R$ 9,90, acesso na hora</small></a>
    <ul class="trust"><li>Pagamento seguro</li><li>Acesso na hora</li><li>No celular</li></ul>
    <div class="gbox"><div class="seal"><div><b>7</b>dias</div></div><div><b>Garantia de 7 dias.</b> Se não gostar, peça o reembolso e receba 100% do valor de volta.</div></div>
@@ -431,7 +437,7 @@ fbq('init','1573290757137188');fbq('track','PageView');
  <p>Libras do Dia a Dia é uma apostila digital em PDF com videoaulas, para iniciantes.</p>
 </footer>
 
-<div class="bar" id="bar" aria-hidden="true"><div class="p"><s>apostila + aulas + bônus</s>R$ 9,90</div><a class="buy" href="#oferta" tabindex="-1">Quero começar hoje</a></div>
+<div class="bar" id="bar" aria-hidden="true"><div class="p"><s>de <del>R$ 47,00</del> por</s>R$ 9,90</div><a class="buy" href="#oferta" tabindex="-1">Quero começar hoje</a></div>
 
 <script>
 // Títulos por ângulo do anúncio: ?h=atendimento, ?h=professora, ?h=nome
@@ -449,7 +455,7 @@ addEventListener('scroll',f,{passive:true});f()})();
 <script>
 // Repassa UTMs / fbclid da página para o checkout (rastreio na UTMify) e marca o início do checkout no pixel
 (function(){var q=new URLSearchParams(location.search);
-document.querySelectorAll('a.buy[href*="pay.wiapy.com"]').forEach(function(b){
+document.querySelectorAll('a.buy[href^="http"]').forEach(function(b){
  var u=new URL(b.href);['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','src','sck'].forEach(function(k){if(q.get(k))u.searchParams.set(k,q.get(k))});
  b.href=u.toString();
  b.addEventListener('click',function(){if(window.fbq)fbq('track','InitiateCheckout',{value:9.90,currency:'BRL'})});
