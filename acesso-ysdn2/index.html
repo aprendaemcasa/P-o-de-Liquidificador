@@ -80,6 +80,15 @@ section.blk{margin:0 0 34px}
 .apo .btn{width:100%}
 .apo .tip{grid-column:1/-1;font-size:13px;color:var(--mute);background:#f4f7ff;border-radius:12px;padding:10px 12px;margin:0}
 @media(min-width:760px){.apo{grid-template-columns:170px 1fr;padding:22px 26px}.apo .btn{width:auto}}
+/* bônus */
+.bon{display:grid;gap:12px}
+.bn{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:14px;display:grid;grid-template-columns:78px 1fr;gap:14px;align-items:center}
+.bn svg{width:100%;height:auto;border-radius:6px;box-shadow:0 6px 14px rgba(20,32,74,.22);transform:rotate(-3deg)}
+.bn .tag{display:inline-block;background:var(--okl);color:var(--okd);font-weight:800;font-size:11px;padding:3px 9px;border-radius:99px}
+.bn h3{font-size:18px;margin:5px 0 3px}
+.bn p{margin:0 0 10px;color:var(--mute);font-size:14px}
+.bn .btn{width:100%}
+@media(min-width:760px){.bon{grid-template-columns:1fr 1fr 1fr}.bn{grid-template-columns:1fr;text-align:center}.bn svg{width:120px;margin:0 auto}}
 /* plano */
 .days{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .day{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:12px;display:flex;gap:12px;align-items:center;transition:border-color .2s,background .2s}
@@ -175,6 +184,34 @@ footer b{display:block;color:var(--ink);font-family:"Baloo 2",sans-serif;font-si
    <rect x="22" y="384" width="278" height="36" fill="#173a9e"/>
    <text x="161" y="408" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="14" fill="#fff">Do zero, para iniciantes</text>
   </symbol>
+<symbol id="capa-b1" viewBox="0 0 120 170">
+   <rect width="120" height="170" rx="6" fill="#0f8fa0"/>
+   <text x="60" y="26" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="13" fill="#fff">Guia de</text>
+   <text x="60" y="42" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="13" fill="#ffd23f">Convivência</text>
+   <circle cx="60" cy="94" r="34" fill="#fff"/>
+   <path d="M34 94q26-26 52 0q-26 26-52 0z" fill="#dff4f6" stroke="#14204a" stroke-width="3"/>
+   <circle cx="60" cy="94" r="10" fill="#14204a"/><circle cx="64" cy="90" r="3" fill="#fff"/>
+   <text x="60" y="152" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="10" fill="#fff">o que fazer e evitar</text>
+  </symbol>
+<symbol id="capa-b2" viewBox="0 0 120 170">
+   <rect width="120" height="170" rx="6" fill="#ff9f1c"/>
+   <text x="60" y="26" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="13" fill="#14204a">Cartão de Bolso</text>
+   <text x="60" y="42" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="13" fill="#fff">40 frases</text>
+   <rect x="22" y="58" width="76" height="70" rx="8" fill="#fff" stroke="#14204a" stroke-width="2.5"/>
+   <path d="M32 74h56M32 86h44M32 98h52M32 110h36" stroke="#2453d6" stroke-width="5" stroke-linecap="round"/>
+   <text x="60" y="152" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="10" fill="#14204a">para levar na carteira</text>
+  </symbol>
+<symbol id="capa-b3" viewBox="0 0 120 170">
+   <rect width="120" height="170" rx="6" fill="#d7263d"/>
+   <text x="60" y="26" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="13" fill="#fff">Planner</text>
+   <text x="60" y="42" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="13" fill="#ffd23f">de 7 dias</text>
+   <rect x="20" y="56" width="80" height="76" rx="6" fill="#fff"/>
+   <rect x="20" y="56" width="80" height="16" rx="6" fill="#14204a"/>
+   <g fill="#e6f6ec" stroke="#1f9d55" stroke-width="1.5"><rect x="27" y="80" width="18" height="18" rx="3"/><rect x="51" y="80" width="18" height="18" rx="3"/><rect x="75" y="80" width="18" height="18" rx="3"/></g>
+   <g fill="#eef2fb" stroke="#d9e2f7" stroke-width="1.5"><rect x="27" y="104" width="18" height="18" rx="3"/><rect x="51" y="104" width="18" height="18" rx="3"/><rect x="75" y="104" width="18" height="18" rx="3"/></g>
+   <path d="M31 89l4 4 7-8M55 89l4 4 7-8M79 89l4 4 7-8" stroke="#1f9d55" stroke-width="2.5" fill="none"/>
+   <text x="60" y="152" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="10" fill="#fff">para imprimir</text>
+  </symbol>
 </defs></svg>
 
 <header class="top">
@@ -192,10 +229,10 @@ footer b{display:block;color:var(--ink);font-family:"Baloo 2",sans-serif;font-si
   <div>
    <span class="kick">Bem-vindo(a)</span>
    <h1>Seu acesso está liberado. <span>Bons estudos!</span></h1>
-   <p>Aqui está tudo o que você comprou: a apostila ilustrada em PDF, o plano de 7 dias e as 44 videoaulas. Salve esta página nos favoritos para voltar quando quiser.</p>
+   <p>Aqui está tudo o que você comprou: a apostila ilustrada em PDF, os 3 bônus, o plano de 7 dias e as 44 videoaulas. Salve esta página nos favoritos para voltar quando quiser.</p>
   </div>
   <ol class="steps">
-   <li><span class="n">1</span><a href="#apostila">Baixe a apostila ilustrada</a></li>
+   <li><span class="n">1</span><a href="#apostila">Baixe a apostila e os 3 bônus</a></li>
    <li><span class="n">2</span><a href="#plano">Siga o plano de 7 dias</a></li>
    <li><span class="n">3</span><a href="#aulas">Assista às 44 videoaulas</a></li>
   </ol>
@@ -227,6 +264,15 @@ footer b{display:block;color:var(--ink);font-family:"Baloo 2",sans-serif;font-si
    </div>
    <p class="tip">📱 No celular, se o PDF abrir na tela, toque em compartilhar ou nos três pontinhos e escolha salvar ou baixar. Assim ele fica com você mesmo sem internet.</p>
   </article>
+ </section>
+
+ <section class="blk" id="bonus">
+  <div class="head"><span class="label">Presentes</span><h2>Seus 3 bônus</h2><p>Vêm junto com a apostila. Baixe e, se quiser, imprima o cartão e o planner.</p></div>
+  <div class="bon">
+   <article class="bn"><svg viewBox="0 0 120 170" role="img" aria-label="Capa do Guia de convivência"><use href="#capa-b1"/></svg><div><span class="tag">BÔNUS 1 · GRÁTIS</span><h3>Guia de convivência com a pessoa surda</h3><p>Como chamar a atenção, onde ficar na conversa e o que evitar.</p><a class="btn btn-ok" href="pdfs/Bonus-1-Guia-de-Convivencia.pdf" download target="_blank" rel="noopener">⬇ Baixar o guia</a></div></article>
+   <article class="bn"><svg viewBox="0 0 120 170" role="img" aria-label="Capa do Cartão de bolso"><use href="#capa-b2"/></svg><div><span class="tag">BÔNUS 2 · GRÁTIS</span><h3>Cartão de bolso com as 40 frases</h3><p>8 cartões para imprimir e recortar, mais um cartão de balcão.</p><a class="btn btn-ok" href="pdfs/Bonus-2-Cartao-de-Bolso-40-Frases.pdf" download target="_blank" rel="noopener">⬇ Baixar o cartão</a></div></article>
+   <article class="bn"><svg viewBox="0 0 120 170" role="img" aria-label="Capa do Planner de 7 dias"><use href="#capa-b3"/></svg><div><span class="tag">BÔNUS 3 · GRÁTIS</span><h3>Planner de 7 dias para imprimir</h3><p>Uma página por dia para marcar o que estudou e anotar os sinais.</p><a class="btn btn-ok" href="pdfs/Bonus-3-Planner-de-7-Dias.pdf" download target="_blank" rel="noopener">⬇ Baixar o planner</a></div></article>
+  </div>
  </section>
 
  <section class="blk" id="plano">
@@ -413,6 +459,9 @@ $("continuar").addEventListener("click", () => {
   if (alvo >= 0) abrir(alvo); else { document.getElementById(AULAS.some(a => a.id) ? "aulas" : "apostila").scrollIntoView(); }
 });
 renderDias(); renderCatalogo(); progresso();
+// link direto para uma aula (usado nos botões dos PDFs): ...#v=ID_DO_YOUTUBE
+function abrirHash() { const m = location.hash.match(/^#v=([\w-]{6,})/); if (!m) return; const k = AULAS.findIndex(a => a.id === m[1]); if (k >= 0) abrir(k); else document.getElementById("aulas").scrollIntoView(); }
+abrirHash(); window.addEventListener("hashchange", abrirHash);
 </script>
 </body>
 </html>
