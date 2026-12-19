@@ -10,7 +10,7 @@
 <link rel="preload" as="image" href="assets/produto/apostila-capa.webp">
 <style>
 :root{--bg:#f4f7ff;--ink:#14204a;--mute:#3f4a6b;--line:#d3dcf2;--blue:#1f4bc4;--sky:#dce8ff;--y:#ffd23f;--red:#c41f35;--ok:#167a43;--okd:#0f5a31}
-*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:70px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Nunito,system-ui,sans-serif;text-align:center;overflow-x:clip;padding-bottom:84px}
 h1,h2,h3{font-family:"Baloo 2",Nunito,sans-serif;line-height:1.08;margin:0 0 .35em}
 h1{font-size:clamp(30px,7.6vw,48px);font-weight:800}h2{font-size:clamp(26px,5.8vw,40px);font-weight:800}h3{font-size:20px}
@@ -26,8 +26,15 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offse
 .cta{margin-top:28px}
 .todo{border:3px dashed #b88a00;background:#fff8d6;color:#5a4300;border-radius:14px;padding:14px;font-weight:800;font-size:15px}
 /* topo */
-.promo{background:var(--red);color:#fff;padding:6px 10px;font-weight:800;font-size:clamp(13px,3.4vw,16px);line-height:1.25}
-.promo b{color:var(--y)}
+.promo{position:sticky;top:0;z-index:40;background:var(--red);color:#fff;border-bottom:3px solid var(--y);padding:7px 10px;display:flex;align-items:center;justify-content:center;gap:4px 12px;flex-wrap:wrap;box-shadow:0 3px 10px rgba(0,0,0,.25);font-weight:800;line-height:1.2}
+.promo p{margin:0}
+.promo-k{display:flex;align-items:center;gap:8px;font-size:clamp(11px,3vw,15px);letter-spacing:.03em;white-space:nowrap}
+.promo .off{background:var(--y);color:var(--ink);border-radius:7px;padding:2px 9px;font:800 clamp(16px,4.2vw,20px)/1.1 "Baloo 2",sans-serif;animation:pulse 1.6s ease-in-out infinite}
+.promo-p{font-size:clamp(14px,3.8vw,18px);white-space:nowrap}
+.promo-p s{opacity:.85;font-weight:700;text-decoration-thickness:2px}
+.promo-p b{color:var(--y);font-size:1.2em}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+@media (prefers-reduced-motion:reduce){.promo .off{animation:none}}
 .hero{background:linear-gradient(#bcd2ff,var(--bg));padding-top:24px}
 .mock{position:relative;width:min(400px,94%);margin:4px auto 26px;aspect-ratio:400/340}
 .mock img{position:absolute;border-radius:10px;box-shadow:0 14px 28px rgba(20,32,74,.28)}
@@ -127,7 +134,10 @@ fbq('track','ViewContent',{content_name:'Libras do Dia a Dia',value:9.90,currenc
 <body>
 
 <!-- 1. Barra do topo -->
-<div class="promo">Apostila + 44 aulas + 3 bônus — de <del>R$ 47</del> por <b>R$ 9,90 no Pix</b></div>
+<div class="promo">
+ <p class="promo-k"><span class="off">79% OFF</span> APOSTILA + 44 AULAS + 3 BÔNUS</p>
+ <p class="promo-p">De <s>R$ 47</s> por <b>R$ 9,90</b> no Pix</p>
+</div>
 
 <!-- 2. Hero -->
 <header class="band hero">
@@ -361,7 +371,7 @@ fbq('track','ViewContent',{content_name:'Libras do Dia a Dia',value:9.90,currenc
 </footer>
 
 <!-- Barra de compra fixa, sempre visível -->
-<div class="bar"><div class="p"><s>de R$ 47 por</s>R$ 9,90</div><a class="buy" href="https://pay.wiapy.com/eM0XDH-pCdq">Quero começar hoje</a></div>
+<div class="bar"><div class="p"><s>de <del>R$ 47</del> por</s>R$ 9,90</div><a class="buy" href="https://pay.wiapy.com/eM0XDH-pCdq">Quero começar hoje</a></div>
 
 <script>
 // Títulos por ângulo do anúncio: ?h=atendimento, ?h=professora, ?h=nome
