@@ -9,153 +9,71 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;700;800&display=swap">
 <style>
-:root{color-scheme:light;--bg:#f4f7ff;--ink:#14204a;--mute:#4b5678;--card:#fff;--line:#d9e2f7;--blue:#2453d6;--blued:#173a9e;--sky:#dce8ff;--y:#ffd23f;--red:#d7263d;--ok:#1f9d55;--okd:#157a40;--pink:#ff7aa2}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
+:root{--bg:#f4f7ff;--ink:#14204a;--mute:#4b5678;--line:#d9e2f7;--blue:#2453d6;--sky:#dce8ff;--y:#ffd23f;--red:#d7263d;--ok:#1f9d55;--okd:#157a40}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Nunito,system-ui,sans-serif;text-align:center;overflow-x:clip}
-h1,h2,h3{font-family:"Baloo 2",Nunito,system-ui,sans-serif;line-height:1.08;margin:0 0 .35em}
-h1{font-size:clamp(30px,7.2vw,48px);font-weight:800}
-h2{font-size:clamp(27px,5.6vw,40px);font-weight:800}
-h3{font-size:20px;font-weight:700}
-p{margin:0 0 1em}
-img,svg{max-width:100%;display:block}
-ul,ol{list-style:none;margin:0;padding:0}
-.band{padding:clamp(34px,6vw,64px) max(5vw,16px)}
-.wrap{max-width:720px;margin:0 auto}
+h1,h2,h3{font-family:"Baloo 2",Nunito,sans-serif;line-height:1.08;margin:0 0 .35em}
+h1{font-size:clamp(30px,7.4vw,48px);font-weight:800}h2{font-size:clamp(26px,5.8vw,40px);font-weight:800}h3{font-size:20px}
+p{margin:0 0 1em}img{max-width:100%;display:block;height:auto}ul,ol{list-style:none;margin:0;padding:0}
+.band{padding:clamp(36px,6vw,64px) max(5vw,16px)}.wrap{max-width:720px;margin:0 auto}.alt{background:#fff}
 .sub{color:var(--mute);font-size:clamp(17px,2.4vw,19px);max-width:34em;margin:0 auto 1.2em}
 .kick{display:inline-block;background:var(--ink);color:#fff;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;border-radius:99px;padding:5px 12px;margin-bottom:10px}
-.alt{background:#fff}
-
-/* botão */
-.btn{display:flex;align-items:center;justify-content:center;flex-direction:column;min-height:62px;width:100%;max-width:440px;margin:0 auto;padding:13px 22px;border-radius:16px;background:var(--ok);color:#fff;text-decoration:none;font:800 20px/1.15 Nunito,sans-serif;box-shadow:0 5px 0 var(--okd);animation:pulse 1.8s ease-in-out infinite}
-.btn small{font-weight:700;font-size:14px;opacity:.95;margin-top:3px}
-.btn:active{transform:translateY(3px);box-shadow:0 2px 0 var(--okd)}
+.hl{background:linear-gradient(transparent 60%,var(--y) 60%)}
+.btn{display:flex;align-items:center;justify-content:center;flex-direction:column;min-height:64px;width:100%;max-width:440px;margin:0 auto;padding:13px 22px;border-radius:16px;background:var(--ok);color:#fff;font:800 21px/1.15 Nunito,sans-serif;text-decoration:none;box-shadow:0 5px 0 var(--okd);animation:pulse 2.4s infinite}
+.btn small{font-weight:700;font-size:14px;opacity:.95;margin-top:3px}.btn:active{transform:translateY(3px);box-shadow:0 2px 0 var(--okd)}
 .btn:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
-.trust{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;margin:14px 0 0;font-size:14px;font-weight:700;color:var(--mute)}
-.trust li::before{content:"✓ ";color:var(--ok);font-weight:800}
-.cta{margin-top:26px}
-
-/* faixa de preço: pequena, vermelha, fixa no topo */
-.promo{position:sticky;top:0;z-index:20;background:var(--red);color:#fff;border-bottom:3px solid var(--y);padding:6px 10px;font-weight:800;font-size:clamp(13px,3.4vw,16px);line-height:1.25;box-shadow:0 3px 10px rgba(0,0,0,.22)}
-.promo .off{background:var(--y);color:var(--ink);border-radius:6px;padding:1px 7px;margin-right:6px;white-space:nowrap}
-.promo b{color:var(--y);font-size:1.3em;white-space:nowrap}
-.promo del{opacity:.85;font-weight:700;white-space:nowrap;text-decoration-thickness:2px}
-
-/* topo */
-.hero{background:linear-gradient(#bcd2ff,var(--bg));padding-top:26px}
-.mock{position:relative;width:min(420px,92%);margin:6px auto 26px;aspect-ratio:420/360}
-.mock .cover{position:absolute;left:2%;top:0;width:58%;transform:rotate(-5deg);filter:drop-shadow(0 14px 18px rgba(20,32,74,.3))}
-.mock .phone{position:absolute;right:2%;bottom:0;width:44%;transform:rotate(4deg);filter:drop-shadow(0 12px 16px rgba(20,32,74,.3))}
-.mock .vid{position:absolute;right:0;top:4%;background:var(--ink);color:#fff;font-weight:800;font-size:14px;border-radius:12px;padding:6px 11px;z-index:3;box-shadow:0 4px 10px rgba(20,32,74,.3)}
-.mock .tag{position:absolute;left:50%;bottom:-14px;transform:translateX(-50%);background:var(--red);color:#fff;font-weight:800;font-size:14px;border-radius:99px;padding:5px 14px;white-space:nowrap;box-shadow:0 3px 0 #a51a2d;z-index:3}
-
-/* listas */
-.get{display:grid;gap:10px;max-width:480px;margin:0 auto 4px;text-align:left}
-.get li{display:flex;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:10px 14px;font-weight:700}
-.get li b{display:block}
-.get li span{font-weight:400;color:var(--mute);font-size:15px}
-.get .n{flex:0 0 46px;height:46px;border-radius:12px;background:var(--sky);display:grid;place-items:center;font:800 18px/1 "Baloo 2",sans-serif;color:var(--blue)}
-.ficha{max-width:480px;margin:18px auto 0;background:var(--ink);color:#fff;border-radius:18px;padding:16px 18px;text-align:left}
-.ficha h3{color:var(--y);margin-bottom:8px}
-.ficha ul{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.ficha li{background:rgba(255,255,255,.08);border-radius:10px;padding:8px 10px;font-weight:700;font-size:15px}
-.ficha li::before{content:"✓ ";color:var(--y)}
-
-.who{display:grid;gap:8px;max-width:500px;margin:0 auto;text-align:left}
-.who li{background:var(--card);border:2px solid var(--line);border-radius:12px;padding:11px 14px 11px 44px;position:relative;font-weight:700}
-.who li::before{content:"✓";position:absolute;left:14px;top:11px;width:22px;height:22px;border-radius:50%;background:var(--ok);color:#fff;font-size:14px;display:grid;place-items:center}
-
-/* temas */
-.temas{display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:left}
-.tema{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:12px}
-.tema .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:24px;margin-bottom:6px}
-.tema h3{font-size:18px;margin:0 0 2px}
-.tema p{margin:0;font-size:14px;color:var(--mute);line-height:1.35}
-@media(min-width:640px){.temas{grid-template-columns:repeat(4,1fr)}}
-
-/* plano de 7 dias */
-.plan{background:var(--blue);color:#fff}
-.plan .sub{color:#dbe6ff}
-.plan .kick{background:var(--y);color:var(--ink)}
-.days{display:grid;gap:10px;max-width:480px;margin:0 auto}
-.days li{display:flex;gap:12px;align-items:center;text-align:left;background:rgba(255,255,255,.1);border-radius:14px;padding:11px 14px}
-.days .n{flex:0 0 52px;height:52px;border-radius:14px;background:var(--y);color:var(--ink);display:grid;place-items:center;text-align:center;font:800 12px/1 Nunito,sans-serif}
-.days .n b{display:block;font:800 22px/1 "Baloo 2",sans-serif}
-
-/* extras */
-.ext{display:grid;gap:12px;max-width:520px;margin:0 auto}
-.ext li{display:flex;gap:14px;align-items:center;text-align:left;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:10px}
-.ext svg{flex:0 0 78px;width:78px;height:auto;filter:drop-shadow(0 4px 6px rgba(20,32,74,.2))}
-.ext .pr{display:inline-block;background:#fff3c4;color:#7a5500;font-weight:800;font-size:12px;border-radius:6px;padding:1px 7px;margin-bottom:3px}
-.ext h3{margin:0 0 2px;font-size:19px}
-.ext p{margin:0;font-size:15px;color:var(--mute)}
-
-/* bônus */
-.bon{display:grid;gap:12px;max-width:520px;margin:0 auto}
-.bon li{display:flex;gap:14px;align-items:center;text-align:left;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:10px}
-.bon svg{flex:0 0 84px;width:84px;height:auto;filter:drop-shadow(0 4px 6px rgba(20,32,74,.2))}
-.bon .free{display:inline-block;background:#ddf2e4;color:#156b3a;font-weight:800;font-size:12px;border-radius:6px;padding:1px 7px;margin-bottom:3px}
-.bon h3{margin:0 0 2px;font-size:19px}
-.bon p{margin:0;font-size:15px;color:var(--mute)}
-/* oferta */
-.offer{background:var(--ink);color:#fff}
-.box{max-width:480px;margin:0 auto;background:#fff;color:var(--ink);border-radius:22px;padding:22px 18px 24px;border:4px solid var(--y)}
-.box .cover{width:150px;margin:0 auto 14px;transform:rotate(-3deg);filter:drop-shadow(0 10px 14px rgba(20,32,74,.3))}
-.items{text-align:left;margin:0 0 16px}
-.items li{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line);font-weight:700}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}@media (prefers-reduced-motion:reduce){.btn{animation:none}}
+.trust{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;margin:14px 0 0;font-size:14px;font-weight:700;color:var(--mute)}.trust li::before{content:"✓ ";color:var(--ok);font-weight:800}
+.cta{margin-top:28px}
+.promo{position:sticky;top:0;z-index:20;background:var(--red);color:#fff;border-bottom:3px solid var(--y);padding:6px 10px;font-weight:800;font-size:clamp(13px,3.4vw,16px);line-height:1.25}
+.promo b{color:var(--y);font-size:1.25em}.promo del{opacity:.85}
+.hero{background:linear-gradient(#bcd2ff,var(--bg));padding-top:24px}
+.mock{position:relative;width:min(400px,94%);margin:4px auto 30px;aspect-ratio:400/340}
+.mock img{position:absolute;border-radius:10px;box-shadow:0 14px 28px rgba(20,32,74,.28)}
+.mock .c{left:0;top:0;width:50%;transform:rotate(-5deg);z-index:2}
+.mock .p{right:0;top:6%;width:52%;border:6px solid var(--ink);border-radius:22px;transform:rotate(4deg)}
+.mock .tag{position:absolute;left:50%;bottom:-12px;transform:translateX(-50%);background:var(--red);color:#fff;font-weight:800;font-size:14px;border-radius:99px;padding:5px 14px;white-space:nowrap;z-index:3}
+.pains{display:grid;gap:10px;max-width:520px;margin:0 auto;text-align:left}
+.pains li{background:#fff;border:2px solid var(--line);border-radius:14px;padding:12px 14px 12px 44px;position:relative;font-weight:700}
+.pains li::before{content:"😶";position:absolute;left:12px;top:11px}
+.turn{max-width:520px;margin:20px auto 0;background:var(--ink);color:#fff;border-radius:18px;padding:18px;font-size:18px}.turn b{color:var(--y)}
+.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 16px;margin:0 -4px;-webkit-overflow-scrolling:touch}
+.gal figure{flex:0 0 min(70%,260px);scroll-snap-align:center;margin:0;background:#fff;border:2px solid var(--line);border-radius:16px;padding:8px}
+.gal img{border-radius:8px;border:1px solid var(--line)}.gal figcaption{font-weight:800;font-size:15px;margin-top:8px}
+.hint{font-size:14px;color:var(--mute);font-weight:700}
+.get{display:grid;gap:10px;max-width:500px;margin:0 auto;text-align:left}
+.get li{display:flex;gap:12px;align-items:center;background:#fff;border:2px solid var(--line);border-radius:14px;padding:10px 14px;font-weight:700}
+.get li b{display:block}.get li span{font-weight:400;color:var(--mute);font-size:15px}
+.get .n{flex:0 0 50px;height:46px;border-radius:12px;background:var(--sky);display:grid;place-items:center;font:800 17px/1 "Baloo 2",sans-serif;color:var(--blue)}
+.steps{display:grid;gap:14px;max-width:520px;margin:0 auto;text-align:left}
+.steps li{display:flex;gap:14px;align-items:flex-start;background:#fff;border:2px solid var(--line);border-radius:16px;padding:14px}
+.steps .n{flex:0 0 40px;height:40px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font:800 20px/1 "Baloo 2",sans-serif}
+.steps p{margin:0;color:var(--mute);font-size:15px}
+.shot{max-width:300px;margin:22px auto 0;border:6px solid var(--ink);border-radius:24px;overflow:hidden;box-shadow:0 14px 28px rgba(20,32,74,.25)}
+.bon{display:grid;gap:14px;max-width:520px;margin:0 auto;text-align:left}
+.bon li{display:flex;gap:14px;align-items:center;background:#fff;border:2px solid var(--line);border-radius:16px;padding:12px}
+.bon img{flex:0 0 84px;width:84px;border-radius:6px;box-shadow:0 4px 10px rgba(20,32,74,.2)}
+.bon p{margin:0;color:var(--mute);font-size:15px}
+.free{display:inline-block;background:var(--ok);color:#fff;font-weight:800;font-size:12px;border-radius:99px;padding:2px 9px;margin-bottom:4px;text-transform:uppercase}
+.offer{background:linear-gradient(var(--bg),#cfe0ff)}
+.box{background:#fff;border:3px solid var(--blue);border-radius:22px;padding:22px 16px;max-width:500px;margin:0 auto;box-shadow:0 14px 30px rgba(36,83,214,.18)}
+.covers{display:flex;justify-content:center;align-items:flex-end;gap:6px;margin-bottom:16px}
+.covers img{width:22%;border-radius:5px;box-shadow:0 4px 10px rgba(20,32,74,.25)}.covers .m{width:38%}
+.items{text-align:left;margin-bottom:16px}.items li{display:flex;justify-content:space-between;gap:10px;padding:8px 2px;border-bottom:1px dashed var(--line);font-weight:700;font-size:16px}
 .items li span:last-child{color:var(--ok);font-weight:800;white-space:nowrap}
-.items .gr{display:block;margin:14px 0 2px;font:800 13px/1 Nunito,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--blue)}
-.items .free{background:#ddf2e4;color:#156b3a;border-radius:6px;padding:0 7px;font-size:13px}
-.covers{display:flex;justify-content:center;align-items:flex-end;margin:0 auto 14px}
-.covers svg{width:62px;height:auto;margin:0 -8px;filter:drop-shadow(0 6px 8px rgba(20,32,74,.3))}
-.covers .main{width:128px;z-index:2}
-.covers .l{transform:rotate(-8deg)}.covers .r{transform:rotate(8deg)}
-.day{display:inline-block;background:#fff3c4;color:#7a5500;font-weight:800;font-size:14px;border-radius:8px;padding:3px 10px;margin-top:8px}
-.gbox{display:flex;gap:12px;align-items:center;margin:18px 0 0;padding:12px;border-radius:14px;background:#e6f6ec;text-align:left;font-size:15px}
-.gbox .seal{flex-basis:60px;height:60px}.gbox .seal b{font-size:20px}
-.price{margin:6px 0 16px;line-height:1.1}
-.price .cmp{color:var(--mute);font-weight:700;font-size:15px}
-.price .de{display:block;font:800 26px/1.1 "Baloo 2",sans-serif;color:#c62828}
-.price .de del{text-decoration-thickness:3px;text-decoration-color:#c62828}
-.price .pct{display:inline-block;background:var(--y);color:var(--ink);border-radius:8px;padding:2px 10px;font:800 15px Nunito,sans-serif;margin-top:6px}
-.price b small{font-size:.42em;vertical-align:middle;margin-right:4px}
-.price b{display:block;font:800 clamp(56px,15vw,72px)/1 "Baloo 2",sans-serif;color:var(--ok);margin-top:4px}
-.price span{display:block;font-size:14px;color:var(--mute);margin-top:4px;font-weight:700}
-
-/* garantia */
-.guar{display:flex;gap:14px;align-items:center;max-width:520px;margin:0 auto;text-align:left;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:16px}
-.seal{flex:0 0 76px;height:76px;border-radius:50%;background:var(--ok);color:#fff;display:grid;place-items:center;text-align:center;font:800 13px/1.05 Nunito,sans-serif;border:4px dashed #fff;outline:3px solid var(--ok)}
-.seal b{display:block;font:800 26px/1 "Baloo 2",sans-serif}
-
-/* faq */
-.faq{max-width:600px;margin:0 auto;text-align:left}
-.faq details{background:var(--card);border:2px solid var(--line);border-radius:14px;margin-bottom:10px}
-.faq summary{cursor:pointer;list-style:none;padding:14px 16px;font-weight:800;display:flex;justify-content:space-between;gap:12px}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";color:var(--blue);font-size:22px;line-height:1}
-.faq details[open] summary::after{content:"–"}
-.faq p{padding:0 16px 14px;margin:0;color:var(--mute)}
-
-footer{padding:24px 16px 110px;font-size:14px;color:var(--mute)}
-.bar{position:fixed;left:0;right:0;bottom:0;z-index:9;display:flex;align-items:center;justify-content:center;gap:12px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:2px solid var(--line);box-shadow:0 -6px 18px rgba(20,32,74,.12);transform:translateY(110%);transition:transform .25s}
-.bar.on{transform:none}
-.bar .p{font:800 26px/1 "Baloo 2",sans-serif;color:var(--ok);white-space:nowrap}
-.bar .p s{display:block;font:700 12px Nunito,sans-serif;color:var(--mute);text-decoration:none}
-.bar .p s del{text-decoration:line-through;color:#d33}
-.bar a{flex:0 1 260px;min-height:52px;display:grid;place-items:center;background:var(--ok);color:#fff;border-radius:14px;font-weight:800;font-size:17px;text-decoration:none;box-shadow:0 4px 0 var(--okd)}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{animation:none}.bar{transition:none}}
-
-/* Depoimentos */
-.testimonials{background:linear-gradient(180deg,#eaf1ff 0%,#fff 100%)}
-.testimonial-grid{display:grid;grid-template-columns:1fr;gap:18px;max-width:980px;margin:28px auto 0}
-.testimonial-card{overflow:hidden;background:#fff;border:2px solid #d9e2f7;border-radius:20px;box-shadow:0 10px 28px rgba(20,32,74,.08);text-align:left}
-.testimonial-card img{width:100%;height:auto;display:block;aspect-ratio:1/1;object-fit:cover}
-.testimonial-note{padding:15px 17px;color:var(--mute);font-size:14px;text-align:center}
-.testimonial-note strong{color:var(--ink)}
-@media(min-width:680px){.testimonial-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}}
-
+.price{margin:6px 0 18px}.price .de{color:var(--mute);font-weight:700}.price b{display:block;font:800 clamp(52px,14vw,68px)/1 "Baloo 2",sans-serif;color:var(--ok)}
+.price small{display:block;font-size:14px;color:var(--mute);font-weight:700}
+.gbox{display:flex;gap:14px;align-items:center;text-align:left;max-width:520px;margin:0 auto;background:#fff;border:2px solid var(--line);border-radius:18px;padding:16px}
+.seal{flex:0 0 78px;height:78px;border-radius:50%;background:var(--y);display:grid;place-items:center;text-align:center;font-weight:800;line-height:1;border:4px dashed var(--ink)}.seal b{font:800 30px/1 "Baloo 2",sans-serif;display:block}
+.gbox p{margin:0;font-size:15px;color:var(--mute)}
+.faq{max-width:560px;margin:0 auto;text-align:left}.faq details{background:var(--bg);border-radius:14px;margin-bottom:10px;padding:12px 16px}
+.faq summary{font-weight:800;cursor:pointer}.faq p{margin:8px 0 0;color:var(--mute)}
+footer{padding:26px 16px 96px;font-size:13px;color:var(--mute)}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;align-items:center;gap:10px;justify-content:center;background:#fff;border-top:2px solid var(--line);padding:8px 12px;transform:translateY(110%);transition:transform .25s}
+.bar.on{transform:none}.bar .p{font:800 22px/1 "Baloo 2",sans-serif;color:var(--ok);text-align:left}.bar .p s{display:block;font:700 12px Nunito,sans-serif;color:var(--mute);text-decoration:none}
+.bar a{background:var(--ok);color:#fff;font-weight:800;text-decoration:none;border-radius:12px;padding:12px 18px;box-shadow:0 4px 0 var(--okd)}
 </style>
+
 <!-- Meta Pixel (o mesmo das páginas do portão e do pão) -->
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
@@ -165,318 +83,142 @@ fbq('init','1573290757137188');fbq('track','PageView');
 <script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-xcod-sck data-utmify-prevent-subids async defer></script>
 </head>
 <body>
-
-<!-- Desenhos reutilizados: capa da apostila, celular e capas dos extras. Nenhum desenho mostra um sinal de Libras. -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
- <defs>
-  <symbol id="capa" viewBox="0 0 300 420">
-   <rect width="300" height="420" rx="10" fill="#2453d6"/>
-   <rect width="22" height="420" rx="6" fill="#173a9e"/>
-   <rect x="38" y="26" width="140" height="24" rx="12" fill="#ffd23f"/>
-   <text x="108" y="43" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="12" fill="#14204a">APOSTILA ILUSTRADA</text>
-   <text x="38" y="98" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="52" fill="#fff">Libras</text>
-   <text x="38" y="138" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="34" fill="#ffd23f">do Dia a Dia</text>
-   <text x="38" y="164" font-family="Nunito,sans-serif" font-weight="700" font-size="11" fill="#dbe6ff">Alfabeto · Números · 150 sinais · 40 frases</text>
-   <circle cx="161" cy="276" r="92" fill="#3f6ae8"/>
-   <!-- pessoa 1 -->
-   <rect x="80" y="282" width="74" height="96" rx="34" fill="#ff7aa2"/>
-   <circle cx="117" cy="250" r="27" fill="#f2c6a0"/>
-   <path d="M90 246c2-22 50-26 54 0-10-8-40-10-54 0z" fill="#3a2a1e"/>
-   <circle cx="108" cy="252" r="2.6" fill="#14204a"/><circle cx="126" cy="252" r="2.6" fill="#14204a"/>
-   <path d="M109 263q8 6 16 0" stroke="#14204a" stroke-width="2.4" fill="none" stroke-linecap="round"/>
-   <!-- pessoa 2 -->
-   <rect x="170" y="290" width="74" height="88" rx="34" fill="#ffd23f"/>
-   <circle cx="207" cy="258" r="27" fill="#8d5a3b"/>
-   <path d="M180 252c0-30 54-30 54 0-6-12-48-12-54 0z" fill="#1b1410"/>
-   <circle cx="198" cy="260" r="2.6" fill="#fff"/><circle cx="216" cy="260" r="2.6" fill="#fff"/>
-   <path d="M199 271q8 6 16 0" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/>
-   <!-- conversa -->
-   <path d="M150 198h48a12 12 0 0 1 12 12v18a12 12 0 0 1-12 12h-28l-12 10v-10h-8a12 12 0 0 1-12-12v-18a12 12 0 0 1 12-12z" fill="#fff"/>
-   <circle cx="160" cy="219" r="4" fill="#2453d6"/><circle cx="174" cy="219" r="4" fill="#2453d6"/><circle cx="188" cy="219" r="4" fill="#2453d6"/>
-   <rect x="22" y="384" width="278" height="36" fill="#173a9e"/>
-   <text x="161" y="408" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="14" fill="#fff">Do zero, para iniciantes</text>
-  </symbol>
-  <symbol id="celular" viewBox="0 0 200 380">
-   <rect width="200" height="380" rx="28" fill="#14204a"/>
-   <rect x="9" y="10" width="182" height="360" rx="21" fill="#fff"/>
-   <rect x="78" y="16" width="44" height="8" rx="4" fill="#14204a"/>
-   <rect x="20" y="36" width="160" height="48" rx="12" fill="#2453d6"/>
-   <text x="100" y="57" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="12" fill="#ffd23f">PLANO DE 7 DIAS</text>
-   <text x="100" y="74" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="700" font-size="11" fill="#fff">15 minutos por dia</text>
-   <g font-family="Nunito,sans-serif" font-weight="700" font-size="12" fill="#14204a">
-    <rect x="20" y="96" width="160" height="34" rx="9" fill="#e6f6ec"/><circle cx="36" cy="113" r="8" fill="#1f9d55"/><path d="M32 113l3 3 5-6" stroke="#fff" stroke-width="2" fill="none"/><text x="52" y="117">Dia 1: alfabeto</text>
-    <rect x="20" y="136" width="160" height="34" rx="9" fill="#e6f6ec"/><circle cx="36" cy="153" r="8" fill="#1f9d55"/><path d="M32 153l3 3 5-6" stroke="#fff" stroke-width="2" fill="none"/><text x="52" y="157">Dia 2: números</text>
-    <rect x="20" y="176" width="160" height="34" rx="9" fill="#fff3c4"/><circle cx="36" cy="193" r="8" fill="#ffd23f"/><text x="52" y="197">Dia 3: perguntas</text>
-    <rect x="20" y="216" width="160" height="34" rx="9" fill="#eef2fb"/><circle cx="36" cy="233" r="8" fill="#d9e2f7"/><text x="52" y="237" fill="#4b5678">Dia 4: família</text>
-    <rect x="20" y="256" width="160" height="34" rx="9" fill="#eef2fb"/><circle cx="36" cy="273" r="8" fill="#d9e2f7"/><text x="52" y="277" fill="#4b5678">Dia 5: rotina</text>
-   </g>
-   <rect x="20" y="304" width="160" height="10" rx="5" fill="#eef2fb"/><rect x="20" y="304" width="62" height="10" rx="5" fill="#1f9d55"/>
-   <text x="100" y="336" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="12" fill="#1f9d55">2 de 7 dias feitos</text>
-  </symbol>
-  <symbol id="capa-atend" viewBox="0 0 120 170">
-   <rect width="120" height="170" rx="6" fill="#1f9d55"/>
-   <text x="60" y="30" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="17" fill="#fff">Kit</text>
-   <text x="60" y="48" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="14" fill="#ffd23f">Atendimento</text>
-   <rect x="22" y="68" width="76" height="12" rx="3" fill="#ffd23f"/>
-   <path d="M22 80h76l-6 12H28z" fill="#fff"/>
-   <rect x="28" y="92" width="64" height="44" rx="3" fill="#e6f6ec"/>
-   <rect x="38" y="104" width="20" height="32" fill="#157a40"/>
-   <rect x="64" y="104" width="20" height="14" rx="2" fill="#fff"/>
-   <text x="60" y="158" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="10" fill="#fff">loja · saúde · banco</text>
-  </symbol>
-  <symbol id="capa-aula" viewBox="0 0 120 170">
-   <rect width="120" height="170" rx="6" fill="#ff7aa2"/>
-   <text x="60" y="30" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="15" fill="#fff">Libras na</text>
-   <text x="60" y="48" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="15" fill="#14204a">Sala de Aula</text>
-   <rect x="18" y="62" width="84" height="56" rx="4" fill="#1f5c3a" stroke="#8a5a2b" stroke-width="5"/>
-   <text x="60" y="96" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="22" fill="#fff">A B C</text>
-   <circle cx="34" cy="138" r="8" fill="#ffd23f"/><circle cx="60" cy="138" r="8" fill="#2453d6"/><circle cx="86" cy="138" r="8" fill="#1f9d55"/>
-   <text x="60" y="161" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="10" fill="#fff">10 atividades</text>
-  </symbol>
-  <symbol id="capa-cards" viewBox="0 0 120 170">
-   <rect width="120" height="170" rx="6" fill="#ffd23f"/>
-   <text x="60" y="30" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="15" fill="#14204a">Cartazes e</text>
-   <text x="60" y="48" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="15" fill="#d7263d">Flashcards</text>
-   <rect x="20" y="66" width="44" height="56" rx="6" fill="#fff" stroke="#14204a" stroke-width="2" transform="rotate(-8 42 94)"/>
-   <rect x="56" y="66" width="44" height="56" rx="6" fill="#fff" stroke="#14204a" stroke-width="2" transform="rotate(7 78 94)"/>
-   <text x="42" y="102" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="24" fill="#2453d6" transform="rotate(-8 42 94)">A</text>
-   <text x="78" y="102" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="24" fill="#d7263d" transform="rotate(7 78 94)">7</text>
-   <text x="60" y="158" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="10" fill="#14204a">para imprimir</text>
-  </symbol>
-  <symbol id="capa-b1" viewBox="0 0 120 170">
-   <rect width="120" height="170" rx="6" fill="#0f8fa0"/>
-   <text x="60" y="26" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="13" fill="#fff">Guia de</text>
-   <text x="60" y="42" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="13" fill="#ffd23f">Convivência</text>
-   <circle cx="60" cy="94" r="34" fill="#fff"/>
-   <path d="M34 94q26-26 52 0q-26 26-52 0z" fill="#dff4f6" stroke="#14204a" stroke-width="3"/>
-   <circle cx="60" cy="94" r="10" fill="#14204a"/><circle cx="64" cy="90" r="3" fill="#fff"/>
-   <text x="60" y="152" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="10" fill="#fff">o que fazer e evitar</text>
-  </symbol>
-  <symbol id="capa-b2" viewBox="0 0 120 170">
-   <rect width="120" height="170" rx="6" fill="#ff9f1c"/>
-   <text x="60" y="26" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="13" fill="#14204a">Cartão de Bolso</text>
-   <text x="60" y="42" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="13" fill="#fff">40 frases</text>
-   <rect x="22" y="58" width="76" height="70" rx="8" fill="#fff" stroke="#14204a" stroke-width="2.5"/>
-   <path d="M32 74h56M32 86h44M32 98h52M32 110h36" stroke="#2453d6" stroke-width="5" stroke-linecap="round"/>
-   <text x="60" y="152" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="10" fill="#14204a">para levar na carteira</text>
-  </symbol>
-  <symbol id="capa-b3" viewBox="0 0 120 170">
-   <rect width="120" height="170" rx="6" fill="#d7263d"/>
-   <text x="60" y="26" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="13" fill="#fff">Planner</text>
-   <text x="60" y="42" text-anchor="middle" font-family="'Baloo 2',sans-serif" font-weight="800" font-size="13" fill="#ffd23f">de 7 dias</text>
-   <rect x="20" y="56" width="80" height="76" rx="6" fill="#fff"/>
-   <rect x="20" y="56" width="80" height="16" rx="6" fill="#14204a"/>
-   <g fill="#e6f6ec" stroke="#1f9d55" stroke-width="1.5"><rect x="27" y="80" width="18" height="18" rx="3"/><rect x="51" y="80" width="18" height="18" rx="3"/><rect x="75" y="80" width="18" height="18" rx="3"/></g>
-   <g fill="#eef2fb" stroke="#d9e2f7" stroke-width="1.5"><rect x="27" y="104" width="18" height="18" rx="3"/><rect x="51" y="104" width="18" height="18" rx="3"/><rect x="75" y="104" width="18" height="18" rx="3"/></g>
-   <path d="M31 89l4 4 7-8M55 89l4 4 7-8M79 89l4 4 7-8" stroke="#1f9d55" stroke-width="2.5" fill="none"/>
-   <text x="60" y="152" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="10" fill="#fff">para imprimir</text>
-  </symbol>
- </defs>
-</svg>
-
-<div class="promo"><span class="off">LANÇAMENTO</span> Apostila + 44 aulas + 3 bônus de <del>R$ 47,00</del> por <b>R$ 9,90</b></div>
+<div class="promo">Apostila + 44 aulas + 3 bônus de <del>R$ 47,00</del> por <b>R$ 9,90</b></div>
 
 <header class="band hero">
  <div class="wrap">
   <div class="mock">
-   <svg class="cover" viewBox="0 0 300 420" role="img" aria-label="Capa da apostila Libras do Dia a Dia"><use href="#capa"/></svg>
-   <svg class="phone" viewBox="0 0 200 380" role="img" aria-label="Celular com o plano de estudo de 7 dias"><use href="#celular"/></svg>
-   <span class="tag">Apostila + 44 videoaulas + 3 bônus</span>
-   <span class="vid">▶ 44 aulas</span>
+   <img class="c" src="assets/produto/apostila-capa.webp" width="525" height="745" alt="Capa da apostila Libras do Dia a Dia">
+   <img class="p" src="assets/produto/area-aluno.webp" width="430" height="750" alt="Área do aluno no celular, com a apostila, os bônus e as videoaulas">
+   <span class="tag">Do zero · no celular · R$ 9,90</span>
   </div>
-  <h1 id="h1">Aprenda Libras do zero com 150 sinais do dia a dia</h1>
-  <p class="sub" id="sub">Apostila com alfabeto, números e frases prontas para cumprimentar, perguntar e ajudar uma pessoa surda, mais 44 videoaulas. Um plano de 7 dias, 15 minutos por dia.</p>
-  <!-- CHECKOUT: GG Checkout https://pay.wiapy.com/eM0XDH-pCdq (Wiapy) em todos os botões .buy -->
-  <a class="btn buy" href="https://pay.wiapy.com/eM0XDH-pCdq">Quero começar hoje<small>tudo por R$ 9,90, acesso na hora</small></a>
-  <ul class="trust"><li>Pagamento seguro</li><li>PDF no celular</li><li>Garantia de 7 dias</li></ul>
+  <h1 id="h1">Você não precisa saber nada de Libras. <span class="hl">A aula 1 começa do zero.</span></h1>
+  <p class="sub" id="sub">Em 15 minutos por dia você aprende o alfabeto, os números e os sinais que mais aparecem na vida real: cumprimentar, perguntar, ajudar. Apostila ilustrada + 44 videoaulas.</p>
+  <a class="btn buy" href="https://pay.wiapy.com/eM0XDH-pCdq">Quero começar do zero hoje<small>tudo por R$ 9,90, acesso na hora</small></a>
+  <ul class="trust"><li>Acesso imediato</li><li>Pagamento único</li><li>Garantia de 7 dias</li></ul>
  </div>
 </header>
 
 <section class="band alt">
  <div class="wrap">
-  <span class="kick">Pra quem é</span>
-  <h2>Essa apostila é pra você que</h2>
-  <ul class="who">
-   <li>Atende o público no comércio, na saúde, no banco ou no transporte</li>
-   <li>É professor, cuidador ou trabalha com crianças</li>
-   <li>Tem um parente, vizinho ou colega surdo</li>
-   <li>Nunca estudou Libras e quer começar do zero</li>
-   <li>Aprende melhor vendo o sinal em vídeo do que lendo teoria</li>
+  <span class="kick">Já aconteceu com você?</span>
+  <h2>Uma pessoa surda tenta falar com você e você trava</h2>
+  <ul class="pains">
+   <li>Um cliente surdo chega no balcão e você não sabe nem dizer "bom dia"</li>
+   <li>Tem um vizinho, colega ou parente surdo e a conversa nunca passa do aceno</li>
+   <li>Você já quis aprender, mas achou que precisava de curso caro e meses de aula</li>
+   <li>Viu vídeos soltos na internet e esqueceu tudo no dia seguinte</li>
   </ul>
+  <p class="turn">O problema não é você. É começar sem ordem. Aqui você segue <b>um passo por dia</b>, do alfabeto até a primeira conversa.</p>
  </div>
 </section>
 
 <section class="band">
  <div class="wrap">
-  <span class="kick">O que você recebe</span>
-  <h2>Uma apostila ilustrada e 44 videoaulas</h2>
-  <ul class="get">
-   <li><span class="n">A–Z</span><div><b>Alfabeto manual</b><span>para soletrar seu nome</span></div></li>
-   <li><span class="n">0–20</span><div><b>Números</b><span>idade, preço e horário</span></div></li>
-   <li><span class="n">150</span><div><b>Sinais do dia a dia</b><span>organizados em 8 temas</span></div></li>
-   <li><span class="n">40</span><div><b>Frases prontas</b><span>para a primeira conversa</span></div></li>
-   <li><span class="n">44</span><div><b>Videoaulas</b><span>no celular</span></div></li>
-   <li><span class="n">7</span><div><b>Plano de estudo de 7 dias</b><span>15 minutos por dia</span></div></li>
-  </ul>
-  <div class="ficha">
-   <h3>Cada sinal vem com</h3>
-   <ul><li>A palavra em português</li><li>Um exemplo de uso numa frase</li><li>A videoaula que mostra o sinal</li><li>Um espaço para anotar e marcar quando aprender</li></ul>
+  <span class="kick">Veja por dentro</span>
+  <h2>Estas são as páginas que você recebe</h2>
+  <p class="sub">Apostila de 51 páginas, toda ilustrada, feita para iniciante.</p>
+  <div class="gal">
+   <figure><img src="assets/produto/apostila-alfabeto.webp" width="525" height="745" loading="lazy" alt="Página do alfabeto manual, de A a Z"><figcaption>Alfabeto manual de A a Z</figcaption></figure>
+   <figure><img src="assets/produto/apostila-numeros.webp" width="525" height="745" loading="lazy" alt="Página dos números de 0 a 20"><figcaption>Números de 0 a 20</figcaption></figure>
+   <figure><img src="assets/produto/apostila-cumprimentos.webp" width="525" height="745" loading="lazy" alt="Abertura do tema Cumprimentos"><figcaption>8 temas do dia a dia</figcaption></figure>
+   <figure><img src="assets/produto/apostila-sinais.webp" width="525" height="745" loading="lazy" alt="Página de sinais com espaço para anotar e marcar"><figcaption>150 sinais com exemplo de uso</figcaption></figure>
+   <figure><img src="assets/produto/apostila-frases.webp" width="525" height="745" loading="lazy" alt="Página com as 40 frases prontas"><figcaption>40 frases prontas</figcaption></figure>
+   <figure><img src="assets/produto/apostila-plano.webp" width="525" height="745" loading="lazy" alt="Página do plano de 7 dias"><figcaption>Plano de 7 dias</figcaption></figure>
   </div>
+  <p class="hint">← arraste para ver mais páginas →</p>
  </div>
 </section>
 
-<section class="band plan">
+<section class="band alt">
+ <div class="wrap">
+  <span class="kick">O que você leva</span>
+  <h2>Tudo o que um iniciante precisa, em ordem</h2>
+  <ul class="get">
+   <li><span class="n">A–Z</span><div><b>Alfabeto manual</b><span>soletre seu nome já no primeiro dia</span></div></li>
+   <li><span class="n">0–20</span><div><b>Números</b><span>idade, preço, horário e telefone</span></div></li>
+   <li><span class="n">150</span><div><b>Sinais do dia a dia</b><span>cumprimentos, perguntas, família, sentimentos, tempo, casa, lugares e emergência</span></div></li>
+   <li><span class="n">40</span><div><b>Frases prontas</b><span>para cumprimentar, perguntar, ajudar e se despedir</span></div></li>
+   <li><span class="n">44</span><div><b>Videoaulas</b><span>você vê o sinal sendo feito, no celular</span></div></li>
+   <li><span class="n">7</span><div><b>Plano de 7 dias</b><span>15 minutos por dia, você sabe o que estudar hoje</span></div></li>
+  </ul>
+  <div class="cta"><a class="btn buy" href="https://pay.wiapy.com/eM0XDH-pCdq">Quero a apostila e as aulas<small>R$ 9,90 uma vez só</small></a></div>
+ </div>
+</section>
+
+<section class="band">
  <div class="wrap">
   <span class="kick">Como funciona</span>
-  <h2>Seu plano de 7 dias</h2>
-  <p class="sub">15 minutos por dia.</p>
-  <ol class="days">
-   <li><span class="n"><b>1</b>dia</span><div><b>Alfabeto e seu nome</b></div></li>
-   <li><span class="n"><b>2</b>dia</span><div><b>Números e cumprimentos</b></div></li>
-   <li><span class="n"><b>3</b>dia</span><div><b>Perguntas básicas</b></div></li>
-   <li><span class="n"><b>4</b>dia</span><div><b>Família e sentimentos</b></div></li>
-   <li><span class="n"><b>5</b>dia</span><div><b>Tempo, casa e rotina</b></div></li>
-   <li><span class="n"><b>6</b>dia</span><div><b>Lugares e emergência</b></div></li>
-   <li><span class="n"><b>7</b>dia</span><div><b>Revisão com as 40 frases</b></div></li>
+  <h2>Do pagamento à primeira aula em 2 minutos</h2>
+  <ol class="steps">
+   <li><span class="n">1</span><div><h3>Você garante o acesso</h3><p>Pagamento único de R$ 9,90, em ambiente seguro.</p></div></li>
+   <li><span class="n">2</span><div><h3>Recebe a área do aluno</h3><p>Apostila, bônus e videoaulas num só lugar, no celular ou no computador.</p></div></li>
+   <li><span class="n">3</span><div><h3>Começa pelo dia 1</h3><p>Alfabeto e seu nome. Em 7 dias você já tem as 40 frases da primeira conversa.</p></div></li>
   </ol>
+  <div class="shot"><img src="assets/produto/area-apostila.webp" width="430" height="500" loading="lazy" alt="Área do aluno com o botão para baixar a apostila em PDF"></div>
  </div>
 </section>
 
-<section class="band" id="temas">
+<section class="band alt" id="bonus">
  <div class="wrap">
-  <span class="kick">Os 8 temas</span>
-  <h2>150 sinais que você usa na vida real</h2>
-  <p class="sub">O básico para cumprimentar, perguntar, ajudar e entender.</p>
-  <div class="temas">
-   <div class="tema"><div class="ic" style="background:#dce8ff">💬</div><h3>Cumprimentos</h3></div>
-   <div class="tema"><div class="ic" style="background:#fff3c4">❓</div><h3>Perguntas</h3></div>
-   <div class="tema"><div class="ic" style="background:#ffe3ec">👨‍👩‍👧</div><h3>Família</h3></div>
-   <div class="tema"><div class="ic" style="background:#ffe3ec">❤️</div><h3>Sentimentos</h3></div>
-   <div class="tema"><div class="ic" style="background:#dce8ff">📅</div><h3>Tempo e dias</h3></div>
-   <div class="tema"><div class="ic" style="background:#e6f6ec">🏠</div><h3>Casa e rotina</h3></div>
-   <div class="tema"><div class="ic" style="background:#fff3c4">🚌</div><h3>Lugares</h3></div>
-   <div class="tema"><div class="ic" style="background:#ffe3e6">🚑</div><h3>Emergência</h3></div>
-  </div>
-  <div class="cta"><a class="btn buy" href="https://pay.wiapy.com/eM0XDH-pCdq">Quero os 150 sinais<small>apostila + 44 videoaulas por R$ 9,90</small></a></div>
- </div>
-</section>
-
-<section class="band testimonials" id="depoimentos">
- <div class="wrap" style="max-width:980px">
-  <span class="kick">Histórias de quem começou</span>
-  <h2>Aprender Libras pode fazer diferença no dia a dia</h2>
-  <p class="sub">Veja relatos de alunos e pessoas que encontraram uma forma prática de dar os primeiros passos.</p>
-  <div class="testimonial-grid">
-   <article class="testimonial-card">
-    <img src="assets/depoimentos/depoimento-aluno1-atendimento.webp" alt="Depoimento ilustrado de aluno que aprendeu sinais básicos para atender melhor clientes surdos" loading="lazy">
-    <div class="testimonial-note"><strong>Depoimento de aluno</strong><br></div>
-   </article>
-   <article class="testimonial-card">
-    <img src="assets/depoimentos/depoimento-aluno2-atendimento.webp" alt="Depoimento ilustrado sobre aprender Libras pelo celular para conversar com um vizinho surdo" loading="lazy">
-    <div class="testimonial-note"><strong>Depoimento sobre convivência</strong><br>Relato sobre estudar pelo celular e iniciar uma conversa.</div>
-   </article>
-   <article class="testimonial-card">
-    <img src="assets/depoimentos/depoimento-aluno3-atendimento.webp" alt="Depoimento ilustrado de professora que utiliza Libras no cotidiano da educação infantil" loading="lazy">
-    <div class="testimonial-note"><strong>Depoimento de professora</strong><br>Relato sobre materiais práticos para usar na escola.</div>
-   </article>
-   <article class="testimonial-card">
-    <img src="assets/depoimentos/depoimento-aluno4-atendimento.webp" alt="Depoimento ilustrado de aluno sobre o curso Libras do Dia a Dia e o cartão de bolso" loading="lazy">
-    <div class="testimonial-note"><strong>Depoimento de aluno</strong><br>Relato sobre o conteúdo organizado e o bônus de bolso.</div>
-   </article>
-  </div>
-  <p class="testimonial-note">Os relatos exibidos nesta seção devem corresponder a experiências reais e autorizadas de alunos.</p>
- </div>
-</section>
-
-<section class="band" id="bonus">
- <div class="wrap">
-  <span class="kick">De presente</span>
-  <h2>+ 3 bônus grátis hoje</h2>
-  <p class="sub">Vêm junto, sem pagar nada a mais.</p>
+  <span class="kick">Bônus de hoje</span>
+  <h2>+ 3 materiais grátis junto</h2>
   <ul class="bon">
-   <li><svg viewBox="0 0 120 170" role="img" aria-label="Capa do bônus Guia de Convivência"><use href="#capa-b1"/></svg><div><span class="free">Grátis</span><h3>Guia de convivência com a pessoa surda</h3><p>Como chamar a atenção e o que evitar na conversa.</p></div></li>
-   <li><svg viewBox="0 0 120 170" role="img" aria-label="Capa do bônus Cartão de Bolso com 40 frases"><use href="#capa-b2"/></svg><div><span class="free">Grátis</span><h3>Cartão de bolso com as 40 frases</h3><p>Para imprimir e levar na carteira.</p></div></li>
-   <li><svg viewBox="0 0 120 170" role="img" aria-label="Capa do bônus Planner de 7 dias"><use href="#capa-b3"/></svg><div><span class="free">Grátis</span><h3>Planner de 7 dias para imprimir</h3><p>Marque cada dia estudado.</p></div></li>
+   <li><img src="assets/produto/bonus-convivencia.webp" width="408" height="579" loading="lazy" alt="Capa do Guia de Convivência"><div><span class="free">Grátis</span><h3>Guia de convivência com a pessoa surda</h3><p>Como chamar a atenção, onde ficar e o que evitar na conversa.</p></div></li>
+   <li><img src="assets/produto/bonus-cartao-bolso.webp" width="420" height="594" loading="lazy" alt="Capa do Cartão de Bolso"><div><span class="free">Grátis</span><h3>Cartão de bolso com as 40 frases</h3><p>Imprima e leve na carteira, para consultar na hora.</p></div></li>
+   <li><img src="assets/produto/bonus-planner.webp" width="420" height="594" loading="lazy" alt="Capa do Planner de 7 dias"><div><span class="free">Grátis</span><h3>Planner de 7 dias</h3><p>Marque cada dia estudado e veja seu progresso.</p></div></li>
   </ul>
-  <div class="cta"><a class="btn buy" href="https://pay.wiapy.com/eM0XDH-pCdq">Quero a apostila e os bônus<small>tudo por R$ 9,90</small></a></div>
  </div>
 </section>
 
 <section class="band offer" id="oferta">
  <div class="wrap">
-  <h2>Tudo o que você leva por R$ 9,90</h2>
+  <h2>Tudo isso por menos que um lanche</h2>
   <div class="box">
    <div class="covers" aria-hidden="true">
-    <svg class="l" viewBox="0 0 120 170"><use href="#capa-b1"/></svg>
-    <svg class="main" viewBox="0 0 300 420"><use href="#capa"/></svg>
-    <svg class="r" viewBox="0 0 120 170"><use href="#capa-b3"/></svg>
+    <img src="assets/produto/bonus-convivencia.webp" alt="" loading="lazy"><img class="m" src="assets/produto/apostila-capa.webp" alt="" loading="lazy"><img src="assets/produto/bonus-planner.webp" alt="" loading="lazy">
    </div>
    <ul class="items">
-    <li class="gr">A apostila ilustrada</li>
-    <li><span>Alfabeto manual e números de 0 a 20</span><span>✓</span></li>
-    <li><span>150 sinais em 8 temas</span><span>✓</span></li>
-    <li><span>40 frases prontas</span><span>✓</span></li>
+    <li><span>Apostila ilustrada (51 páginas)</span><span>✓</span></li>
+    <li><span>44 videoaulas no celular</span><span>✓</span></li>
     <li><span>Plano de estudo de 7 dias</span><span>✓</span></li>
-    <li class="gr">As videoaulas</li>
-    <li><span>44 videoaulas para ver no celular</span><span>✓</span></li>
-    <li class="gr">Os bônus</li>
-    <li><span>Guia de convivência com a pessoa surda</span><span class="free">grátis</span></li>
-    <li><span>Cartão de bolso com as 40 frases</span><span class="free">grátis</span></li>
-    <li><span>Planner de 7 dias para imprimir</span><span class="free">grátis</span></li>
+    <li><span>Guia de convivência</span><span>grátis</span></li>
+    <li><span>Cartão de bolso com 40 frases</span><span>grátis</span></li>
+    <li><span>Planner de 7 dias</span><span>grátis</span></li>
    </ul>
-   <div class="price"><span class="de">De <del>R$ 47,00</del></span><b><small>por</small>R$ 9,90</b><span class="pct">79% de desconto</span><span>pagamento único, sem mensalidade</span><span class="day">Menos de R$ 1,50 por dia do plano</span></div>
-   <a class="btn buy" href="https://pay.wiapy.com/eM0XDH-pCdq">Quero começar hoje<small>tudo por R$ 9,90, acesso na hora</small></a>
+   <div class="price"><span class="de">De <del>R$ 47,00</del> por</span><b>R$ 9,90</b><small>pagamento único, sem mensalidade</small></div>
+   <a class="btn buy" href="https://pay.wiapy.com/eM0XDH-pCdq">Quero começar hoje<small>acesso liberado na hora</small></a>
    <ul class="trust"><li>Pagamento seguro</li><li>Acesso na hora</li><li>No celular</li></ul>
-   <div class="gbox"><div class="seal"><div><b>7</b>dias</div></div><div><b>Garantia de 7 dias.</b> Se não gostar, peça o reembolso e receba 100% do valor de volta.</div></div>
   </div>
  </div>
 </section>
 
 <section class="band alt">
  <div class="wrap">
-  <div class="guar">
-   <div class="seal"><div><b>7</b>dias</div></div>
-   <div><h3>Você não arrisca nada</h3><p style="margin:0">Baixe a apostila, assista às aulas e comece o plano. Se em até 7 dias achar que não é pra você, peça o reembolso pela plataforma e receba 100% do valor de volta.</p></div>
-  </div>
+  <div class="gbox"><div class="seal"><div><b>7</b>dias</div></div><div><h3>Risco zero para você</h3><p>Entre, baixe a apostila e faça os primeiros dias do plano. Se em até 7 dias achar que não é pra você, peça o reembolso pela plataforma e receba 100% de volta.</p></div></div>
  </div>
 </section>
 
 <section class="band">
  <div class="wrap">
-  <span class="kick">Extras opcionais</span>
-  <h2>Quer ir além?</h2>
-  <p class="sub">Você pode adicionar no pagamento, se quiser.</p>
-  <ul class="ext">
-   <li><svg viewBox="0 0 120 170" role="img" aria-label="Capa do Kit Atendimento em Libras"><use href="#capa-atend"/></svg><div><span class="pr">+ R$ 6,90</span><h3>Kit Atendimento em Libras</h3><p>Sinais e frases para loja, farmácia, banco e posto de saúde.</p></div></li>
-   <li><svg viewBox="0 0 120 170" role="img" aria-label="Capa do Libras na Sala de Aula"><use href="#capa-aula"/></svg><div><span class="pr">+ R$ 7,90</span><h3>Libras na Sala de Aula</h3><p>Sinais da escola e 10 atividades para crianças.</p></div></li>
-   <li><svg viewBox="0 0 120 170" role="img" aria-label="Capa de Cartazes e Flashcards"><use href="#capa-cards"/></svg><div><span class="pr">+ R$ 4,90</span><h3>Cartazes e Flashcards</h3><p>Cartazes do alfabeto e dos números e 100 flashcards.</p></div></li>
-  </ul>
- </div>
-</section>
-
-<section class="band alt">
- <div class="wrap">
   <h2>Dúvidas</h2>
   <div class="faq">
-   <details><summary>Preciso saber alguma coisa antes?</summary><p>Não. A apostila começa do zero, pelo alfabeto.</p></details>
+   <details><summary>Nunca estudei Libras. Consigo?</summary><p>Sim. O material começa do zero, pelo alfabeto, e segue um passo por dia.</p></details>
+   <details><summary>Como recebo?</summary><p>Logo depois do pagamento você recebe o acesso à área do aluno, no celular ou no computador.</p></details>
    <details><summary>Tem mensalidade?</summary><p>Não. Você paga R$ 9,90 uma vez só.</p></details>
-   <details><summary>Como recebo?</summary><p>Logo depois do pagamento você recebe o acesso, no celular ou no computador.</p></details>
-   <details><summary>Isso me torna intérprete?</summary><p>Não. É o básico do dia a dia, sem certificado profissional. E alguns sinais variam de região para região.</p></details>
+   <details><summary>Isso me torna intérprete?</summary><p>Não. É o básico do dia a dia, sem certificado profissional. Alguns sinais podem variar de região para região.</p></details>
   </div>
-  <div class="cta"><a class="btn buy" href="https://pay.wiapy.com/eM0XDH-pCdq">Quero começar hoje<small>apostila + 44 aulas + 3 bônus por R$ 9,90</small></a></div>
+  <div class="cta"><a class="btn buy" href="https://pay.wiapy.com/eM0XDH-pCdq">Começar do zero agora<small>apostila + 44 aulas + 3 bônus por R$ 9,90</small></a></div>
  </div>
 </section>
 
-<footer>
- <p>Libras do Dia a Dia é uma apostila digital em PDF com videoaulas, para iniciantes.</p>
-</footer>
+<footer><p>Libras do Dia a Dia é uma apostila digital em PDF com videoaulas, para iniciantes.</p></footer>
 
-<div class="bar" id="bar" aria-hidden="true"><div class="p"><s>de <del>R$ 47,00</del> por</s>R$ 9,90</div><a class="buy" href="https://pay.wiapy.com/eM0XDH-pCdq" tabindex="-1">Quero começar hoje</a></div>
-
+<div class="bar" id="bar" aria-hidden="true"><div class="p"><s>de R$ 47,00 por</s>R$ 9,90</div><a class="buy" href="https://pay.wiapy.com/eM0XDH-pCdq" tabindex="-1">Quero começar hoje</a></div>
 <script>
 // Títulos por ângulo do anúncio: ?h=atendimento, ?h=professora, ?h=nome
 (function(){var h=new URLSearchParams(location.search).get('h');var t={
- atendimento:['Um cliente surdo chegou e você travou? Aprenda o básico de Libras para atender','Apostila com sinais e frases prontas para cumprimentar, perguntar e ajudar no balcão, mais 44 videoaulas. Um plano de 7 dias, 15 minutos por dia.'],
+ atendimento:['Um cliente surdo chegou e você travou? Aprenda o básico de Libras do zero','Apostila com sinais e frases prontas para cumprimentar, perguntar e ajudar no balcão, mais 44 videoaulas. Um plano de 7 dias, 15 minutos por dia.'],
  professora:['Tem aluno surdo na sua sala? Aprenda os primeiros sinais de Libras do zero','Alfabeto, números e 150 sinais do dia a dia, mais 44 videoaulas. Um plano de 7 dias, 15 minutos por dia.'],
  nome:['Aprenda a dizer seu nome em Libras, e mais 150 sinais do dia a dia','Comece pelo alfabeto manual e soletre seu nome no primeiro dia. Depois, sinais, frases prontas e 44 videoaulas para conversar o básico.']
 }[h];if(t){document.getElementById('h1').textContent=t[0];document.getElementById('sub').textContent=t[1]}})();
